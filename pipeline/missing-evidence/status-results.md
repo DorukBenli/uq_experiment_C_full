@@ -1,0 +1,26 @@
+# Distinguishing sufficient evidence from correct answers
+
+Qwen's prompt asking whether the passage supplies enough information to answer the question identified the designated source among intact retrievals with AUROC **0.954 on SciQ and 0.955 on SQuAD**. Its score also ranked independently reviewed alternative passages by whether they supported an accepted answer. Adding a second prompt that explicitly distinguishes support, contradiction and unresolved evidence produced little change in Qwen's probability of an answer error. On Llama it slightly worsened that probability estimate under both grading rules. [Prespecified comparisons](status-protocol.md) · [Paired Brier and AUROC results](status/comparisons.csv)
+
+## What the models saw
+
+Each of the two base checkpoints processed 2,857 distinct question–passage pairs from SciQ train, SciQ test and SQuAD validation. The same answer, question and selected passage could occur under both retrieval states. We scored each unique pair once. Each checkpoint ran 5,714 prompts on the Colab L4. The first prompt asks if the passage gives enough information to answer the question; it never sees the proposed answer. The second shows the answer and asks the checkpoint to choose Yes, No or Unknown on the basis of the passage. Three short demonstrations fix each convention. The classifier receives the question-only Yes-minus-No logit and two independent three-way contrasts against Unknown. Holding the prompt order fixed makes this a test of the specified readout. [GPU code](evidence_scoring.py) · [Analysis](confidence.py)
+
+## Two distinct targets
+
+| Checkpoint and data | AUROC for retrieval of the designated paragraph, sufficiency [95% interval] | Top-two cosine margin | Exact-label Brier after adding answer-aware judgments to question-only and strong controls, at 50% deletion |
+|---|---:|---:|---:|
+| Qwen · SciQ | .954 [.914, .982] | .927 | −.00002 [−.00078, +.00079] |
+| Qwen · SQuAD | .955 [.933, .973] | .863 | +.00026 [−.00032, +.00088] |
+| Llama · SciQ | .870 [.816, .916] | .927 | +.00055 [+.00008, +.00106] |
+| Llama · SQuAD | .891 [.852, .923] | .863 | +.00081 [+.00036, +.00125] |
+
+Lower Brier is better. The strong comparator already knows the original generation and replay scores, two-order True/False evidence verification, lexical indicators and the retrieval scores. Separate logistic heads are fitted on both evidence states of the same 512 SciQ training questions. No destination labels enter fitting. The estimated 50% Brier is the average of the two per-question losses, with 2,000 paired paragraph/article bootstrap draws. The table's AUROCs in the second column use *retrieval identity* as the binary endpoint. The final column measures *correctness of the frozen answer*. [Retrieval AUROCs](status/sufficiency.csv) · [Answer metrics](status/metrics.csv) · [Model coefficients](status/heads.json)
+
+The primary criterion required a Brier improvement with negative upper bounds in all four cases. None of the four met that condition. The exact Brier differences against the mixed baseline without *either* extra prompt ranged from −.00010 to +.00150. Under containment, adding evidence relations to question-only confidence changed Brier by +.00050 and +.00014 on Qwen and +.00087 and +.00201 on Llama, on SciQ and SQuAD respectively. One intact-only difference favored Qwen/SciQ by −.00091 [−.00173, −.00006]; at complete removal it shifted to +.00087 [−.00018, +.00196]. The full results include both endpoints and all intermediate rates. [All contrasts](status/comparisons.csv)
+
+A separate, unfitted interpolation discounts the intact-trained answer verifier when the three-way prompt assigns high probability to Unknown. This weighting uses the general idea of conditioning uncertainty on grounding. On Qwen/SciQ it improved Brier over the mixed comparator by .0068 with the intact collection, then worsened it by .0124 after all sources were removed. On Qwen/SQuAD its 50%-withdrawal Brier improved by .0023 [.0004, .0045]. The other three 50% intervals included zero. FRANQ uses a different entailment estimator and evaluation pipeline; a direct algorithmic comparison would require implementing that system. [Grounding-conditioned uncertainty](https://aclanthology.org/2026.findings-acl.338/) · [Results](status/comparisons.csv)
+
+## What the sufficiency decision meant on alternative passages
+
+A single AI reviewer judged a prespecified, stratified draw of 48 replacements without seeing model answers or scores. Among the 24 deliberately oversampled passages that included a reference alias, 10 directly supported it. For both checkpoints, the question-only score ranked direct support with AUROC 1.000 on the 12 SciQ items and .859 on the 12 SQuAD items. The raw positive-logit threshold identified only 3 of the 10 direct supports on Qwen and 6 on Llama. Neither checkpoint labeled any of the remaining 14 as sufficient at that threshold. These numbers concern a small, selected set of passage judgments. They motivate human annotation of alternative support alongside independent evaluation of answer correctness. [Review design and examples](corpus/README.md) · [Judgment-level measurements](corpus/sufficiency-audit-rows.csv)

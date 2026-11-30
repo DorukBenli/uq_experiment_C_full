@@ -1,0 +1,620 @@
+% Self-contained LaTeX source. Compile twice with pdflatex, or once with tectonic.
+\documentclass[11pt,a4paper]{article}
+\usepackage{iftex}
+\ifPDFTeX\usepackage[T1]{fontenc}\fi
+\usepackage{lmodern}
+\usepackage[a4paper,left=24mm,right=24mm,top=23mm,bottom=23mm,headheight=14pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{booktabs,amsmath,array,tabularx,xcolor,fancyhdr,titlesec}
+\usepackage[unicode,hidelinks]{hyperref}
+\definecolor{ink}{HTML}{18323B}
+\definecolor{teal}{HTML}{126269}
+\definecolor{muted}{HTML}{4B6064}
+\definecolor{ochre}{HTML}{935224}
+\definecolor{rulegray}{HTML}{BFCBCC}
+\hypersetup{pdftitle={Measuring uncertainty in a fixed language-model answer},pdfsubject={Experiment C and three follow-up studies},pdfauthor={Experiment C research project},colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksdepth=2}
+\urlstyle{tt}
+\titleformat{\section}{\Large\bfseries\sffamily\color{ink}}{\thesection}{.55em}{}
+\titleformat{\subsection}{\large\bfseries\sffamily\color{ink}}{\thesubsection}{.5em}{}
+\titlespacing*{\section}{0pt}{2.0ex plus .5ex}{1.0ex}
+\titlespacing*{\subsection}{0pt}{1.9ex plus .4ex}{.45ex}
+\setlength{\parskip}{.43em plus .12em minus .08em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2.7em}
+\setlength{\textfloatsep}{12pt plus 3pt minus 3pt}
+\setlength{\intextsep}{11pt plus 3pt minus 2pt}
+\renewcommand{\arraystretch}{1.13}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\bottomfraction}{.8}
+\renewcommand{\textfraction}{.09}
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}Experiment C \enspace/\enspace Answer uncertainty}
+\fancyhead[R]{\small\sffamily\color{muted}Technical report}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\newcounter{rq}
+\makeatletter
+\newcommand{\question}[1]{\par\addvspace{.35em}\refstepcounter{rq}{\raggedright\interlinepenalty=10000\noindent\small\sffamily\bfseries\color{teal}Q\arabic{rq}\quad #1\par}\nobreak\@afterheading}
+\makeatother
+\newcommand{\registerartifact}[2]{\expandafter\def\csname ev@#2\endcsname{#1}}
+\newcommand{\evidence}[1]{\unskip\nobreak\hspace{.13em}\textsuperscript{\hyperlink{artifact\csname ev@#1\endcsname}{\sffamily[\csname ev@#1\endcsname]}}}
+\newcommand{\artifact}[2]{\par\noindent\hangindent=2.7em\hangafter=1\makebox[2.7em][l]{\hypertarget{artifact#1}{\sffamily\bfseries #1}}\nolinkurl{#2}}
+\registerartifact{1}{termination/experiments/archive-audit/external-datasets.csv}
+\registerartifact{2}{termination/experiments/archive-audit/row-level-prr.csv}
+\registerartifact{3}{termination/experiments/archive-audit/shift-summary.csv}
+\registerartifact{4}{termination/experiments/paired-answers/outputs/lexical-slices.csv}
+\registerartifact{5}{termination/experiments/paired-answers/outputs/tokenization.csv}
+\registerartifact{6}{termination/experiments/latent-steering/README.md}
+\registerartifact{7}{termination/experiments/generated-errors/outputs/additive.json}
+\registerartifact{8}{termination/experiments/archive-audit/coqa-story-bootstrap.csv}
+\registerartifact{9}{termination/experiments/binary-transfer/outputs/boolq-transfer.json}
+\registerartifact{10}{termination/experiments/sciq-confirmation/protocol.md}
+\registerartifact{11}{termination/experiments/sciq-confirmation/outputs/sciq-results.csv}
+\registerartifact{12}{error-detection/evidence/README.md}
+\registerartifact{13}{error-detection/archive-transfer.md}
+\registerartifact{14}{error-detection/evaluation-protocol.md}
+\registerartifact{15}{error-detection/runner-protocol.md}
+\registerartifact{16}{error-detection/fresh-results.md}
+\registerartifact{17}{error-detection/semantic-evaluation.md}
+\registerartifact{18}{error-detection/reference-audit/README.md}
+\registerartifact{19}{error-detection/evidence-results.md}
+\registerartifact{20}{error-detection/retrieval/report.md}
+\registerartifact{21}{error-detection/retrieval/answer-confidence/budget.csv}
+\registerartifact{22}{error-detection/popqa-results.md}
+\registerartifact{23}{missing-evidence/corpus/README.md}
+\registerartifact{24}{missing-evidence/calibration-protocol.md}
+\registerartifact{25}{missing-evidence/calibration/integrity.csv}
+\registerartifact{26}{missing-evidence/calibration/availability.csv}
+\registerartifact{27}{missing-evidence/calibration/state_effects.csv}
+\registerartifact{28}{missing-evidence/brier-components.csv}
+\registerartifact{29}{missing-evidence/calibration/contrasts.csv}
+\registerartifact{30}{missing-evidence/sensitivity/crossings.csv}
+\registerartifact{31}{missing-evidence/status/comparisons.csv}
+\registerartifact{32}{missing-evidence/boolq/protocol.md}
+\registerartifact{33}{missing-evidence/boolq/results/shifts.csv}
+\registerartifact{34}{missing-evidence/boolq/results/contrasts.csv}
+\registerartifact{35}{missing-evidence/boolq/order-results/interaction.csv}
+\registerartifact{36}{missing-evidence/monitor/overall.csv}
+\registerartifact{37}{missing-evidence/monitor/boolq-overall.csv}
+\registerartifact{38}{missing-evidence/monitor/semantic-by-rate.csv}
+\registerartifact{39}{missing-evidence/boundary/raw_contrasts.csv}
+\registerartifact{40}{missing-evidence/boundary/contrasts.csv}
+\registerartifact{41}{missing-evidence/boundary-identity/ablation.csv}
+\registerartifact{42}{missing-evidence/confirmation/protocol.md}
+\registerartifact{43}{missing-evidence/confirmation/results/contrasts.csv}
+\registerartifact{44}{missing-evidence/confirmation/results/interval-sensitivity.csv}
+\registerartifact{45}{missing-evidence/next-experiment.md}
+\begin{document}
+\thispagestyle{empty}
+{\small\sffamily\bfseries\color{teal} EXPERIMENT C \enspace/\enspace TECHNICAL REPORT}\hfill
+{\small\sffamily 30 November 2026}\par
+\vspace{7mm}
+{\fontsize{30}{33}\selectfont\sffamily\bfseries\color{ink} Measuring uncertainty in a\\ fixed language-model answer\par}
+\vspace{2mm}
+{\large\sffamily\color{muted}From sparse features and printed endings to error detection under missing evidence\par}
+\vspace{4mm}
+{\color{teal}\hrule height 1.1pt}
+\vspace{3mm}
+\textbf{Abstract.}
+When a language model is ready to finish an answer, how much does that tell us about whether the answer is correct? Three linked studies test this at successively harder decision points. First, replacing the probability of a single delimiter token with the probability of printing the demonstrated ending raised Llama's reciprocal assignment accuracy on PopQA from 37.5\% to 67.6\%. In a prospectively specified SciQ test, its reference answer outranked an individual distractor 82.0\% of the time, up from 33.2\%. Second, the correction improved the ranking of Llama's own free answers on two benchmarks. Its incremental gain over token likelihood and self-verification was small. Checking a fixed answer against a retrieved passage supplied more information. Third, we removed the designated source after generation. The verifier's ability to separate correct from incorrect answers deteriorated in all six benchmark--checkpoint panels. On BoolQ, Llama's mean confidence moved from .610 to .605 while errors among its most trusted 256 answers rose from 26 to 67. A fresh SciQ test left the incremental value of a passage-conditioned ending unresolved.
+
+\vspace{2mm}
+{\large\sffamily\bfseries\color{ink}The sequence of experiments}\par
+\begin{tabularx}{\linewidth}{@{}p{.18\linewidth}Xr@{}}
+\toprule
+\textbf{Stage} & \textbf{Decision under study} & \textbf{Page}\\
+\midrule
+Design & What counts as a good uncertainty estimate? & \pageref{sec:design}\\
+I. Termination & Which supplied answer does a score favor, and what causes it to move? & \pageref{sec:phase1}\\
+II. Error detection & Will the model's chosen answer match a reference, and which answers merit checking? & \pageref{sec:phase2}\\
+III. Source loss & How trustworthy is the same answer ranking after a verifier loses access to its source? & \pageref{sec:phase3}\\
+Synthesis & Which claims survived, and what experiment could distinguish truth from passage support? & \pageref{sec:synthesis}\\
+Evidence & Where can the protocols, comparisons and reproduction instructions be found? & \pageref{sec:evidence}\\
+\bottomrule
+\end{tabularx}
+
+\clearpage
+\section{Study design and interpretation}\label{sec:design}
+\textbf{Chronology.} The original Experiment C replication was specified on 28 November and summarized on 29 November 2026. The three follow-up reports are dated 30 November. We follow the order in which a finding motivated the next decision. Some jobs within a phase ran in parallel. In particular, the evidence and repeated-sampling branches of Phase II were running alongside closed-book verification. Its independent PopQA test followed WebQuestions. Phase III reused the saved answers from Phase II before collecting its independent BoolQ and fresh SciQ cohorts. This report consolidates those experiments and their saved results.
+
+\textbf{Units of observation.} In a supplied-answer task, the evaluator chooses which candidate or assignment scores higher. In a generated-answer task, the model has already produced the text. For question \(q\), answer \(a\), retrieved passage \(r\) and grading rule \(g\), the target is \(Y=g(q,a)\). A fitted verifier produces \(\hat p(q,a,r)\), an estimate of benchmark correctness. Its error probability is \(1-\hat p\). A token event \(P(\text{printed ending}\mid q,a,r)\) is an observable feature. It becomes an uncertainty estimator for correctness only through an evaluated mapping to \(Y\). The intervention on \(r\) in Phase III keeps \(a\) and \(Y\) fixed.
+
+\textbf{Benchmarks and checkpoints.} NQ-Open (Natural Questions), WebQuestions and PopQA supply short factual questions. SciQ includes science questions, a reference answer, three distractors and supporting text. SQuAD supplies reading-comprehension questions with passage-based answer spans. BoolQ supplies passages and human yes/no answers. TriviaQA and conversational CoQA also appear in the archive. The experimental checkpoints are Qwen2.5-1.5B, SmolLM2-1.7B and Llama-3.1-8B base. Replaying, or teacher-forcing, an answer means feeding the identical answer tokens while recomputing model scores under a chosen prompt.
+
+\textbf{How to read the measures.} The archive uses prediction-rejection ratio (PRR). Sort answers by decreasing confidence, compute mean quality in each retained prefix, then average over prefix sizes. PRR expresses the gain in that area above random retention, divided by the oracle's gain. For binary correctness in the subsequent studies, AUROC is the probability that a randomly selected match receives higher confidence than a mismatch, with ties worth one half. The Brier score is \(N^{-1}\sum_{i=1}^N(\hat p_i-Y_i)^2\). A negative Brier difference favors the first method when the difference is first minus reference. Selective risk is the proportion wrong among accepted answers at a stated coverage. Confidence can rank well and still assign inaccurate probabilities; counts at fixed coverage show how many errors survive an operational decision.
+
+\textbf{Labels and uncertainty intervals.} AlignScore is a continuous automatic quality label. The archive's overlap rule, whole-answer exact matching, whole-alias containment and human yes/no labels grade different events. A strict mismatch can be a paraphrase or another valid answer. Percentages for candidate recognition, AUROCs for generated-answer ranking and Brier differences for probability accuracy therefore have distinct denominators and units. Intervals below use the paired design and the resampling unit stated at each stage. Unless indicated otherwise they are pointwise, 95\% intervals conditional on these checkpoints, fitted verifiers and data panels. Several tests reuse questions across models or conditions. Joint confirmation criteria are evaluated as specified.
+
+\textbf{Prior work.} ProbeDrift supplied the original cross-dataset probe setting, and Llama Scope supplied the sparse dictionary \cite{probedrift,llamascope}. Marginalizing token paths for a displayed string has an established mathematical basis \cite{tokenpaths}. LM-Polygraph provides precedents for comparing likelihood and selective-prediction baselines \cite{lmpp}. Huo et al.\ used retrieval to verify a generated answer, Joren et al.\ studied whether context suffices to answer a question, and Fadeeva et al.\ distinguished faithfulness from factual correctness in uncertainty estimation \cite{huo,joren,franq}. Here the empirical question is what survives when the prefix, answer, or source availability is held fixed in turn.
+
+\clearpage
+\section{Phase I. From sparse features to the probability of finishing an answer}\label{sec:phase1}
+
+\subsection{The original feature result and its audit}
+\question{Does an internal readout identify errors across datasets after accounting for the form of the answer?}
+
+Experiment C began with greedy answers from Llama-3.1-8B base. For a response with $T$ answer tokens it averaged the residual vectors, $\bar h=T^{-1}\sum_{t=1}^T h_t$, then encoded $\bar h$ with a LlamaScope sparse autoencoder (SAE). The first pass compared layers, positions, a ridge probe, a supervised multilayer probe (SAPLMA), and sparse readouts. The layer-24 readout of interest selected the ten features whose activations had the strongest absolute correlations with correctness in a source training pool. It summed their standardized activations with the signs of those correlations. This needs source correctness labels even though the SAE dictionary itself was trained without them.
+
+The external test compared a ridge model on answer-format features with one augmented by the ten-feature score. The outcome was prediction-rejection ratio (PRR), which measures how well a ranking retains better answers as lower-ranked answers are rejected, relative to random and oracle rejection. For the TriviaQA leave-one-out training pool and the continuous AlignScore label, format-only and augmented PRR were respectively $0.172$ and $0.248$ on NQ-Open, $0.188$ and $0.287$ on WebQuestions, and $0.274$ and $0.295$ on PopQA. The paired 95\% intervals for the gains were $[0.041,0.109]$, $[0.047,0.135]$ and $[-0.034,0.053]$. Two targets passed the original positive-interval criterion. The planned all-data source pool was dropped for computational cost. Summary statistics survive for all three external targets. The 3,000 original external generations were discarded, limiting retrospective checks on those items.
+\evidence{termination/experiments/archive-audit/external-datasets.csv}
+
+\question{How much of the apparent error signal changes when the answer string or the correctness rule is held fixed?}
+
+The audit reproduced all 60 archived length and format PRRs to within 0.00049 using 16,504 cached ProbeDrift answers. The archived field called \texttt{em} accepted alias containment or token F1 of at least 0.5. Of 4,890 unique evaluation prompts, 992 passed this rule while failing normalized whole-answer alias matching. Among 360 SciQ answers of at least six tokens, 286 passed the loose rule and three matched a complete alias. Their mean AlignScore was 0.055. On the same SciQ evaluation set, length alone achieved PRR of 0.167 under the loose rule, 0.706 under strict matching and 0.780 under AlignScore. In another shift, training on one dataset from the same task, the mean layer-24 AlignScore PRRs across three targets were 0.417 for format alone, 0.330 for format plus SAE and 0.051 for format plus SAPLMA. Comparing the two augmented probes alone obscures the performance of the common format baseline.
+\evidence{termination/experiments/archive-audit/row-level-prr.csv}
+\evidence{termination/experiments/archive-audit/shift-summary.csv}
+
+\subsection{Reciprocal candidate assignments on PopQA}
+\question{When both answer strings occur equally often on each side of a comparison, does the probability of ending the answer identify the annotated assignment?}
+
+To remove additive preferences for a question or answer string, the study selected 256 reciprocal PopQA pairs, with 64 each for authors, directors, capitals and birthplaces. For each pair it scored all four question--answer assignments. The margin
+\[
+  D(s)=s(q_1,a_1)+s(q_2,a_2)-s(q_1,a_2)-s(q_2,a_1)
+\]
+favors the annotation when positive. Answer length ties on every pair. Three examples demonstrated either a newline or a vertical bar followed by a newline. Each base checkpoint scored the supplied content tokens and the next-token distribution immediately after the answer, before receiving the demonstrated separator. The joint score added the log probability of the separator to the summed content log probability. A 2,000-draw bootstrap resampled whole pairs within relation, keeping all assignments and both formats together.
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrrrrr}
+\toprule
+ & Literal & Content & Content & Literal & Printed\\
+Checkpoint & newline & alone$^{a}$ & $+$ newline$^{a}$ & bar & bar--newline\\
+\midrule
+Qwen2.5-1.5B  & 59.0 & 79.3 & 79.3 & 54.3 & 60.9\\
+SmolLM2-1.7B  & 58.6 & 92.2 & 92.2 & 64.5 & 64.1\\
+Llama-3.1-8B  & 64.8 & 93.4 & 93.4 & 37.5 & 67.6\\
+\bottomrule
+\end{tabular}
+\caption{PopQA reciprocal assignment accuracy (\%, chance 50). $^{a}$Both content comparisons use the newline demonstrations. The two rightmost scores use the same bar demonstrations and exclude content likelihood.}\label{tab:p1pop}
+\end{table}
+
+Each literal-newline score ranked assignments above chance. Adding it to content changed no net accuracy on any checkpoint (Table~\ref{tab:p1pop}). The lexical audit found 31 pairs resolved by subject--answer word overlap and 225 ties. Identical question wording had multiple recorded objects in 68 of the 512 question instances. One swapped director was a valid answer for a different television episode with the same title. On the 225 unresolved pairs, Llama still scored 39.1\% for literal bar and 65.8\% for literal newline. These outcomes measure agreement with the recorded pairing, including the ambiguity of its labels.
+\evidence{termination/experiments/paired-answers/outputs/lexical-slices.csv}
+
+\question{What event does the bare-bar token measure when other tokens can print the same bar?}
+
+The below-chance Llama result prompted an exploratory change in the scored event. Fix the already-tokenized question and candidate prefix $x$. Let $B$ be a bar, $L$ a newline, and $P_x(u*)$ the mass on next tokens whose decoded bytes start with $u$. The probability that the continuation begins with the demonstrated two bytes is
+\[
+     P_{\rm print}(BL\mid x)=P_x(BL*)+P_x(B_{\rm bare})\,P_{x B_{\rm bare}}(L*).
+\]
+The first term covers tokens already beginning with both bytes. The second covers emitting exactly the bare-bar token and then a newline-starting token. The two paths are disjoint. Scoring any bar-starting token alone gave 62.9\% on Qwen, 64.5\% on SmolLM and 66.8\% on Llama. Thus 29.3 of Llama's 30.1 percentage-point change came just from counting other tokens that print the first character. Its bare-bar to printed-ending gain had a paired 95\% interval of $[21.5,38.7]$ points. The bare token accounted for a median 6.0\% of Llama's bar-start mass, 5.9\% for Qwen and 99.9\% for SmolLM. This discovery supplied a concrete hypothesis for prospective testing on another dataset.
+\evidence{termination/experiments/paired-answers/outputs/tokenization.csv}
+
+\subsection{Intervening on the two recurrent features}
+\question{Do the layer-24 directions change stopping, and is their effect stronger on the annotated answer?}
+
+The archived feature IDs 22805 and 310 were selected repeatedly. In displayed activation examples the token \emph{following} the peak contained a line break in 40/45 and 33/43 deduplicated windows, respectively, compared with 6/266 for controls. These selected windows motivated a local intervention. After zero-based Llama block 24, the experiment added or subtracted a unit SAE decoder direction scaled to 5\% of the current residual norm. For each measured quantity the effect was half the positive-minus-negative difference, less the corresponding mean over eight fixed random dictionary directions. Sham hooks exactly reproduced the unmodified logits. The stopping event included EOS and any token containing a newline. This is broader than the literal or printed delimiters in Table~\ref{tab:p1pop}.
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Feature & Middle, stop & Final, stop & Middle, next reference token\\
+\midrule
+22805 & $1.460\ [1.250,1.678]$ & $0.415\ [0.354,0.478]$ & $-0.004\ [-0.022,0.013]$\\
+310   & $0.183\ [0.118,0.245]$ & $0.110\ [0.091,0.131]$ & $-0.008\ [-0.035,0.014]$\\
+\bottomrule
+\end{tabular}
+\caption{Steering on 32 held-out NQ-Open multi-token references. The stopping columns give changes in log odds. The last column gives the change in log probability of the next reference token conditional on continuing. Brackets give pointwise 95\% intervals.}\label{tab:p1steer}
+\end{table}
+
+Even in the middle of a correct reference answer, both directions increased stopping, while the conditional next-token effects were near zero (Table~\ref{tab:p1steer}). On 48 reciprocal PopQA pairs the two-feature mean increase in stop log odds was 0.190 on annotated and 0.205 on swapped assignments. The paired difference was $-0.015$ $[-0.028,-0.004]$. On 64 additional NQ prompts, replacing newline demonstrations with bar--newline changed the effect on bar starts from $-0.089$ to $+0.137$, and on newline starts from $+0.182$ to $+0.495$. The prespecified change in relative preference for bar over newline was $-0.087$ $[-0.129,-0.045]$. Moving these directions is sufficient to change local termination at this dose. Endogenous necessity remains open. The original nonlinear encoder acts on a mean residual, which further limits how directly a token-level perturbation explains the original score.
+\evidence{termination/experiments/latent-steering/README.md}
+
+\subsection{Stopping after the model's own answer}
+\question{Can stopping probability detect a wrong greedy answer even when repeated samples agree with it?}
+
+On NQ-Open the two smaller checkpoints generated a greedy answer and four independent samples per question at temperature 0.7 and top-$p$ 0.95, with an 18-token cap. All four samples had to equal the nonempty normalized greedy answer for five-way agreement. The 192-question pilot yielded 15 such agreements for Qwen and 17 for SmolLM. The experiment expanded to 768 questions per model because the subgroup missed a 30-item analysis threshold. Both models reproduced the overlapping 192 records exactly. The full 7,680 completions count these records once.
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{llrrrr}
+\toprule
+Model & Greedy-answer cohort & $N$ & Matches & Stop AUROC & Content AUROC\\
+\midrule
+Qwen & Clean boundary & 754 & 75 & 0.646 & 0.784\\
+Qwen & Five-way agreement, clean & 49 & 23 & 0.666 & 0.712\\
+SmolLM & Clean boundary & 757 & 88 & 0.667 & 0.781\\
+SmolLM & Five-way agreement, clean & 51 & 31 & 0.684 & 0.652\\
+\bottomrule
+\end{tabular}
+\caption{NQ-Open correctness ranking of greedy responses. A clean response has an observable boundary and aligned content-token scores. The comparison uses the same rows for stop probability and mean content-token log probability.}\label{tab:p1gen}
+\end{table}
+
+On both full clean cohorts, mean content log probability better distinguished strict alias matches (Table~\ref{tab:p1gen}). In four-fold exploratory fits, adding stop log odds to length and mean token log probability changed AUROC by $+0.006$ $[-0.014,0.022]$ on Qwen and $+0.001$ $[-0.009,0.012]$ on SmolLM. Within five-way agreements, the respective gains were $+0.050$ $[-0.021,0.141]$ and $+0.024$ $[-0.038,0.095]$. Missing reference aliases, the clean-boundary selection, and the small number of repeated responses limit inference about factual errors. The observable is a post-answer readiness to stop and the repeated samples test lexical agreement at one temperature.
+\evidence{termination/experiments/generated-errors/outputs/additive.json}
+
+\subsection{Testing the frozen readout on new yes/no assignments}
+\question{Does the apparent within-string effect generalize to fresh binary answers, and which features carry it?}
+
+A reconstruction on CoQA held the entire generated string fixed and compared questions with unequal AlignScores. The ten-feature score identified the higher score in 62.0\% of 12,565 comparisons involving 455 prompts (question-bootstrap interval $[57.0,66.8]\%$, whole-story interval $[56.8,67.1]\%$). Three spellings of yes/no contributed 99.1\% of the comparisons. Excluding binary strings left just 111 comparisons and 53.2\% concordance $[35.8,72.2]\%$. Against ridge on the same residuals, the ten-feature advantage for AlignScore was $+7.69$ points $[-1.01,16.15]$. The concentration in binary answers motivated a held-out test.
+\evidence{termination/experiments/archive-audit/coqa-story-bootstrap.csv}
+
+The fresh BoolQ test paired 128 true questions with 128 false questions, each with a distinct passage, and forced both one-token answers on each question. Feature identities, signs and training moments came from the earlier TriviaQA leave-one-out pool. Whole-pair resampling kept the four assignments together. With the passage provided, the ten features scored 84.4\% $[78.1,90.6]\%$ and passed the prespecified above-chance test. With the passage withheld they scored 62.5\% $[53.9,71.1]\%$. The two termination features alone scored 59.8\% and 54.7\% in those conditions. The remaining eight scored 85.2\% and 63.3\%. Answer-token likelihood reached 94.9\% and 72.7\%, respectively, beating the ten features by 10.5 points $[5.5,16.0]$ with the passage. The full readout therefore transferred, although removing the two steered directions preserved the observed performance. Here both competing answers were supplied to the model.
+\evidence{termination/experiments/binary-transfer/outputs/boolq-transfer.json}
+
+\subsection{Prospective confirmation on SciQ}
+\question{Does the literal-to-printed reversal replicate under a decision rule fixed before scoring the new questions?}
+
+The final Phase~I test froze 256 official SciQ questions and evaluated the gold answer and three official distractors separately. Each question contributed the fraction of distractors its gold answer outranked (chance 50\%). Top-one accuracy has chance 25\%. Unlike the reciprocal PopQA design, gold and distractor string preferences can contribute to these rankings. The primary Llama test required the literal-bar interval below 50\%, the printed-ending interval above 50\%, and a positive paired interval for the difference. Intervals used 5,000 whole-question bootstrap draws.
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Checkpoint & Literal bar (\%) & Printed (\%) & Change in points [95\% CI] & Top one (\%)\\
+\midrule
+Llama  & 33.2 & 82.0 & $+48.8\ [43.2,54.7]$ & $10.9\to65.2$\\
+Qwen   & 41.8 & 78.9 & $+37.1\ [31.3,42.4]$ & $14.5\to62.1$\\
+SmolLM & 76.8 & 77.0 & $+0.1\ [-0.4,0.7]$ & $60.2\to61.3$\\
+\bottomrule
+\end{tabular}
+\caption{SciQ gold-versus-distractor ranking and top-one accuracy under the same prompts and candidate scores. Changes are computed before rounding.}\label{tab:p1sciq}
+\end{table}
+
+Llama met all three criteria. Its literal and printed accuracy intervals were $[29.0,37.4]\%$ and $[78.5,85.5]\%$. Qwen also crossed chance, while SmolLM showed little change (Table~\ref{tab:p1sciq}). Content likelihood alone already achieved 96.0\%, 94.0\% and 93.9\% for Llama, Qwen and SmolLM. Adding the log probability of the printed ending changed those figures by $-0.26$, $-0.13$ and $0.00$ points. The replicated result concerns how to define a boundary event when interpreting it as evidence of correctness. Whether that event adds information for a decision about a model's own answer requires a separate evaluation.
+\evidence{termination/experiments/sciq-confirmation/protocol.md}
+\evidence{termination/experiments/sciq-confirmation/outputs/sciq-results.csv}
+
+\clearpage
+\section{Phase II. Estimating the risk of a generated answer}\label{sec:phase2}
+
+\subsection{From assigned candidates to model decisions}
+\question{When the model chooses its own answer, do its internal features help identify a mistake?}
+
+The first check reused the Phase I BoolQ archive. The earlier experiment paired a supplied correct candidate with a supplied wrong candidate. The reanalysis extracted one Llama-3.1-8B decision per question and context by selecting the higher-probability token from \emph{yes} and \emph{no}, breaking ties toward \emph{no}. The 256 questions came from 128 pairs balanced by reference polarity. The positive Phase I result informed the choice of this archive. It therefore supplies a retrospective test of constrained decisions. Phase III collects a separate BoolQ cohort.
+
+For the question-only decision, a logistic detector used the absolute yes/no log-likelihood margin and chosen polarity. There were 97 wrong choices. The detector accepted 30 errors in its most confident 128 decisions. Adding the frozen ten-feature SAE score raised that count to 31. When the verifier instead saw the official passage and rescored the original choice, correctness AUROC rose from .696 to .931, a paired gain of $+.235$ $[.177,.322]$. Accepted errors fell to 7/128. For decisions already made with the passage, the SAE increment over the passage margin was $-.004$ $[-.026,.010]$ AUROC. Four-fold predictions kept paired questions together, and 1,000 paired bootstrap draws refit the detectors. The passage contrast motivated a test in which the model could generate arbitrary answer text. \evidence{error-detection/evidence/README.md}
+
+\subsection{A pilot on sampled free-text answers}
+\question{Can four additional draws identify a wrong greedy answer on a different checkpoint?}
+
+The archived NQ-Open pilot contained a greedy answer and four stochastic answers per question for Qwen2.5-1.5B and SmolLM2-1.7B. For each of 768 target questions per checkpoint, training used the other checkpoint and the opposite 384-question fold. Greedy-answer length, mean and minimum token log probability, and generation flags yielded correctness AUROC .8602 on Qwen and .8804 on SmolLM. Adding normalized lexical agreement with the greedy answer and entropy across the four draws changed AUROC by $-.0004$ $[-.0084,.0078]$ and $+.0030$ $[-.0066,.0129]$. Adding stopping log odds on top changed it by $-.0012$ and $-.0025$, respectively, with both intervals spanning zero. This pilot transferred across checkpoints within a previously studied benchmark. \evidence{error-detection/archive-transfer.md}
+
+\subsection{Transfer from NQ-Open to WebQuestions}
+\question{Does the probability of printing the demonstrated ending add information once a verifier has seen the answer?}
+
+Qwen2.5-1.5B, SmolLM2-1.7B and Llama-3.1-8B base each produced one greedy answer per question with five demonstrations, stopping at a newline, end-of-sequence token, or 18-token cap. Each checkpoint's calibrator learned from 768 NQ-Open questions and transferred unchanged to 768 WebQuestions items. The same questions went to all three checkpoints, with no normalized question overlap between datasets. For a fixed answer $a$, $Y=1$ denoted normalized whole-answer match to any listed alias. The calibrated output $\hat p$ estimates this success probability, so $1-\hat p$ expresses estimated reference-mismatch risk. A separate head used whole-alias containment. The heads retained empty, capped and unreplayable outputs, imputed missing features from the training set, standardized on training rows and fitted unweighted L2 logistic regression with $C=1$. \evidence{error-detection/evaluation-protocol.md}
+
+The strong baseline used emitted-token count, mean and minimum token log probability, mean vocabulary entropy, generation and replay flags, and a separate True/False verification of the fixed response averaged over two label orders. For each of two demonstration endings, LF and bar followed by LF, it also measured mean answer-token log likelihood on the real question minus that on a paired unrelated question. Replaying identical text holds answer wording fixed within each contrast. The augmented model added four columns, the log probability of printing each ending and its real-minus-swapped-question difference. For bar followed by LF, the score integrates both tokens beginning with the whole string and paths that print the bar in one token and start the next with LF. \evidence{error-detection/runner-protocol.md}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lrrll@{}}
+\toprule
+Model & Matches & Strong AUROC & $\Delta$ correctness AUROC & $\Delta$ Brier \\
+\midrule
+Qwen   & 101 & .7760 & $+.0057$ $[-.0042,.0151]$ & $-.0051$ $[-.0085,-.0016]$ \\
+SmolLM & 111 & .7749 & $+.0086$ $[.0039,.0133]$  & $-.0022$ $[-.0042,-.0003]$ \\
+Llama  & 186 & .7144 & $+.0005$ $[-.0064,.0077]$ & $+.0005$ $[-.0023,.0032]$ \\
+\bottomrule
+\end{tabular}
+\caption{Adding printed-ending features to the strong detector on WebQuestions. Deltas are augmented minus strong. Intervals are pointwise 95\% paired percentiles over 2,000 draws of whole question-swap blocks, conditional on the source fit. Each row contains 768 answers.}
+\label{tab:p2web}
+\end{table}
+
+The prospective rule required interval-supported improvements in both AUROC and Brier on at least two checkpoints. Only SmolLM passed (Table~\ref{tab:p2web}). Adding True/False verification to generation features increased AUROC on all three, by .021 on Qwen, .017 on SmolLM and .018 on Llama, each with a positive lower bound. On the same Llama answers, the raw bare-bar score ranked matches with AUROC .496 and the full printed ending with .704, a paired difference of $+.208$ $[.137,.280]$. With containment the raw difference was $+.200$ $[.136,.265]$. The raw measurement effect substantially exceeded the gain above verification.
+
+A secondary Llama fit added the two frozen line-ending SAE features as one score and the remaining eight as another, including each real-minus-swapped difference. AUROC changed by $-.0093$ $[-.0199,.0022]$ above the strong baseline. Restricting comparisons to repeated visible answers yielded only 40--55 informative match/mismatch pairs per checkpoint. A depth-two boosted-tree sensitivity again met both criteria only on SmolLM. Absolute confidence transferred poorly. At $\hat p\geq .80$, the strong detector accepted 14 errors among 19 Qwen answers, 16 among 22 SmolLM answers and 23 among 37 Llama answers. \evidence{error-detection/fresh-results.md}
+
+\subsection{Checking the interpretation of agreement and labels}
+\question{Do semantic agreement and strict reference matching identify the same kind of uncertainty?}
+
+In a parallel extension of the NQ pilot, DeBERTa-large-MNLI scored 20,322 directed pairs of question-conditioned answers for entailment on the Colab L4. Two answers counted as equivalent when entailment held in both directions. The detector used the share of four draws agreeing with the greedy answer and the normalized entropy of complete-link clusters of the draws. Over token confidence and lexical agreement, semantic features changed AUROC by $-.0041$ $[-.0107,.0023]$ on Qwen and $+.0011$ $[-.0027,.0054]$ on SmolLM. Even with four semantic agreements, 42/71 Qwen and 36/73 SmolLM responses missed exact match. One unanimous Qwen answer gave Einstein where the reference named T.\,S.~Eliot. One SmolLM answer gave USA where the reference read United States. The same mismatch label covered different outcomes. \evidence{error-detection/semantic-evaluation.md}
+
+A model- and score-blinded AI reviewer separately examined 30 strict WebQuestions mismatches, ten per checkpoint. Four were clear semantic equivalents, 18 ambiguous or partial, and eight clearly different from the supplied references. Of the 768 questions, 232 had multiple normalized references. Returning several valid entities together can fail whole-answer matching to any single listed string. The mismatch-only audit, with one reviewer, cannot estimate factual accuracy or a corrected AUROC. \evidence{error-detection/reference-audit/README.md}
+
+\subsection{Scoring the same answer against evidence}
+\question{How much can an official support passage tell us beyond simple overlap with the answer?}
+
+In a parallel evidence trial, Qwen and Llama each generated 512 closed-book answers on SciQ training, 512 on SciQ test and 512 on SQuAD validation. Fresh calibrators for each checkpoint and grading rule used only SciQ training rows. The verifier kept the original answer fixed while adding passage substring containment and token overlap, then evidence-conditioned True/False log odds and total and mean answer-token log likelihood. A control contrasted the official passage with a topically similar distractor from another support group. Intervals resampled the 512 individual test supports on SciQ or 48 whole articles on SQuAD.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Set & Model & Matches & Closed & Lexical & Official & Retrieved \\
+\midrule
+SciQ  & Qwen  & 248 & .832 & .894 & .941 & .939 \\
+SciQ  & Llama & 299 & .786 & .852 & .903 & .908 \\
+SQuAD & Qwen  &  41 & .841 & .948 & .978 & .951 \\
+SQuAD & Llama &  78 & .827 & .936 & .977 & .966 \\
+\bottomrule
+\end{tabular}
+\caption{Correctness AUROC for fixed answers under four evidence conditions. The lexical and official columns use the designated support. The last column uses a question-retrieved passage at both calibration and test time. Each row contains 512 answers.}
+\label{tab:p2evid}
+\end{table}
+
+Official passage scoring above overlap added .030--.052 AUROC, with all four paired intervals above zero and all four Brier-change intervals below zero. The prespecified distractor extension changed AUROC by less than .001 in every cell, with intervals crossing zero. On SQuAD, official-passage verification accepted all 41 Qwen matches and all 78 Llama matches in the top 256. At this coverage even perfect ordering must admit 215 and 178 mismatches. This arithmetic explains why large ranking gains can coincide with a high accepted error rate. \evidence{error-detection/evidence-results.md}
+
+\subsection{Retrieving evidence and allocating checks}
+\question{Can a question-only retriever supply useful verification evidence, and which answers deserve a limited check?}
+
+Each split supplied a library of 512 passages containing the designated support for every question. Word unigram and bigram TF--IDF cosine on the question alone ranked that support first on 457/512 SciQ training, 472/512 SciQ test and 392/512 SQuAD queries. Of 120 SQuAD misses, 71 retrieved another paragraph in the same article. Adding the top-two similarity gap to the top cosine improved held-out SQuAD AUROC for \emph{support identity} from .755 to .860, a paired gain of .105 $[.056,.159]$. The most confident 256 retrievals then contained 11 misses, compared with 30 for cosine alone.
+
+Training the answer verifier directly on retrieved passages produced the last column of Table~\ref{tab:p2evid}. Versus closed-book scoring, the paired correctness-AUROC gains were $+.107$ $[.079,.136]$ and $+.122$ $[.092,.154]$ for SciQ Qwen and Llama, and $+.110$ $[.060,.171]$ and $+.139$ $[.102,.175]$ on SQuAD. The corresponding accepted errors fell from 68 to 36, 60 to 32, 220 to 216 and 188 to 179. On the 40 SciQ retrieval misses, Brier worsened for both models. A mixture weighted by the estimated probability of finding the designated support provided no consistent gain over fitting directly on retrieved evidence. A paragraph's identity and its value for assessing an answer are separate outcomes. \evidence{error-detection/retrieval/report.md}
+
+The prespecified budget simulation ranked a batch by $|\hat p_{\rm closed}-.5|$, checked the closest 128 answers, and replaced only their probabilities. The expected Brier under uniform allocation equals $.75 B_{\rm closed}+.25 B_{\rm all}$. Table~\ref{tab:p2budget} gives the realized policy's loss and the share of the full Brier reduction it achieved. Its improvements over random allocation had positive paired intervals in each setting. For example, on SQuAD Qwen the gain was .0206 $[.0139,.0287]$. A later, exploratory policy checking the 128 highest-risk answers underperformed the near-.5 policy on both SQuAD models. The experiment counts passage checks in a batch and did not measure service latency. \evidence{error-detection/retrieval/answer-confidence/budget.csv}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Set & Model & None & Random (expected) & Near .5 & All & Recovery \\
+\midrule
+SciQ  & Qwen  & .1684 & .1490 & .1391 & .0907 & 37.7\% \\
+SciQ  & Llama & .1886 & .1693 & .1558 & .1113 & 42.5\% \\
+SQuAD & Qwen  & .0667 & .0587 & .0381 & .0346 & 89.1\% \\
+SQuAD & Llama & .1190 & .1026 & .0846 & .0533 & 52.3\% \\
+\bottomrule
+\end{tabular}
+\caption{Brier score of predicted exact-match correctness at a budget of 128 checks per 512 answers. Smaller values are better. Recovery equals $(B_{\rm none}-B_{\rm targeted})/(B_{\rm none}-B_{\rm all})$.}
+\label{tab:p2budget}
+\end{table}
+
+\subsection{Independent PopQA confirmation}
+\question{After observing the WebQuestions result, would SmolLM pass the same two criteria on new questions?}
+
+The follow-up froze all three NQ-trained calibrators before generating on 768 new PopQA questions spanning 16 relations and 765 subjects. It excluded the earlier forced-candidate PopQA cohort, normalized overlaps with NQ and WebQuestions, and question wordings tied to conflicting object IDs. SmolLM's two-metric decision was primary. The Llama raw tokenization comparison was a prespecified secondary test.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lrll@{}}
+\toprule
+Model & Matches & $\Delta$ correctness AUROC & $\Delta$ Brier \\
+\midrule
+SmolLM (primary) & 93 & $+.00244$ $[-.00184,.00697]$ & $-.00188$ $[-.00366,-.00017]$ \\
+Qwen & 83 & $+.00417$ $[.00039,.00837]$ & $-.00133$ $[-.00281,.00013]$ \\
+Llama & 181 & $+.00189$ $[-.00054,.00467]$ & $-.00172$ $[-.00296,-.00039]$ \\
+\bottomrule
+\end{tabular}
+\caption{Independent PopQA transfer. Each row contains 768 new generated answers. Deltas and paired 95\% intervals compare the ending-augmented detector with the frozen strong detector.}
+\label{tab:p2pop}
+\end{table}
+
+SmolLM's Brier gain replicated, but its correctness AUROC rose only from .9018 to .9042 and the difference interval crossed zero. At 50\% coverage one additional mismatch was accepted. The joint confirmation failed. On Llama, replacing bare-bar mass with the probability of printing bar and LF again improved standalone AUROC, from .453 to .576, a paired gain of .123 $[.033,.211]$. Both calibrated detectors still accepted 214 mismatches among their top 384. The two free-answer benchmarks establish a reproducible Llama scoring effect and bound its practical increment under these baselines. Across the three main closed-book cohorts and three evidence cohorts, Phase II generated 9,984 new model--question answers on a Colab L4, excluding rescoring and archived samples. \evidence{error-detection/popqa-results.md}
+
+\clearpage
+\section{Phase III. What happens to confidence when the source disappears?}\label{sec:phase3}
+
+\subsection{A paired intervention after generation}
+\question{If the answer and its correctness stay fixed, how much does the verifier depend on access to the designated source?}
+We retained one greedy, closed-book answer from each base checkpoint for each of 512 SciQ training, 512 SciQ test and 512 SQuAD validation questions. Each split had a library of 512 distinct source paragraphs. For each question we ran the same question-only TF--IDF retriever twice. The intact run admitted every paragraph. The withdrawal run excluded all entries with the designated source's normalized hash, then returned the highest-ranked remaining paragraph. The vocabulary, document frequencies, frozen answer and correctness label stayed fixed. This identifies the effect of source availability on this retrieval-and-verification procedure. Other paragraphs can still support the answer, and the intact retriever can miss the source.
+
+Withdrawal changed the top passage on 472/512 SciQ test and 392/512 SQuAD questions. On SQuAD, 270 replacements came from the original article. Rebuilding the index after each exclusion agreed with the fixed-index replacement on 995/1,024 held-out queries. Cached question--passage scores covered all but 199 SQuAD replacements per checkpoint, which were scored on GPU. We evaluated normalized exact match and a secondary containment label. The two checkpoints shared the questions. Paired 95\% intervals use 2,000 resamples of source paragraphs on SciQ and of the 48 articles on SQuAD, conditional on the libraries and fitted classifiers. \evidence{missing-evidence/corpus/README.md}
+
+\subsection{Confidence under withdrawal and training for missing evidence}
+\question{Does confidence simply fall on every answer, and can training on both retrieval states protect it?}
+Separate logistic heads trained on SciQ used answer-token likelihood, entropy, length and stopping features, fixed-answer likelihood with and without a passage, two True/False verification orders, lexical overlap, the top retrieval cosine and its margin over the runner-up. Intact training used one row per question. Mixed training used both states with weight one-half each, preserving the weight per distinct question and the regularization scale. The classifiers received no flag identifying withdrawn sources. For independent withdrawal with probability \(d\), expected Brier loss is \((1-d)B_I+dB_R\), where \(I,R\) denote the observed intact and removal states. This integrates over deployment scenarios without multiplying the number of independent questions. \evidence{missing-evidence/calibration-protocol.md}
+
+The Phase II retrieved head in Table~\ref{tab:p2evid} used the retrieved text without the top cosine or margin. The Phase III intact head includes both features, which accounts for the slightly different intact AUROCs on the same answers.\evidence{missing-evidence/calibration/integrity.csv} Table~\ref{tab:withdrawal} gives the short-answer panels and the subsequent BoolQ replication. On both short-answer benchmarks, confidence fell on matches and rose on mismatches. All eight class-specific 95\% intervals excluded zero, and the directions persisted under containment. On Llama/SciQ, confidence among matches moved from .859 to .734 and among mismatches from .263 to .443. The overall mean changed by only \(+.0017\) \([-.0221,+.0277]\), while the mean absolute change per answer was .1924 \([.1750,.2114]\). An unchanged average would therefore have given little indication of the deterioration in ranking.\evidence{missing-evidence/calibration/availability.csv}\evidence{missing-evidence/calibration/state_effects.csv}
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{@{}llrccc@{}}
+\toprule
+Panel & Model & Correct & Mean \(p\), \(I\to R\) & AUROC, \(I\to R\) & \(\Delta G\) [95\% CI]\\
+\midrule
+SciQ  & Qwen  &248& \(.496\to.400\)&\(.941\to.810\)&\(-.338\;[-.382,-.298]\)\\
+SciQ  & Llama &299& \(.611\to.613\)&\(.907\to.784\)&\(-.306\;[-.353,-.257]\)\\
+SQuAD & Qwen  & 41& \(.080\to.082\)&\(.950\to.802\)&\(-.312\;[-.395,-.231]\)\\
+SQuAD & Llama & 78& \(.187\to.226\)&\(.965\to.839\)&\(-.308\;[-.367,-.259]\)\\
+\midrule
+BoolQ & Qwen  &262& \(.489\to.602\)&\(.763\to.622\)&\(-.142\;[-.170,-.113]\)\\
+BoolQ & Llama &333& \(.610\to.605\)&\(.875\to.643\)&\(-.302\;[-.345,-.255]\)\\
+\bottomrule
+\end{tabular}
+\caption{Intact-trained confidence before and after withdrawal. Each row uses the same 512 held-out answers in both states. The gap \(G=E[p\mid Y=1]-E[p\mid Y=0]\) is the discrimination slope. Intervals are paired and pointwise.}\label{tab:withdrawal}
+\end{table}
+
+The empirical Brier identity makes this cancellation interpretable. For correctness prevalence \(\pi\), with empirical moments using denominator \(n\),
+\[
+ B=\pi(1-\pi)+(\bar p-\pi)^2+\operatorname{Var}(p)-2\operatorname{Cov}(p,Y).
+\]
+On Llama/SciQ, the change in squared mean bias was \(+.00009\), the variance change was \(-.07104\), and the change in the covariance term was \(+.14849\). The resulting \(+.07754\) Brier loss was driven by weaker alignment between confidence and correctness. The decomposition describes the observed forecasts without identifying why a replacement moved an individual score. \evidence{missing-evidence/brier-components.csv}
+
+The prespecified adaptation test required negative upper Brier bounds for mixed versus intact training at full withdrawal in all four short-answer panels. On SciQ, the differences were \(-.0167\;[-.0246,-.0090]\) for Qwen and \(-.0033\;[-.0064,-.0005]\) for Llama. On SQuAD they were \(+.0012\;[-.0025,+.0045]\) and \(-.0015\;[-.0039,+.0006]\). The rule failed. Qwen/SciQ also paid \(+.0063\;[+.0010,+.0116]\) under intact retrieval, exceeding the prespecified .010 noninferiority tolerance at its upper bound. Under complete withdrawal, the intact-trained Qwen/SciQ verifier was worse than closed-book scoring by \(+.0206\;[+.0065,+.0354]\). Assignment matters as well. A label-informed, worst-case withdrawal of just 40/512 Qwen/SQuAD sources could erase the verifier's advantage. This sensitivity bound applies to this panel under selective removal. \evidence{missing-evidence/calibration/contrasts.csv} \evidence{missing-evidence/sensitivity/crossings.csv}
+
+\subsection{Passage sufficiency and answer status}
+\question{Can a verifier tell when a replacement is uninformative, and does that improve its answer probabilities?}
+Two three-demonstration prompts distinguished the targets. One saw the question and passage and scored Yes versus No on whether the passage sufficed to answer. The other also saw the proposed answer and scored support and contradiction against an unresolved alternative. The models processed 2,857 distinct question--passage pairs per checkpoint, yielding 5,714 prompts each. At intact retrieval the sufficiency score identified the designated source with AUROC .954/.955 on SciQ/SQuAD for Qwen and .870/.891 for Llama. A blinded single-AI-reviewer audit of 48 stratified replacements also found direct support in alternatives. Among 24 intentionally oversampled passages containing a reference alias, ten directly supported it. A positive raw sufficiency logit recovered three of these ten for Qwen and six for Llama. This sample cannot estimate support prevalence in the full population. \evidence{missing-evidence/corpus/README.md}
+
+The answer-aware judgments added little beyond mixed training with retrieval strength and question-only sufficiency. At 50\% withdrawal the exact-label Brier differences on SciQ/SQuAD were \(-.00002/+.00026\) for Qwen, with both intervals spanning zero. Llama's were \(+.00055\;[+.00008,+.00106]\) and \(+.00081\;[+.00036,+.00125]\). None met the four-panel improvement criterion. Identifying a source can work well even where an additional judgment about the candidate provides little incremental evidence of correctness. \evidence{missing-evidence/status/comparisons.csv}
+
+\subsection{Independent human labels and demonstration order}
+\question{Does the loss of discrimination survive a change of benchmark, answer format and grading?}
+After the short-answer results, the BoolQ protocol fixed 512 training and 512 validation questions per checkpoint. Each model chose Yes or No without a passage. Its choice was then held fixed and compared with the human label. New heads trained on BoolQ used the chosen answer's signed margins, answer direction and retrieval scores. This independently replicates the intervention with benchmark-specific calibration. It does not evaluate transport of SciQ coefficients. The intact search recovered 375/512 designated validation sources. Paired intervals resample questions. \evidence{missing-evidence/boolq/protocol.md}
+
+The last two rows of Table~\ref{tab:withdrawal} show a smaller gap and lower AUROC again. Among the top 256 by confidence, Llama's errors increased from 26 to 67 and Qwen's from 76 to 101. Qwen chose No on 435/512 items although 301 human labels were Yes. Its confidence rose on both correct and incorrect answers, by .0435 \([.0245,.0634]\) and .1854 \([.1644,.2068]\), respectively. The gap narrowed in all six panels, while opposite movements of the two class means occurred in five. Under full removal mixed training improved Brier by .0185 for Qwen and .0159 for Llama. The intact-minus-closed contrast was \(+.0195\;[+.0048,+.0331]\) and \(+.0120\;[-.0045,+.0285]\), respectively. The BoolQ rule requiring both contrasts on both checkpoints failed. \evidence{missing-evidence/boolq/results/shifts.csv} \evidence{missing-evidence/boolq/results/contrasts.csv}
+
+\question{Was Qwen's upward shift on correct answers an artifact of demonstration order?}
+A follow-up reversed the Yes and No demonstration order in the verifier, recalibrated on corresponding training data, and scored the original choices and labels. Reselecting the answer would have flipped 59/512 Qwen and 141/512 Llama choices. With answers fixed, the gap changes remained \(-.153\;[-.183,-.123]\) and \(-.298\;[-.340,-.251]\), respectively. Qwen's correct-answer shift remained positive at \(+.038\;[+.018,+.059]\). Thus the original direction held across the two examined orders despite substantial order sensitivity in the binary choice. \evidence{missing-evidence/boolq/order-results/interaction.csv}
+
+\subsection{A batch-level monitor under domain shift}
+\question{Without correctness labels at deployment, can a batch reveal how much source coverage it has lost?}
+Let \(a,b\) be the mean top-to-runner-up retrieval margins in paired intact and removed calibration runs. An incoming mean \(m\) gives the clipped estimate \(\hat d=\min(1,\max(0,(m-a)/(b-a)))\) for \(a\ne b\). Calibration requires source identities. Deployment uses one observed margin per query. We evaluated five equally weighted removal rates from zero to one and 500 random fixed-size masks per intermediate rate. With SciQ training anchors the monitor had .95 percentage points mean absolute error on SciQ test. On intact SQuAD it reported 75.6\% missing and averaged 39.70 points error, worse than the 30-point constant-50\% baseline. On intact BoolQ it reported 57.2\% missing, with 29.09 points mean error. Same-domain anchors reduced the latter two errors to 5.93 and 3.26 points. The BoolQ comparison kept validation questions and masks identical. The SQuAD comparison used smaller article-disjoint target batches. \evidence{missing-evidence/monitor/overall.csv} \evidence{missing-evidence/monitor/boolq-overall.csv}
+
+A follow-up replaced margins with question-only sufficiency logits. Qwen, despite .955 source-identification AUROC on SQuAD, estimated 66.7\% missing with all sources present and 100.0\% on average with half withdrawn after clipping. Across rates, transferred Qwen and Llama logits had 41.1 and 38.3 points mean absolute error there. Within-domain ranking does not fix the endpoint means required to estimate a deployment prevalence. \evidence{missing-evidence/monitor/semantic-by-rate.csv}
+
+\subsection{Returning to the answer ending under retrieved evidence}
+\question{Once the likelihood of the fixed answer text is known, does its demonstrated ending still help predict correctness?}
+We replayed the answer after retrieved text and five demonstrations of a vertical bar followed by a newline. At the canonical answer-token boundary we summed the probability of two disjoint paths, a next token beginning with bar--newline and an exact bare-bar token followed by a token beginning with newline. The matched comparator already included the answer's mean token log likelihood in that same prompt and the strong mixed verifier. All 2,857 contexts per model supported the replay. The prespecified test required a negative upper Brier bound in all four earlier panels at 50\% withdrawal. Three passed individually (Table~\ref{tab:phase3ending}). Llama/SQuAD illustrates the separation between standalone ranking and incremental probability accuracy. Complete-ending versus bare-bar AUROC rose by .222 \([.135,.299]\), while the incremental Brier estimate was positive and the containment-label difference was \(+.00379\;[+.00018,+.00766]\). \evidence{missing-evidence/boundary/raw_contrasts.csv} \evidence{missing-evidence/boundary/contrasts.csv}
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Panel & Model & Matched content control & Stricter no-passage control\\
+\midrule
+SciQ       & Qwen  &\(-.00414\;[-.00808,-.00058]\)&\(-.000470\;[-.000985,-.000048]\)\\
+SQuAD      & Qwen  &\(-.00234\;[-.00428,-.00081]\)&\(-.000268\;[-.000481,-.000092]\)\\
+SciQ       & Llama &\(-.01027\;[-.01714,-.00401]\)&\(-.002294\;[-.004871,+.000050]\)\\
+SQuAD      & Llama &\( +.00248\;[-.00043,+.00578]\)&\( +.000387\;[-.001655,+.002467]\)\\
+\midrule
+Fresh SciQ & Qwen  &\(-.00236\;[-.00687,+.00150]\)&\(-.000439\;[-.000966,-.000009]\)\\
+Fresh SciQ & Llama &\(-.00365\;[-.01271,+.00377]\)&\(-.002079\;[-.006658,+.001491]\)\\
+\bottomrule
+\end{tabular}
+\caption{Brier difference from adding the contextual complete ending at 50\% withdrawal, with paired 95\% intervals. Both heads in the stricter comparison also receive no-passage answer likelihood and ending probability. Negative values favor adding the contextual ending.}\label{tab:phase3ending}
+\end{table}
+
+\question{How much incremental information survives if the comparator can already score the same ending without the passage?}
+This control was motivated by the earlier Qwen gains. We added answer likelihood and complete-ending probability from the same bar-format question without retrieved text to both competing heads. With only the extra no-passage answer likelihood, the Qwen Brier differences remained \(-.00413\) and \(-.00225\). Adding the no-passage ending absorbed roughly 89\% of the earlier gain on each panel. Duplicating that control feature as a regularization check left differences of \(-.00052\) and \(-.00031\). The attenuation compares fitted predictors. It does not quantify a causal fraction of the model's internal computation. \evidence{missing-evidence/boundary-identity/ablation.csv}
+
+\subsection{Fresh-cohort confirmation with frozen coefficients}
+\question{Would the Qwen gain replicate on newly generated answers under a decision rule fixed before scoring?}
+We selected 256 SciQ questions after excluding overlapping normalized questions and source hashes from the previous training, evaluation and forced-candidate panels. Their 256 sources and 256 older background paragraphs formed a separate library. The top intact result recovered the designated source on 240/256 questions. The confirmation protocol was recorded before the strengthened no-passage estimates were complete. Qwen with the original matched-content comparator remained primary. Llama and the stricter no-passage control were secondary. The primary rule required a negative upper paired 95\% bound for the exact-label, matched-content Brier contrast at 50\% withdrawal. Coefficients were frozen before applying them to the new answers. \evidence{missing-evidence/confirmation/protocol.md}
+
+Qwen matched 130/256 references. Brier moved from .13589 to .13352 but the interval crossed zero. Its AUROC change was \(+.00702\;[-.00040,+.01680]\). The primary confirmation failed. Llama matched 147/256 and its Brier moved from .13865 to .13500, also inconclusive. Its secondary matched-control AUROC gain was \(+.01918\;[+.00008,+.04332]\). The fresh-panel rows in Table~\ref{tab:phase3ending} report all four Brier contrasts. \evidence{missing-evidence/confirmation/results/contrasts.csv}
+
+\question{How stable is the barely negative upper bound on the secondary Qwen comparison?}
+The original 2,000-draw stricter-control interval ended at \(-.000009\). A post-hoc 100,000-draw bootstrap with another seed gave \([-.000963,+.000017]\), and a paired-mean \(t\) interval gave \([-.000932,+.000055]\). Under containment the secondary Qwen estimate was \(-.000544\;[-.001039,-.000093]\) and remained negative across interval methods. Thus this fresh exact-label panel leaves the additional contextual-ending gain unresolved. For error detection, the usable answer-level uncertainty is \(1-\hat p\), with \(\hat p\) calibrated against a defined correctness label. The raw ending probability and the estimated batch withdrawal rate each measure a different event. \evidence{missing-evidence/confirmation/results/interval-sensitivity.csv}
+
+\clearpage
+\section{What survived the three stages?}\label{sec:synthesis}
+\textbf{A reproducible property of the scoring protocol.} In Llama, a single-token proxy for a demonstrated ending gave a below-chance candidate ranking on PopQA and on the independent SciQ candidate panel. Scoring the printed event reversed both rankings. The same correction improved standalone discrimination on two free-answer benchmarks. Answer likelihood already carried most of the usable information in the tested comparisons. In particular, the large SciQ candidate-accuracy change cannot be interpreted as a 48.8-point improvement in detecting the model's own errors.
+
+\textbf{A reproducible failure of a verifier.} External evidence helped a verifier rank frozen answers when a useful passage was retrievable. Withdrawing the designated source weakened its separation of correct from incorrect answers in all six benchmark--checkpoint panels. Figure~\ref{fig:shifts} shows why inspecting only the batch mean can miss this failure. For fixed prevalence \(\pi=P(Y=1)\), the shift in that mean is
+\[
+  \Delta\bar p=\pi\,\Delta\bar p_{\rm correct}
+                +(1-\pi)\,\Delta\bar p_{\rm incorrect}.
+\]
+On Llama/BoolQ, 333 of 512 answers were correct throughout. In the two classes the shifts were $-11.1$ and $+19.1$ percentage points. Their weighted average was $-0.54$ points, while selective risk at 50\% coverage increased from $26/256=10.2\%$ to $67/256=26.2\%$. This is an observable consequence for a decision to release the most trusted half of those answers.
+
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1pt}
+\begin{picture}(410,151)
+\put(126.50,15.00){{\color{rulegray}\line(0,1){115}}}
+\put(126.50,9.00){\makebox(0,0)[t]{\footnotesize\sffamily $-$30}}
+\put(180.00,15.00){{\color{rulegray}\line(0,1){115}}}
+\put(180.00,9.00){\makebox(0,0)[t]{\footnotesize\sffamily $-$20}}
+\put(233.50,15.00){{\color{rulegray}\line(0,1){115}}}
+\put(233.50,9.00){\makebox(0,0)[t]{\footnotesize\sffamily $-$10}}
+\put(287.00,15.00){{\color{rulegray}\line(0,1){115}}}
+\put(287.00,9.00){\makebox(0,0)[t]{\footnotesize\sffamily 0}}
+\put(340.50,15.00){{\color{rulegray}\line(0,1){115}}}
+\put(340.50,9.00){\makebox(0,0)[t]{\footnotesize\sffamily 10}}
+\put(394.00,15.00){{\color{rulegray}\line(0,1){115}}}
+\put(394.00,9.00){\makebox(0,0)[t]{\footnotesize\sffamily 20}}
+\put(113.00,121.00){\makebox(0,0)[r]{\small\sffamily SciQ / Qwen}}
+\put(142.39,121.00){{\color{muted}\line(1,0){180.84}}}
+\put(142.39,121.00){{\color{teal}\circle*{5}}}
+\put(323.23,121.00){{\color{white}\circle*{6}}}
+\put(323.23,121.00){{\color{teal}\circle{6}}}
+\put(235.63,116.60){{\linethickness{1.6pt}\color{ochre}\line(0,1){8.8}}}
+\put(113.00,105.00){\makebox(0,0)[r]{\small\sffamily SciQ / Llama}}
+\put(219.88,105.00){{\color{muted}\line(1,0){163.49}}}
+\put(219.88,105.00){{\color{teal}\circle*{5}}}
+\put(383.38,105.00){{\color{white}\circle*{6}}}
+\put(383.38,105.00){{\color{teal}\circle{6}}}
+\put(287.90,100.60){{\linethickness{1.6pt}\color{ochre}\line(0,1){8.8}}}
+\put(113.00,84.00){\makebox(0,0)[r]{\small\sffamily SQuAD / Qwen}}
+\put(134.50,84.00){{\color{muted}\line(1,0){167.01}}}
+\put(134.50,84.00){{\color{teal}\circle*{5}}}
+\put(301.51,84.00){{\color{white}\circle*{6}}}
+\put(301.51,84.00){{\color{teal}\circle{6}}}
+\put(288.14,79.60){{\linethickness{1.6pt}\color{ochre}\line(0,1){8.8}}}
+\put(113.00,68.00){\makebox(0,0)[r]{\small\sffamily SQuAD / Llama}}
+\put(168.12,68.00){{\color{muted}\line(1,0){164.65}}}
+\put(168.12,68.00){{\color{teal}\circle*{5}}}
+\put(332.77,68.00){{\color{white}\circle*{6}}}
+\put(332.77,68.00){{\color{teal}\circle{6}}}
+\put(307.69,63.60){{\linethickness{1.6pt}\color{ochre}\line(0,1){8.8}}}
+\put(113.00,47.00){\makebox(0,0)[r]{\small\sffamily BoolQ / Qwen}}
+\put(310.25,47.00){{\color{muted}\line(1,0){75.94}}}
+\put(310.25,47.00){{\color{teal}\circle*{5}}}
+\put(386.19,47.00){{\color{white}\circle*{6}}}
+\put(386.19,47.00){{\color{teal}\circle{6}}}
+\put(347.33,42.60){{\linethickness{1.6pt}\color{ochre}\line(0,1){8.8}}}
+\put(113.00,31.00){\makebox(0,0)[r]{\small\sffamily BoolQ / Llama}}
+\put(227.68,31.00){{\color{muted}\line(1,0){161.35}}}
+\put(227.68,31.00){{\color{teal}\circle*{5}}}
+\put(389.03,31.00){{\color{white}\circle*{6}}}
+\put(389.03,31.00){{\color{teal}\circle{6}}}
+\put(284.09,26.60){{\linethickness{1.6pt}\color{ochre}\line(0,1){8.8}}}
+\put(258.00,143.00){\makebox(0,0){\small\sffamily Change in confidence (percentage points)}}
+\end{picture}
+\caption{Change in mean predicted correctness after source withdrawal, in percentage points. Filled circles show correct answers, open circles incorrect answers, and short vertical strokes all answers. Every row follows the same 512 answers through both states. The difference between the two circle positions gives the paired change in the discrimination slope reported with intervals in Table~\ref{tab:withdrawal}.}\label{fig:shifts}
+\end{figure}
+
+\textbf{What the confirmation tests settle.} The prospective SciQ candidate test confirmed the Llama scoring reversal. SmolLM's independent PopQA experiment did not meet the combined AUROC and Brier requirement. The separate fresh SciQ experiment did not meet its primary Qwen Brier requirement for the passage-conditioned ending. The latter two studies had point estimates compatible with a small benefit. The available intervals leave its size unresolved. These distinctions support a methodological contribution about the event being scored and a fixed-answer audit of missing evidence. They do not establish a broadly superior detector.
+
+\subsection{The next experiment}
+\question{Which part of the change in confidence tracks the truth of the answer, and which part tracks what the retrieved passage supports?}
+Collect a new panel before examining scores. Have independent, blinded reviewers judge the factual correctness of each fixed answer. In a separate task, have them label whether each passage supports it, contradicts it or leaves it unresolved. Include valid alternative sources, plausible distractors, misleading overlap and conflicting passages. Keep a naturally sampled panel to estimate ordinary risk alongside the enriched cases used to separate mechanisms. This addresses both false exact mismatches and unobserved support in replacement passages.
+
+Freeze the retrieval library, the verifier and its comparator before evaluating a new domain and an instruction-tuned checkpoint. Cross passage type with multiple prespecified printed endings. Give both models the same content likelihood and no-passage ending score, and compare their paired Brier loss when only one receives the passage-conditioned ending. Prespecify one primary contrast and secondary risk at fixed coverage or review budget. Report errors accepted, confidence intervals by source article and agreement between the annotators. The fresh Qwen paired standard deviation of about .035 implies roughly 2,400 \emph{independent} questions for 80\% power to resolve a .002 Brier difference under a two-sided normal approximation at \(\alpha=.05\). Clustering and uncertainty from refitting require a separate sizing allowance.\evidence{missing-evidence/next-experiment.md}
+
+The batch monitor needs a different test. Hold source availability constant while changing topic mix, then remove documents by topic or date. Compare lexical and dense retrieval on a larger index and count false alarms on the intact batches. For the sparse-feature branch, repeat the identical-answer intervention on nonbinary answers and test whether a direction changes preference for the correct answer after controlling for a general tendency to stop. For the repeated-sampling branch, use independent human judgments of consistently wrong answers to measure selective risk at a threshold fixed in advance.
+
+\textbf{Scope.} Three base checkpoints contributed to the closed-book work, and two contributed to the main source intervention. The latter used small benchmark-enriched libraries and a lexical retriever. Excluding a designated paragraph can leave another valid source accessible. The original replication retained summary tables for 3,000 external generations, and most open-ended labels came from benchmark text or an automatic scorer. Budgets were simulated by assigning recorded checks. Performance under serving-latency constraints, large indexes and adversarial evidence remains open.
+
+\clearpage
+\section{Evidence and reproducibility}\label{sec:evidence}
+{\raggedright
+\textbf{Primary project reports.} The three local reports are \nolinkurl{pipeline/termination/final-report.md}, \nolinkurl{pipeline/error-detection/final-report.md} and \nolinkurl{pipeline/missing-evidence/final-report.md}, relative to \nolinkurl{uq_experiment_C_full}. The original status and paired replication intervals are in \nolinkurl{uq_experiment_C/README.md} and \nolinkurl{uq_experiment_C/results/replication/rep_boot.csv}. The literature notes for each stage are in \nolinkurl{research/}. The experiment accounts and saved tables supply the measurements in this report.
+
+\textbf{Compute and denominators.} Phase I recorded 17 timed NVIDIA L4 runs, totaling 1,193 seconds of program time including model loading. Phase II produced 9,984 new model--question answers, comprising nine closed-book runs of 768 and six evidence runs of 512. Its archive reanalyses and repeated scoring of these texts add no new questions. Phase III recorded 14 L4 scoring runs and 2,560 new model answers, comprising 2,048 BoolQ choices across training and validation and 512 fresh SciQ answers across both models. Each Phase III checkpoint saw 1,792 distinct held-out questions across the four panels. The shared questions, two retrieval states, multiple token paths, verifier prompts and bootstrap draws are not independent generations.
+
+\textbf{Reproduction.} Phase I archives its runner settings and analysis in \nolinkurl{termination/implementation-log.md}. The Phase II and III \nolinkurl{reproduce.md} files contain executable commands, expected inputs and output locations. The project preserves per-run metadata and hashes for the new scores. The directory below is relative to \nolinkurl{uq_experiment_C_full/pipeline/}. Superscripts in the text link to the corresponding entries. The LaTeX file contains its own tables, vector figure and bibliography and can be compiled independently of this directory.
+\par}
+
+{\small
+\setlength{\parskip}{.14em}
+\par\addvspace{.7em}\noindent{\sffamily\bfseries I. Termination}\par\nobreak
+\artifact{1}{termination/experiments/archive-audit/external-datasets.csv}
+\artifact{2}{termination/experiments/archive-audit/row-level-prr.csv}
+\artifact{3}{termination/experiments/archive-audit/shift-summary.csv}
+\artifact{4}{termination/experiments/paired-answers/outputs/lexical-slices.csv}
+\artifact{5}{termination/experiments/paired-answers/outputs/tokenization.csv}
+\artifact{6}{termination/experiments/latent-steering/README.md}
+\artifact{7}{termination/experiments/generated-errors/outputs/additive.json}
+\artifact{8}{termination/experiments/archive-audit/coqa-story-bootstrap.csv}
+\artifact{9}{termination/experiments/binary-transfer/outputs/boolq-transfer.json}
+\artifact{10}{termination/experiments/sciq-confirmation/protocol.md}
+\artifact{11}{termination/experiments/sciq-confirmation/outputs/sciq-results.csv}
+\par\addvspace{.7em}\noindent{\sffamily\bfseries II. Generated-answer error detection}\par\nobreak
+\artifact{12}{error-detection/evidence/README.md}
+\artifact{13}{error-detection/archive-transfer.md}
+\artifact{14}{error-detection/evaluation-protocol.md}
+\artifact{15}{error-detection/runner-protocol.md}
+\artifact{16}{error-detection/fresh-results.md}
+\artifact{17}{error-detection/semantic-evaluation.md}
+\artifact{18}{error-detection/reference-audit/README.md}
+\artifact{19}{error-detection/evidence-results.md}
+\artifact{20}{error-detection/retrieval/report.md}
+\artifact{21}{error-detection/retrieval/answer-confidence/budget.csv}
+\artifact{22}{error-detection/popqa-results.md}
+\par\addvspace{.7em}\noindent{\sffamily\bfseries III. Source withdrawal}\par\nobreak
+\artifact{23}{missing-evidence/corpus/README.md}
+\artifact{24}{missing-evidence/calibration-protocol.md}
+\artifact{25}{missing-evidence/calibration/integrity.csv}
+\artifact{26}{missing-evidence/calibration/availability.csv}
+\artifact{27}{missing-evidence/calibration/state_effects.csv}
+\artifact{28}{missing-evidence/brier-components.csv}
+\artifact{29}{missing-evidence/calibration/contrasts.csv}
+\artifact{30}{missing-evidence/sensitivity/crossings.csv}
+\artifact{31}{missing-evidence/status/comparisons.csv}
+\artifact{32}{missing-evidence/boolq/protocol.md}
+\artifact{33}{missing-evidence/boolq/results/shifts.csv}
+\artifact{34}{missing-evidence/boolq/results/contrasts.csv}
+\artifact{35}{missing-evidence/boolq/order-results/interaction.csv}
+\artifact{36}{missing-evidence/monitor/overall.csv}
+\artifact{37}{missing-evidence/monitor/boolq-overall.csv}
+\artifact{38}{missing-evidence/monitor/semantic-by-rate.csv}
+\artifact{39}{missing-evidence/boundary/raw_contrasts.csv}
+\artifact{40}{missing-evidence/boundary/contrasts.csv}
+\artifact{41}{missing-evidence/boundary-identity/ablation.csv}
+\artifact{42}{missing-evidence/confirmation/protocol.md}
+\artifact{43}{missing-evidence/confirmation/results/contrasts.csv}
+\artifact{44}{missing-evidence/confirmation/results/interval-sensitivity.csv}
+\artifact{45}{missing-evidence/next-experiment.md}
+}
+\begin{thebibliography}{9}
+\small
+\bibitem{probedrift} J.~Stacey, H.~Orgad, K.~Inui, B.~Heinzerling and N.~S.~Moosavi. \emph{A Robust Evaluation of Probe Robustness: Lessons for Reliable OOD Uncertainty Quantification}. EMNLP, 2026. \href{https://aclanthology.org/2026.emnlp-main.2343/}{ACL Anthology}.
+\bibitem{llamascope} Z.~He et al. \emph{Llama Scope: Extracting Millions of Features from Llama-3.1-8B with Sparse Autoencoders}. 2024. \href{https://arxiv.org/abs/2410.20526}{arXiv:2410.20526}.
+\bibitem{tokenpaths} N.~Chirkova, G.~Kruszewski, J.~Rozen and M.~Dymetman. \emph{Should you marginalize over possible tokenizations?} ACL, 2023. \href{https://aclanthology.org/2023.acl-short.1/}{ACL Anthology}.
+\bibitem{lmpp} R.~Vashurin et al. \emph{Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph}. TACL, 13:220--248, 2025. \href{https://arxiv.org/abs/2406.15627}{arXiv:2406.15627}.
+\bibitem{huo} S.~Huo, N.~Arabzadeh and C.~L.~A.~Clarke. \emph{Retrieving Supporting Evidence for LLMs Generated Answers}. 2023. \href{https://arxiv.org/abs/2306.13781}{arXiv:2306.13781}.
+\bibitem{joren} H.~Joren, J.~Zhang, C.-S.~Ferng, D.-C.~Juan, A.~Taly and C.~Rashtchian. \emph{Sufficient Context: A New Lens on Retrieval Augmented Generation Systems}. 2025 revision. \href{https://arxiv.org/abs/2411.06037}{arXiv:2411.06037}.
+\bibitem{franq} E.~Fadeeva et al. \emph{Faithfulness-Aware Uncertainty Quantification for Fact-Checking the Output of Retrieval-Augmented Generation}. Findings of ACL, 2026. \href{https://aclanthology.org/2026.findings-acl.338/}{ACL Anthology}.
+\end{thebibliography}
+\end{document}
+

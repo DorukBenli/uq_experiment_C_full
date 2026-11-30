@@ -1,0 +1,11 @@
+# Which answers are worth verifying?
+
+This follow-up was specified before the evidence study produced test predictions. It uses the probability each model assigns to its own answer being correct to make a second decision. If only a quarter of answers can receive a passage check, can uncertainty direct those checks to the cases where they improve probability estimates most?
+
+Use the SciQ-trained closed-book estimator and the SciQ-trained estimator that scores a fixed answer against the top passage returned by TF-IDF. Reuse the two estimators unchanged on SciQ test and SQuAD validation. At each budget, check the answers whose closed-book probabilities are closest to 0.5, breaking ties by a fixed hash of question ID. A checked item receives its retrieved-evidence estimate. All other items keep their closed-book probability. This is a batch allocation policy that observes all closed-book probabilities before allocating calls.
+
+The primary budget is 25% of answers. Display 10% and 50% as secondary. Report the achieved Brier reduction compared with checking nothing and the advantage over selecting the same number of items uniformly at random. Uniform allocation's expected Brier loss is the convex combination of the two fully observed endpoint losses at the actual budget. Each question and each model has both endpoint measurements. Also report the fraction of the all-checked Brier improvement retained when the denominator is positive. Form pointwise 95% intervals for absolute improvements by paired resampling of SQuAD articles or SciQ passages, conditional on the fitted estimators and realized allocation.
+
+This is a retrospective simulation of calls on already scored answers. It measures a reduction in passage checks. It does not estimate wall-clock speedup, granular token cost, or an optimal routing policy. A positive result on one model or one destination alone is exploratory. Evaluate exact match first and use containment as a sensitivity check.
+
+After inspecting the primary outcome, we also compared to spending the same budget on the answers with the *greatest estimated error probability*. This operational alternative uses the same starting probabilities and answer checks. It is an exploratory comparator selected after the four results above were known.
