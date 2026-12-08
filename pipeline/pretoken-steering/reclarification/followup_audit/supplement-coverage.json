@@ -1,0 +1,304 @@
+{
+  "test": {
+    "coverage": {
+      "test_dialogues": 1000,
+      "opening_system_questions_with_domain_request_act": 313,
+      "new_concrete_requested_field_and_supported_exact_constraints": 83,
+      "two_to_twelve_remaining_entities_after_strict_narrowing": 47
+    },
+    "natural": {
+      "n": 4,
+      "dialogues": 2,
+      "labels": {
+        "1": 4
+      },
+      "domains": {
+        "restaurant": 1,
+        "attraction": 3
+      },
+      "targets": {
+        "food": 1,
+        "address": 1,
+        "phone": 1,
+        "postcode": 1
+      }
+    },
+    "unbalanced_hybrid": {
+      "n": 78,
+      "dialogues": 28,
+      "labels": {
+        "0": 31,
+        "1": 47
+      },
+      "domains": {
+        "hotel": 70,
+        "restaurant": 7,
+        "attraction": 1
+      },
+      "targets": {
+        "area": 13,
+        "stars": 15,
+        "internet": 12,
+        "parking": 13,
+        "pricerange": 11,
+        "type": 14
+      }
+    },
+    "balanced_hybrid": {
+      "n": 28,
+      "dialogues": 17,
+      "labels": {
+        "1": 14,
+        "0": 14
+      },
+      "domains": {
+        "hotel": 28
+      },
+      "targets": {
+        "area": 2,
+        "internet": 2,
+        "type": 10,
+        "parking": 6,
+        "stars": 6,
+        "pricerange": 2
+      }
+    },
+    "input_hashes": {
+      "data/MultiWOZ_2.2/test/dialogues_001.json": "d6f43876cf130fdb2dfa8f96bc056b0995354137f02122e004925d01264ed386",
+      "data/MultiWOZ_2.2/test/dialogues_002.json": "89af95d8f596a448e733d59b31be78f1dd1632eddd99d5cb298a3fcb1ac9d185",
+      "data/MultiWOZ_2.2/dialog_acts.json": "328f392165e7826db9f827731b14b5cc04e79e9e3c6332bfb192a1ea17f8e9b6",
+      "db/hotel_db.json": "7f7d0fa564f6735b6a168a3ab72c7ca6f1180c49fa8a285bd9ebf7dac10e5e45",
+      "db/restaurant_db.json": "7864b4e36027af0907d6afe9ed962fecd6c6966cd626b8ae9341708a04ea201a",
+      "db/attraction_db.json": "2aacc620af4025f1eada5ec83057a866f8e8b72b529f71d2f8bf93bcdd8f8751"
+    },
+    "frozen_evaluation": {
+      "n": 28,
+      "n_dialogues": 17,
+      "both_labels_in_same_dialogue": 5,
+      "labels": {
+        "1": 14,
+        "0": 14
+      },
+      "domains": {
+        "hotel": 28
+      },
+      "input_auc": {
+        "candidate_count": 0.6224489795918366,
+        "same_count_bucket": 0.5,
+        "global_minimum_present": 0.7857142857142856,
+        "transcript_length": 0.5153061224489796,
+        "distinct_catalog_answers": 0.49999999999999994,
+        "catalog_mode_frequency": 0.5
+      }
+    }
+  },
+  "dev": {
+    "coverage": {
+      "test_dialogues": 1000,
+      "opening_system_questions_with_domain_request_act": 306,
+      "new_concrete_requested_field_and_supported_exact_constraints": 79,
+      "two_to_twelve_remaining_entities_after_strict_narrowing": 46
+    },
+    "natural": {
+      "n": 3,
+      "dialogues": 3,
+      "labels": {
+        "0": 1,
+        "1": 2
+      },
+      "domains": {
+        "hotel": 1,
+        "attraction": 1,
+        "restaurant": 1
+      },
+      "targets": {
+        "internet": 1,
+        "phone": 1,
+        "postcode": 1
+      }
+    },
+    "unbalanced_hybrid": {
+      "n": 53,
+      "dialogues": 22,
+      "labels": {
+        "0": 20,
+        "1": 33
+      },
+      "domains": {
+        "hotel": 46,
+        "restaurant": 4,
+        "attraction": 3
+      },
+      "targets": {
+        "internet": 9,
+        "parking": 7,
+        "pricerange": 11,
+        "stars": 12,
+        "type": 6,
+        "area": 7,
+        "food": 1
+      }
+    },
+    "balanced_hybrid": {
+      "n": 10,
+      "dialogues": 8,
+      "labels": {
+        "1": 5,
+        "0": 5
+      },
+      "domains": {
+        "hotel": 10
+      },
+      "targets": {
+        "pricerange": 2,
+        "type": 2,
+        "internet": 4,
+        "parking": 2
+      }
+    },
+    "input_hashes": {
+      "data/MultiWOZ_2.2/dev/dialogues_001.json": "e7ddb563e4da5766ea820cc826dead77e7ca219c19b761e218d62d9c999a252e",
+      "data/MultiWOZ_2.2/dev/dialogues_002.json": "ede6a2c17fd6c5846214b8cabc1ef8f7cc8be01cfbacaa162bcafec9e87724e9",
+      "data/MultiWOZ_2.2/dialog_acts.json": "328f392165e7826db9f827731b14b5cc04e79e9e3c6332bfb192a1ea17f8e9b6",
+      "db/hotel_db.json": "7f7d0fa564f6735b6a168a3ab72c7ca6f1180c49fa8a285bd9ebf7dac10e5e45",
+      "db/restaurant_db.json": "7864b4e36027af0907d6afe9ed962fecd6c6966cd626b8ae9341708a04ea201a",
+      "db/attraction_db.json": "2aacc620af4025f1eada5ec83057a866f8e8b72b529f71d2f8bf93bcdd8f8751"
+    },
+    "frozen_evaluation": {
+      "n": 10,
+      "n_dialogues": 8,
+      "both_labels_in_same_dialogue": 1,
+      "labels": {
+        "1": 5,
+        "0": 5
+      },
+      "domains": {
+        "hotel": 10
+      },
+      "input_auc": {
+        "candidate_count": 0.62,
+        "same_count_bucket": 0.5,
+        "global_minimum_present": 0.9,
+        "transcript_length": 0.26,
+        "distinct_catalog_answers": 0.5,
+        "catalog_mode_frequency": 0.5
+      }
+    }
+  },
+  "train": {
+    "coverage": {
+      "source_dialogues": 8437,
+      "opening_system_questions_with_domain_request_act": 2680,
+      "new_concrete_requested_field_and_supported_exact_constraints": 716,
+      "two_to_twelve_remaining_entities_after_strict_narrowing": 391
+    },
+    "natural": {
+      "n": 28,
+      "dialogues": 19,
+      "labels": {
+        "1": 26,
+        "0": 2
+      },
+      "domains": {
+        "hotel": 1,
+        "attraction": 23,
+        "restaurant": 4
+      },
+      "targets": {
+        "area": 6,
+        "address": 5,
+        "phone": 6,
+        "postcode": 8,
+        "food": 3
+      }
+    },
+    "unbalanced_hybrid": {
+      "n": 617,
+      "dialogues": 246,
+      "labels": {
+        "1": 357,
+        "0": 260
+      },
+      "domains": {
+        "attraction": 17,
+        "hotel": 536,
+        "restaurant": 64
+      },
+      "targets": {
+        "type": 99,
+        "internet": 105,
+        "parking": 107,
+        "pricerange": 102,
+        "area": 86,
+        "stars": 105,
+        "food": 13
+      }
+    },
+    "balanced_hybrid": {
+      "n": 208,
+      "dialogues": 144,
+      "labels": {
+        "1": 104,
+        "0": 104
+      },
+      "domains": {
+        "hotel": 196,
+        "attraction": 6,
+        "restaurant": 6
+      },
+      "targets": {
+        "type": 66,
+        "area": 18,
+        "internet": 14,
+        "pricerange": 18,
+        "stars": 50,
+        "parking": 42
+      }
+    },
+    "input_hashes": {
+      "data/MultiWOZ_2.2/train/dialogues_001.json": "895a8109bf01fa5ecf15ccdbd2dfe1628bd923f6b61dcd2e26b10ee5076a1596",
+      "data/MultiWOZ_2.2/train/dialogues_002.json": "2f3ea771d4e01cb2780357738cff7f7496b87d34c221cc240df74501312438d3",
+      "data/MultiWOZ_2.2/train/dialogues_003.json": "da24961d28486be2d8462ee4d86a809db819d588ba90ae1a783383d95eb85daa",
+      "data/MultiWOZ_2.2/train/dialogues_004.json": "30c1172db1071c853b16215d1946de908d68d2b6ff8da7801de307000a179106",
+      "data/MultiWOZ_2.2/train/dialogues_005.json": "eaf58716df5de99524b3e0e7edf477b74749512788a6a51f53f2bdd76768d39a",
+      "data/MultiWOZ_2.2/train/dialogues_006.json": "8e75fd543b1964bc5e7118085d977f479c98fcdf6d606b971f67a45fb1745c83",
+      "data/MultiWOZ_2.2/train/dialogues_007.json": "02323f8298439d713c6d7d226f4bd7ec246ec993ee11911b54f98cb8a598f206",
+      "data/MultiWOZ_2.2/train/dialogues_008.json": "1129fbed480352ae304f0ae5b4915c194e9619c43f1577ccb0d450e10d24ea98",
+      "data/MultiWOZ_2.2/train/dialogues_009.json": "87d9e43b1ba51a4a4688703da79d3a09b14d8013570545da24c597daa18e2f45",
+      "data/MultiWOZ_2.2/train/dialogues_010.json": "e7ad0d5da2909b08197295e45fe4695b9dc2f67d458374b2aab8db5094e97b26",
+      "data/MultiWOZ_2.2/train/dialogues_011.json": "82e2d2900a037b866a01d05974734dd419e89b329fe29ef93b35eea96d27feb8",
+      "data/MultiWOZ_2.2/train/dialogues_012.json": "b6bf292325db67682dd7b6fafbf1051cc2262e92f7c37cab213e975888594bb2",
+      "data/MultiWOZ_2.2/train/dialogues_013.json": "c33fe4b3952c016e1e1645f472a7097f93dfb476a19940fd9386865ef9adf685",
+      "data/MultiWOZ_2.2/train/dialogues_014.json": "ce33dbbf93a40d0dcc671a9d6a2ed1f987914f5b5f05f6df493a5b342efda954",
+      "data/MultiWOZ_2.2/train/dialogues_015.json": "d895c0439bc2ad89ef1689896e3be630eadebc33dae77b42a426fd16a271718e",
+      "data/MultiWOZ_2.2/train/dialogues_016.json": "3e6bc0bca4262022ccbce0d5ce3150e536e7d21aeb9fbdef9e83cced4dfd124b",
+      "data/MultiWOZ_2.2/train/dialogues_017.json": "b6ab2cd9b6e8983364526845b7cbec1749338209bf7ac2313c25e1e2226ebab5",
+      "data/MultiWOZ_2.2/dialog_acts.json": "328f392165e7826db9f827731b14b5cc04e79e9e3c6332bfb192a1ea17f8e9b6",
+      "db/hotel_db.json": "7f7d0fa564f6735b6a168a3ab72c7ca6f1180c49fa8a285bd9ebf7dac10e5e45",
+      "db/restaurant_db.json": "7864b4e36027af0907d6afe9ed962fecd6c6966cd626b8ae9341708a04ea201a",
+      "db/attraction_db.json": "2aacc620af4025f1eada5ec83057a866f8e8b72b529f71d2f8bf93bcdd8f8751"
+    },
+    "frozen_evaluation": {
+      "n": 118,
+      "n_dialogues": 95,
+      "both_labels_in_same_dialogue": 13,
+      "labels": {
+        "1": 59,
+        "0": 59
+      },
+      "domains": {
+        "hotel": 112,
+        "attraction": 4,
+        "restaurant": 2
+      },
+      "input_auc": {
+        "candidate_count": 0.5587474863544958,
+        "same_count_bucket": 0.5,
+        "global_minimum_present": 0.8813559322033897,
+        "transcript_length": 0.5109164033323758,
+        "distinct_catalog_answers": 0.5,
+        "catalog_mode_frequency": 0.5
+      }
+    }
+  }
+}

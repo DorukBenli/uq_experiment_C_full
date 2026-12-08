@@ -1,0 +1,751 @@
+[
+  {
+    "dialogue_id": "MUL0841.json",
+    "id": "MUL0841.json/food",
+    "raw_turns": [
+      "I am looking for a restaurant in the west part of town.",
+      "What type of food are you looking for and what price range?",
+      "I am looking for a restaurant in the moderate price range and the food type for those restaurants."
+    ],
+    "label": 1,
+    "domain": "restaurant",
+    "target": "food",
+    "n_eligible": 3,
+    "answers": [
+      "british",
+      "indian",
+      "italian"
+    ],
+    "split": "test"
+  },
+  {
+    "dialogue_id": "PMUL1330.json",
+    "id": "PMUL1330.json/address",
+    "raw_turns": [
+      "We would like to visit a museum while we are in town.",
+      "Okay, that sounds fun! What area are you going to be in?",
+      "We will be in the centre area. What do you suggest? Please provide phone number, postcode, and address."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "address",
+    "n_eligible": 11,
+    "answers": [
+      "10 king s parade",
+      "39 fitzroy street",
+      "6 trinity street",
+      "98 king street",
+      "anglia ruskin university, east road",
+      "free school lane",
+      "gwydir street, no. 5 dale's brewery",
+      "lensfield road",
+      "trumpington street",
+      "unit su43, grande arcade, saint andrews street",
+      "university of cambridge, downing street"
+    ],
+    "split": "test"
+  },
+  {
+    "dialogue_id": "PMUL1330.json",
+    "id": "PMUL1330.json/phone",
+    "raw_turns": [
+      "We would like to visit a museum while we are in town.",
+      "Okay, that sounds fun! What area are you going to be in?",
+      "We will be in the centre area. What do you suggest? Please provide phone number, postcode, and address."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "phone",
+    "n_eligible": 11,
+    "answers": [
+      "01223307402",
+      "01223311687",
+      "01223314960",
+      "01223324222",
+      "01223330906",
+      "01223332900",
+      "01223333516",
+      "01223336540",
+      "01223357708",
+      "01223365454",
+      "01245493131"
+    ],
+    "split": "test"
+  },
+  {
+    "dialogue_id": "PMUL1330.json",
+    "id": "PMUL1330.json/postcode",
+    "raw_turns": [
+      "We would like to visit a museum while we are in town.",
+      "Okay, that sounds fun! What area are you going to be in?",
+      "We will be in the centre area. What do you suggest? Please provide phone number, postcode, and address."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "postcode",
+    "n_eligible": 11,
+    "answers": [
+      "cb11er",
+      "cb11ln",
+      "cb11pt",
+      "cb12lj",
+      "cb21er",
+      "cb21rb",
+      "cb21sj",
+      "cb21su",
+      "cb23bj",
+      "cb23dz",
+      "cb23rh"
+    ],
+    "split": "test"
+  },
+  {
+    "dialogue_id": "MUL0625.json",
+    "id": "MUL0625.json/internet",
+    "raw_turns": [
+      "I'm looking for a place to stay looking for a moderate price range and should have at least a star of 4",
+      "Alright, you have 11 options. What area would you like to stay in? Do you require internet or parking?",
+      "I would prefer a hotel in the north with free parking. I do not care about internet."
+    ],
+    "label": 0,
+    "domain": "hotel",
+    "target": "internet",
+    "n_eligible": 6,
+    "answers": [
+      "yes"
+    ],
+    "split": "dev"
+  },
+  {
+    "dialogue_id": "MUL1034.json",
+    "id": "MUL1034.json/phone",
+    "raw_turns": [
+      "I'm looking for a museum to go to.",
+      "There are a total of 23 museums in Cambridge. Is there a particular area of town you are wanting to visit?",
+      "Yes, could you please make sure it is located in the downtown area. And could you let me know the entrance fee and phone number?"
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "phone",
+    "n_eligible": 11,
+    "answers": [
+      "01223307402",
+      "01223311687",
+      "01223314960",
+      "01223324222",
+      "01223330906",
+      "01223332900",
+      "01223333516",
+      "01223336540",
+      "01223357708",
+      "01223365454",
+      "01245493131"
+    ],
+    "split": "dev"
+  },
+  {
+    "dialogue_id": "SNG0651.json",
+    "id": "SNG0651.json/postcode",
+    "raw_turns": [
+      "Hi there. I'm trying to impress my girlfriend and was wondering if there might be a really nice british restaurant in town?",
+      "Is there a particular area in town or a particular price range you are targeting?",
+      "Not really, if you find a suitable one, please give me the postcode."
+    ],
+    "label": 1,
+    "domain": "restaurant",
+    "target": "postcode",
+    "n_eligible": 6,
+    "answers": [
+      "cb21rg",
+      "cb21sj",
+      "cb30df",
+      "cb30lx",
+      "cb41ha",
+      "cb58pa"
+    ],
+    "split": "dev"
+  },
+  {
+    "dialogue_id": "MUL0075.json",
+    "id": "MUL0075.json/area",
+    "raw_turns": [
+      "I'd like a place to say that is a guesthouse type, and includes free wifi.",
+      "There are many matches to your request. Do you have a preference in area or star rating?",
+      "I have no preference for area but I am looking for something with a 4 star rating and moderately priced."
+    ],
+    "label": 1,
+    "domain": "hotel",
+    "target": "area",
+    "n_eligible": 11,
+    "answers": [
+      "east",
+      "north",
+      "south"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "MUL0407.json",
+    "id": "MUL0407.json/address",
+    "raw_turns": [
+      "I'm looking for an entertaining place to go this evening in the Cambridge area, please.",
+      "There are 79 attractions in Cambridge. Can I narrow your search by area and/or type?",
+      "How about a theatre in the centre? I will need an address and phone number too please."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "address",
+    "n_eligible": 4,
+    "answers": [
+      "6 saint edward's passage",
+      "anglia ruskin enterprise, east road",
+      "park street",
+      "wheeler street"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "MUL0407.json",
+    "id": "MUL0407.json/phone",
+    "raw_turns": [
+      "I'm looking for an entertaining place to go this evening in the Cambridge area, please.",
+      "There are 79 attractions in Cambridge. Can I narrow your search by area and/or type?",
+      "How about a theatre in the centre? I will need an address and phone number too please."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "phone",
+    "n_eligible": 4,
+    "answers": [
+      "01223300085",
+      "01223357851",
+      "01223503333",
+      "08451962320"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "MUL1155.json",
+    "id": "MUL1155.json/phone",
+    "raw_turns": [
+      "Hi, I'll be traveling to cambridge and am excited to find some places to go. Can you help me?",
+      "I will be more than happy to assist you. Please tell me what kind of attractions you are interested in? There are many categories of attractions in the Cambridge area.",
+      "im looking for a museum in the centre. may i also have the postcode and phone number for them as well?"
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "phone",
+    "n_eligible": 11,
+    "answers": [
+      "01223307402",
+      "01223311687",
+      "01223314960",
+      "01223324222",
+      "01223330906",
+      "01223332900",
+      "01223333516",
+      "01223336540",
+      "01223357708",
+      "01223365454",
+      "01245493131"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "MUL1155.json",
+    "id": "MUL1155.json/postcode",
+    "raw_turns": [
+      "Hi, I'll be traveling to cambridge and am excited to find some places to go. Can you help me?",
+      "I will be more than happy to assist you. Please tell me what kind of attractions you are interested in? There are many categories of attractions in the Cambridge area.",
+      "im looking for a museum in the centre. may i also have the postcode and phone number for them as well?"
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "postcode",
+    "n_eligible": 11,
+    "answers": [
+      "cb11er",
+      "cb11ln",
+      "cb11pt",
+      "cb12lj",
+      "cb21er",
+      "cb21rb",
+      "cb21sj",
+      "cb21su",
+      "cb23bj",
+      "cb23dz",
+      "cb23rh"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "MUL2352.json",
+    "id": "MUL2352.json/phone",
+    "raw_turns": [
+      "I would like to get information about some tourist attractions in Cambridge, especially those located in town.",
+      "We have many wonderful attractions in the area. Is there a specific type of attraction or area you are looking for perhaps?",
+      "I am looking for a nightclub in the centre and a phone number."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "phone",
+    "n_eligible": 5,
+    "answers": [
+      "01223364222",
+      "01223477900",
+      "01223519224",
+      "01223842725",
+      "07782218745"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "MUL2402.json",
+    "id": "MUL2402.json/postcode",
+    "raw_turns": [
+      "I'm looking for an attraction which should be in the east a museum if possible.",
+      "There are 5 attractions what are of town would you prefer?",
+      "A museum located east side. Can I get the postcode, phone number and is there an admission fee?"
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "postcode",
+    "n_eligible": 4,
+    "answers": [
+      "cb13ef",
+      "cb13ew",
+      "cb15dh",
+      "cb58ld"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL1380.json",
+    "id": "PMUL1380.json/address",
+    "raw_turns": [
+      "I would like to find an attraction.",
+      "Absolutely! Do you have any particular attraction type in mind? Maybe a specific area?",
+      "Yes I am looking for architecture and will need the address, postcode and phone number of the attraction."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "address",
+    "n_eligible": 5,
+    "answers": [
+      "jesus lane",
+      "little saint mary's lane",
+      "market square",
+      "market street",
+      "trinity lane"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL1380.json",
+    "id": "PMUL1380.json/phone",
+    "raw_turns": [
+      "I would like to find an attraction.",
+      "Absolutely! Do you have any particular attraction type in mind? Maybe a specific area?",
+      "Yes I am looking for architecture and will need the address, postcode and phone number of the attraction."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "phone",
+    "n_eligible": 5,
+    "answers": [
+      "01223332320",
+      "01223350914",
+      "01223355397",
+      "01223366202",
+      "01223452587"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL1380.json",
+    "id": "PMUL1380.json/postcode",
+    "raw_turns": [
+      "I would like to find an attraction.",
+      "Absolutely! Do you have any particular attraction type in mind? Maybe a specific area?",
+      "Yes I am looking for architecture and will need the address, postcode and phone number of the attraction."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "postcode",
+    "n_eligible": 5,
+    "answers": [
+      "cb21qy",
+      "cb21tt",
+      "cb23nz",
+      "cb23pq",
+      "cb58bs"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL2354.json",
+    "id": "PMUL2354.json/phone",
+    "raw_turns": [
+      "Where is a museum that is located in the Cambridge centre?",
+      "There are museum through cambridge, 23 total options. Any preference for area?",
+      "I would like a museum near the centre. Could you please tell me the fee, phone number, and postal code."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "phone",
+    "n_eligible": 11,
+    "answers": [
+      "01223307402",
+      "01223311687",
+      "01223314960",
+      "01223324222",
+      "01223330906",
+      "01223332900",
+      "01223333516",
+      "01223336540",
+      "01223357708",
+      "01223365454",
+      "01245493131"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL2354.json",
+    "id": "PMUL2354.json/postcode",
+    "raw_turns": [
+      "Where is a museum that is located in the Cambridge centre?",
+      "There are museum through cambridge, 23 total options. Any preference for area?",
+      "I would like a museum near the centre. Could you please tell me the fee, phone number, and postal code."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "postcode",
+    "n_eligible": 11,
+    "answers": [
+      "cb11er",
+      "cb11ln",
+      "cb11pt",
+      "cb12lj",
+      "cb21er",
+      "cb21rb",
+      "cb21sj",
+      "cb21su",
+      "cb23bj",
+      "cb23dz",
+      "cb23rh"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL2702.json",
+    "id": "PMUL2702.json/area",
+    "raw_turns": [
+      "Hi, I am planning a trip and am hoping you can help with some places to go when I get into town.",
+      "Great, we have 79 attractions, do you have a particular type or area of town?",
+      "No particular area but I would like to go swimming. Are there any swimming pools?"
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "area",
+    "n_eligible": 4,
+    "answers": [
+      "centre",
+      "east",
+      "north"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL3108.json",
+    "id": "PMUL3108.json/address",
+    "raw_turns": [
+      "Hi, I'm looking for some information about places to go in Cambridge.",
+      "Sure, what type of attraction are you interested in?",
+      "I would like to see architecture and need the area, address and entrance fee."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "address",
+    "n_eligible": 5,
+    "answers": [
+      "jesus lane",
+      "little saint mary's lane",
+      "market square",
+      "market street",
+      "trinity lane"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL3108.json",
+    "id": "PMUL3108.json/area",
+    "raw_turns": [
+      "Hi, I'm looking for some information about places to go in Cambridge.",
+      "Sure, what type of attraction are you interested in?",
+      "I would like to see architecture and need the area, address and entrance fee."
+    ],
+    "label": 0,
+    "domain": "attraction",
+    "target": "area",
+    "n_eligible": 5,
+    "answers": [
+      "centre"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL3119.json",
+    "id": "PMUL3119.json/address",
+    "raw_turns": [
+      "Can you help me find a place in town?",
+      "What type of place would you like to find?",
+      "I am looking for a theatre and need the address and area."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "address",
+    "n_eligible": 5,
+    "answers": [
+      "6 saint edward's passage",
+      "anglia ruskin enterprise, east road",
+      "clifton way",
+      "park street",
+      "wheeler street"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL3119.json",
+    "id": "PMUL3119.json/area",
+    "raw_turns": [
+      "Can you help me find a place in town?",
+      "What type of place would you like to find?",
+      "I am looking for a theatre and need the address and area."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "area",
+    "n_eligible": 5,
+    "answers": [
+      "centre",
+      "south"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL3531.json",
+    "id": "PMUL3531.json/postcode",
+    "raw_turns": [
+      "please fid me a place to go in the centre",
+      "Okay! What type of place would you like to visit?",
+      "I would like to visit a nightclub in the centre. Can you provide me with entrance fee info and postcode?"
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "postcode",
+    "n_eligible": 5,
+    "answers": [
+      "cb12jb",
+      "cb23hx",
+      "cb23na",
+      "cb23qb",
+      "cb23qf"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL3789.json",
+    "id": "PMUL3789.json/postcode",
+    "raw_turns": [
+      "i need places to go in town",
+      "What kind of place do you want to go and on what side of town? An attraction or restaurant? Or something else? I need more information to help you.",
+      "I'm looking for an attraction in the north. What's the fee and postcode for your favorite?"
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "postcode",
+    "n_eligible": 4,
+    "answers": [
+      "cb42xh",
+      "cb43ax",
+      "cb43px",
+      "cb46az"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL4045.json",
+    "id": "PMUL4045.json/address",
+    "raw_turns": [
+      "I was hoping to find a college to visit while in cambridge.",
+      "Sure, what area of town are you looking to visit?",
+      "Definitely the west. I'll need a phone number, address and postcode, please?"
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "address",
+    "n_eligible": 5,
+    "answers": [
+      "herschel road",
+      "magdalene street",
+      "silver street",
+      "storey's way",
+      "trinity lane"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL4045.json",
+    "id": "PMUL4045.json/phone",
+    "raw_turns": [
+      "I was hoping to find a college to visit while in cambridge.",
+      "Sure, what area of town are you looking to visit?",
+      "Definitely the west. I'll need a phone number, address and postcode, please?"
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "phone",
+    "n_eligible": 5,
+    "answers": [
+      "01223332138",
+      "01223332360",
+      "01223333200",
+      "01223335511",
+      "01223336233"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL4045.json",
+    "id": "PMUL4045.json/postcode",
+    "raw_turns": [
+      "I was hoping to find a college to visit while in cambridge.",
+      "Sure, what area of town are you looking to visit?",
+      "Definitely the west. I'll need a phone number, address and postcode, please?"
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "postcode",
+    "n_eligible": 5,
+    "answers": [
+      "cb21tl",
+      "cb30ag",
+      "cb30ds",
+      "cb39al",
+      "cb39et"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "PMUL4770.json",
+    "id": "PMUL4770.json/area",
+    "raw_turns": [
+      "I am planning a trip and am looking for some places to go while I'm there.",
+      "There are many different kinds of attractions to visit while in town. Is there a specific area of type of attraction you'd like to visit?",
+      "I'm interested in architecture, and would like to find architectural attractions. Could you provide the areas too?"
+    ],
+    "label": 0,
+    "domain": "attraction",
+    "target": "area",
+    "n_eligible": 5,
+    "answers": [
+      "centre"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "SNG0615.json",
+    "id": "SNG0615.json/postcode",
+    "raw_turns": [
+      "I am looking for an expensive restaurant in the centre",
+      "Alright, well you have 33 to choose from. Any type of cuisine you're looking for?",
+      "I'll take something Chinese if you have it. I'll take the postcode of which every of those you recommend."
+    ],
+    "label": 1,
+    "domain": "restaurant",
+    "target": "postcode",
+    "n_eligible": 4,
+    "answers": [
+      "cb11dg",
+      "cb11hr",
+      "cb21nw",
+      "cb21tw"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "SNG1337.json",
+    "id": "SNG1337.json/area",
+    "raw_turns": [
+      "Yes, i need help finding a place to go?",
+      "Is there a specific type or area you had in mind?",
+      "The area doesn't matter but I would like to find a swimming pool."
+    ],
+    "label": 1,
+    "domain": "attraction",
+    "target": "area",
+    "n_eligible": 4,
+    "answers": [
+      "centre",
+      "east",
+      "north"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "WOZ20162.json",
+    "id": "WOZ20162.json/food",
+    "raw_turns": [
+      "looking for a restaurant in the expensive price range",
+      "Is there an area of town or type of cuisine you have in mind?",
+      "Yes, I would like to find something in the south but i dont care food type."
+    ],
+    "label": 1,
+    "domain": "restaurant",
+    "target": "food",
+    "n_eligible": 5,
+    "answers": [
+      "chinese",
+      "indian",
+      "italian",
+      "mexican"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "WOZ20244.json",
+    "id": "WOZ20244.json/food",
+    "raw_turns": [
+      "I am looking for restaurants in the north part of town",
+      "Which price range are you looking in?",
+      "I'd like a cheap restaurant. What types of food are available with those parameters?"
+    ],
+    "label": 1,
+    "domain": "restaurant",
+    "target": "food",
+    "n_eligible": 2,
+    "answers": [
+      "indian",
+      "italian"
+    ],
+    "split": "train"
+  },
+  {
+    "dialogue_id": "WOZ20505.json",
+    "id": "WOZ20505.json/food",
+    "raw_turns": [
+      "I want something that's moderately priced. Any type of food.",
+      "What area would you like?",
+      "I would like the north part of town, please."
+    ],
+    "label": 1,
+    "domain": "restaurant",
+    "target": "food",
+    "n_eligible": 2,
+    "answers": [
+      "chinese",
+      "indian"
+    ],
+    "split": "train"
+  }
+]

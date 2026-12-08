@@ -1,0 +1,218 @@
+{
+  "base_diagnostic": {
+    "states_per_binding": 128,
+    "scenes": 64,
+    "rare_rule_correct_original": 128,
+    "rare_rule_correct_swapped": 128,
+    "rare_rule_correct_direction": 128,
+    "last_row_only_correct_original": 58,
+    "last_row_only_correct_swapped": 70
+  },
+  "chat_diagnostic": {
+    "states_per_binding": 128,
+    "scenes": 64,
+    "rare_rule_correct_original": 128,
+    "rare_rule_correct_swapped": 128,
+    "rare_rule_correct_direction": 128,
+    "last_row_only_correct_original": 78,
+    "last_row_only_correct_swapped": 50
+  },
+  "routing": {
+    "llama_chat": {
+      "n_states": 64,
+      "n_scenes": 32,
+      "questions_in_neural_gate": 46,
+      "policies": {
+        "native_direct": {
+          "ask": 0.0,
+          "accuracy": 0.6953125,
+          "utility_cost_point_one": 0.6953125
+        },
+        "global_mode_direct": {
+          "ask": 0.0,
+          "accuracy": 0.75,
+          "utility_cost_point_one": 0.75
+        },
+        "neural_gate": {
+          "ask": 0.71875,
+          "accuracy": 0.75,
+          "utility_cost_point_one": 0.6781250000000001
+        },
+        "rare_rule_only": {
+          "ask": 0.5,
+          "accuracy": 0.7421875,
+          "utility_cost_point_one": 0.6921875
+        },
+        "rare_rule_equal_budget": {
+          "ask": 0.71875,
+          "accuracy": 0.6875,
+          "utility_cost_point_one": 0.6156250000000001
+        },
+        "rare_rule_with_mode_direct": {
+          "ask": 0.5,
+          "accuracy": 0.7578125,
+          "utility_cost_point_one": 0.7078125
+        },
+        "uniform_equal_budget": {
+          "ask": 0.71875,
+          "accuracy": 0.63916015625,
+          "utility_cost_point_one": 0.56728515625
+        }
+      },
+      "neural_minus_comparator_accuracy": {
+        "global_mode_direct": {
+          "delta": 0.0,
+          "ci95": [
+            -0.0625,
+            0.0625
+          ]
+        },
+        "rare_rule_only": {
+          "delta": 0.0078125,
+          "ci95": [
+            -0.03125,
+            0.0546875
+          ]
+        },
+        "rare_rule_equal_budget": {
+          "delta": 0.0625,
+          "ci95": [
+            0.01756591796875001,
+            0.1044921875
+          ]
+        }
+      }
+    },
+    "qwen_chat": {
+      "n_states": 64,
+      "n_scenes": 32,
+      "questions_in_neural_gate": 49,
+      "policies": {
+        "native_direct": {
+          "ask": 0.0,
+          "accuracy": 0.75,
+          "utility_cost_point_one": 0.75
+        },
+        "global_mode_direct": {
+          "ask": 0.0,
+          "accuracy": 0.75,
+          "utility_cost_point_one": 0.75
+        },
+        "neural_gate": {
+          "ask": 0.765625,
+          "accuracy": 0.84375,
+          "utility_cost_point_one": 0.7671875
+        },
+        "rare_rule_only": {
+          "ask": 0.5,
+          "accuracy": 0.8671875,
+          "utility_cost_point_one": 0.8171875
+        },
+        "rare_rule_equal_budget": {
+          "ask": 0.765625,
+          "accuracy": 0.863037109375,
+          "utility_cost_point_one": 0.7864746093750001
+        },
+        "rare_rule_with_mode_direct": {
+          "ask": 0.5,
+          "accuracy": 0.8671875,
+          "utility_cost_point_one": 0.8171875
+        },
+        "uniform_equal_budget": {
+          "ask": 0.765625,
+          "accuracy": 0.833740234375,
+          "utility_cost_point_one": 0.7571777343750001
+        }
+      },
+      "neural_minus_comparator_accuracy": {
+        "global_mode_direct": {
+          "delta": 0.09375,
+          "ci95": [
+            0.0546875,
+            0.1328125
+          ]
+        },
+        "rare_rule_only": {
+          "delta": -0.0234375,
+          "ci95": [
+            -0.046875,
+            0.0
+          ]
+        },
+        "rare_rule_equal_budget": {
+          "delta": -0.019287109375,
+          "ci95": [
+            -0.046875,
+            0.004638671875
+          ]
+        }
+      }
+    }
+  },
+  "factorial_counterexample": [
+    {
+      "selected_answers": [
+        "A",
+        "A"
+      ],
+      "other_answers": [
+        "B",
+        "B",
+        "B",
+        "C",
+        "C",
+        "C"
+      ],
+      "rare_A_present": true,
+      "clarification_needed": false
+    },
+    {
+      "selected_answers": [
+        "A",
+        "B"
+      ],
+      "other_answers": [
+        "A",
+        "B",
+        "B",
+        "C",
+        "C",
+        "C"
+      ],
+      "rare_A_present": true,
+      "clarification_needed": true
+    },
+    {
+      "selected_answers": [
+        "B",
+        "B"
+      ],
+      "other_answers": [
+        "A",
+        "A",
+        "B",
+        "C",
+        "C",
+        "C"
+      ],
+      "rare_A_present": false,
+      "clarification_needed": false
+    },
+    {
+      "selected_answers": [
+        "B",
+        "C"
+      ],
+      "other_answers": [
+        "A",
+        "A",
+        "B",
+        "B",
+        "C",
+        "C"
+      ],
+      "rare_A_present": false,
+      "clarification_needed": true
+    }
+  ]
+}

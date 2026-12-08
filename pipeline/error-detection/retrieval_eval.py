@@ -114,7 +114,7 @@ def audit(args):
     (args.out/"coefficients.json").write_text(json.dumps(fitted,indent=2),encoding="utf8")
 
 
-def score_items(inputs, model, tok, batch):
+def score_items(inputs, model, tok, batch, *, include_label_orders=False):
     import torch
     # Reuse exactly the original tokenization and verification prompts. The "real" key
     # is only an adapter for the earlier scorer's passage slot. No references enter it.
@@ -145,8 +145,9 @@ def score_items(inputs, model, tok, batch):
             assert cursor==len(lp)
     for r,w in zip(inputs,work):
         w["real_verify"]=(w["real_verify_tf"]+w["real_verify_ft"])/2
+        keys = (*COMPONENTS, "verify_tf", "verify_ft") if include_label_orders else COMPONENTS
         yield dict(uid=r["uid"],model=r["model"],passage_hash=r["passage_hash"],
-            answer_hash=runner.sha(r["answer"].encode()),**{k:w["real_"+k] for k in COMPONENTS})
+            answer_hash=runner.sha(r["answer"].encode()),**{k:w["real_"+k] for k in keys})
 
 
 def score(args):

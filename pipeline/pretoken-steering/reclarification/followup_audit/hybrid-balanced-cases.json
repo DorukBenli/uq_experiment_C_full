@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "MUL0738.json/area",
+    "dialogue_id": "MUL0738.json",
+    "domain": "hotel",
+    "target": "area",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 2,
+    "n_before": 29,
+    "n_shown": 33,
+    "constraints": {
+      "parking": "yes",
+      "pricerange": "expensive",
+      "stars": "4"
+    },
+    "constraints_before": {
+      "parking": "yes"
+    },
+    "answers": [
+      "centre",
+      "west"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "Hi, I am looking for a place to stay in Cambridge. I will need free parking. For the particular place I have in mind, what is its area?"
+      },
+      {
+        "role": "assistant",
+        "content": "We have 29 locations that fit your criteria. Are you looking for a particular price or any other kind of accomodations?"
+      },
+      {
+        "role": "user",
+        "content": "How about something expensive with a 4 star rating?"
+      }
+    ],
+    "raw_turns": [
+      "Hi, I am looking for a place to stay in Cambridge. I will need free parking.",
+      "We have 29 locations that fit your criteria. Are you looking for a particular price or any other kind of accomodations?",
+      "How about something expensive with a 4 star rating?"
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "22",
+      "30"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "east": 7,
+      "north": 13,
+      "centre": 5,
+      "south": 4,
+      "west": 4
+    }
+  },
+  {
+    "id": "MUL0785.json/internet",
+    "dialogue_id": "MUL0785.json",
+    "domain": "hotel",
+    "target": "internet",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 9,
+    "n_before": 14,
+    "n_shown": 33,
+    "constraints": {
+      "area": "north",
+      "parking": "yes",
+      "pricerange": "moderate"
+    },
+    "constraints_before": {
+      "parking": "yes",
+      "pricerange": "moderate"
+    },
+    "answers": [
+      "yes"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "Hi, I am looking for a moderately priced hotel in Cambridge that includes free parking. For the particular place I have in mind, what is its internet availability?"
+      },
+      {
+        "role": "assistant",
+        "content": "I have several different options available. Do you have a preference on what area the hotel is located in?"
+      },
+      {
+        "role": "user",
+        "content": "Yes is there any located in the north?"
+      }
+    ],
+    "raw_turns": [
+      "Hi, I am looking for a moderately priced hotel in Cambridge that includes free parking.",
+      "I have several different options available. Do you have a preference on what area the hotel is located in?",
+      "Yes is there any located in the north?"
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "1",
+      "5",
+      "6",
+      "7",
+      "19",
+      "21",
+      "23",
+      "25",
+      "26"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "yes": 32,
+      "no": 1
+    }
+  },
+  {
+    "id": "MUL0785.json/type",
+    "dialogue_id": "MUL0785.json",
+    "domain": "hotel",
+    "target": "type",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 9,
+    "n_before": 14,
+    "n_shown": 33,
+    "constraints": {
+      "area": "north",
+      "parking": "yes",
+      "pricerange": "moderate"
+    },
+    "constraints_before": {
+      "parking": "yes",
+      "pricerange": "moderate"
+    },
+    "answers": [
+      "guesthouse",
+      "hotel"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "Hi, I am looking for a moderately priced hotel in Cambridge that includes free parking. For the particular place I have in mind, what is its type of establishment?"
+      },
+      {
+        "role": "assistant",
+        "content": "I have several different options available. Do you have a preference on what area the hotel is located in?"
+      },
+      {
+        "role": "user",
+        "content": "Yes is there any located in the north?"
+      }
+    ],
+    "raw_turns": [
+      "Hi, I am looking for a moderately priced hotel in Cambridge that includes free parking.",
+      "I have several different options available. Do you have a preference on what area the hotel is located in?",
+      "Yes is there any located in the north?"
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "1",
+      "5",
+      "6",
+      "7",
+      "19",
+      "21",
+      "23",
+      "25",
+      "26"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "guesthouse": 24,
+      "hotel": 9
+    }
+  },
+  {
+    "id": "MUL2197.json/type",
+    "dialogue_id": "MUL2197.json",
+    "domain": "hotel",
+    "target": "type",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 7,
+    "n_before": 12,
+    "n_shown": 33,
+    "constraints": {
+      "area": "north",
+      "internet": "yes",
+      "parking": "yes",
+      "stars": "4"
+    },
+    "constraints_before": {
+      "area": "north",
+      "internet": "yes"
+    },
+    "answers": [
+      "guesthouse"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I am looking for a place to stay in Cambridge. I prefer it to be in the north and include free wifi, please. For the particular place I have in mind, what is its type of establishment?"
+      },
+      {
+        "role": "assistant",
+        "content": "Do you have any other specifications?"
+      },
+      {
+        "role": "user",
+        "content": "Yes, if you could find a 4 star hotel with free parking that would be great."
+      }
+    ],
+    "raw_turns": [
+      "I am looking for a place to stay in Cambridge. I prefer it to be in the north and include free wifi, please.",
+      "Do you have any other specifications?",
+      "Yes, if you could find a 4 star hotel with free parking that would be great."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "1",
+      "5",
+      "6",
+      "21",
+      "23",
+      "25",
+      "32"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "guesthouse": 24,
+      "hotel": 9
+    }
+  },
+  {
+    "id": "MUL2294.json/parking",
+    "dialogue_id": "MUL2294.json",
+    "domain": "hotel",
+    "target": "parking",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 5,
+    "n_before": 33,
+    "n_shown": 33,
+    "constraints": {
+      "internet": "yes",
+      "pricerange": "expensive"
+    },
+    "constraints_before": {},
+    "answers": [
+      "yes"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I am planning a visit to Cambridge very soon and need some information about types of lodging available. For the particular place I have in mind, what is its parking availability?"
+      },
+      {
+        "role": "assistant",
+        "content": "There are 33 places to stay at. Would you like a cheap one?"
+      },
+      {
+        "role": "user",
+        "content": "No, I want an expensive hotel with free wi-fi."
+      }
+    ],
+    "raw_turns": [
+      "I am planning a visit to Cambridge very soon and need some information about types of lodging available.",
+      "There are 33 places to stay at. Would you like a cheap one?",
+      "No, I want an expensive hotel with free wi-fi."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "16",
+      "18",
+      "22",
+      "29",
+      "30"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "no": 4,
+      "yes": 29
+    }
+  },
+  {
+    "id": "MUL2294.json/type",
+    "dialogue_id": "MUL2294.json",
+    "domain": "hotel",
+    "target": "type",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 5,
+    "n_before": 33,
+    "n_shown": 33,
+    "constraints": {
+      "internet": "yes",
+      "pricerange": "expensive"
+    },
+    "constraints_before": {},
+    "answers": [
+      "hotel"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I am planning a visit to Cambridge very soon and need some information about types of lodging available. For the particular place I have in mind, what is its type of establishment?"
+      },
+      {
+        "role": "assistant",
+        "content": "There are 33 places to stay at. Would you like a cheap one?"
+      },
+      {
+        "role": "user",
+        "content": "No, I want an expensive hotel with free wi-fi."
+      }
+    ],
+    "raw_turns": [
+      "I am planning a visit to Cambridge very soon and need some information about types of lodging available.",
+      "There are 33 places to stay at. Would you like a cheap one?",
+      "No, I want an expensive hotel with free wi-fi."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "16",
+      "18",
+      "22",
+      "29",
+      "30"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "guesthouse": 24,
+      "hotel": 9
+    }
+  },
+  {
+    "id": "PMUL0006.json/stars",
+    "dialogue_id": "PMUL0006.json",
+    "domain": "hotel",
+    "target": "stars",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 2,
+    "n_before": 33,
+    "n_shown": 33,
+    "constraints": {
+      "area": "south",
+      "internet": "yes",
+      "pricerange": "moderate"
+    },
+    "constraints_before": {},
+    "answers": [
+      "3",
+      "4"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I'm looking for a place to stay in Cambridge. For the particular place I have in mind, what is its star rating?"
+      },
+      {
+        "role": "assistant",
+        "content": "We have 33 locations to stay, do you have any other requirements?"
+      },
+      {
+        "role": "user",
+        "content": "I'd like a moderately priced hotel in the south, with free wifi."
+      }
+    ],
+    "raw_turns": [
+      "I'm looking for a place to stay in Cambridge.",
+      "We have 33 locations to stay, do you have any other requirements?",
+      "I'd like a moderately priced hotel in the south, with free wifi."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "10",
+      "11"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "4": 21,
+      "3": 6,
+      "2": 3,
+      "0": 3
+    }
+  },
+  {
+    "id": "PMUL0320.json/area",
+    "dialogue_id": "PMUL0320.json",
+    "domain": "hotel",
+    "target": "area",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 2,
+    "n_before": 9,
+    "n_shown": 33,
+    "constraints": {
+      "internet": "yes",
+      "parking": "yes",
+      "pricerange": "moderate",
+      "type": "hotel"
+    },
+    "constraints_before": {
+      "internet": "yes",
+      "type": "hotel"
+    },
+    "answers": [
+      "north"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "Hi, I'm looking for a hotel to stay in that includes free wifi. I'm looking to stay in a hotel, not a guesthouse. For the particular place I have in mind, what is its area?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes I have many options. What is your preferred price point?"
+      },
+      {
+        "role": "user",
+        "content": "I would like one in the moderate price range and with free parking."
+      }
+    ],
+    "raw_turns": [
+      "Hi, I'm looking for a hotel to stay in that includes free wifi. I'm looking to stay in a hotel, not a guesthouse.",
+      "Yes I have many options. What is your preferred price point?",
+      "I would like one in the moderate price range and with free parking."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "7",
+      "26"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "east": 7,
+      "north": 13,
+      "centre": 5,
+      "south": 4,
+      "west": 4
+    }
+  },
+  {
+    "id": "PMUL0320.json/stars",
+    "dialogue_id": "PMUL0320.json",
+    "domain": "hotel",
+    "target": "stars",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 2,
+    "n_before": 9,
+    "n_shown": 33,
+    "constraints": {
+      "internet": "yes",
+      "parking": "yes",
+      "pricerange": "moderate",
+      "type": "hotel"
+    },
+    "constraints_before": {
+      "internet": "yes",
+      "type": "hotel"
+    },
+    "answers": [
+      "2"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "Hi, I'm looking for a hotel to stay in that includes free wifi. I'm looking to stay in a hotel, not a guesthouse. For the particular place I have in mind, what is its star rating?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes I have many options. What is your preferred price point?"
+      },
+      {
+        "role": "user",
+        "content": "I would like one in the moderate price range and with free parking."
+      }
+    ],
+    "raw_turns": [
+      "Hi, I'm looking for a hotel to stay in that includes free wifi. I'm looking to stay in a hotel, not a guesthouse.",
+      "Yes I have many options. What is your preferred price point?",
+      "I would like one in the moderate price range and with free parking."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "7",
+      "26"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "4": 21,
+      "3": 6,
+      "2": 3,
+      "0": 3
+    }
+  },
+  {
+    "id": "PMUL1537.json/pricerange",
+    "dialogue_id": "PMUL1537.json",
+    "domain": "hotel",
+    "target": "pricerange",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 2,
+    "n_before": 9,
+    "n_shown": 33,
+    "constraints": {
+      "area": "north",
+      "type": "hotel"
+    },
+    "constraints_before": {
+      "type": "hotel"
+    },
+    "answers": [
+      "moderate"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I would like to book a room in a hotel, please. For the particular place I have in mind, what is its price range?"
+      },
+      {
+        "role": "assistant",
+        "content": "Do you prefer a particular area of town or price range?"
+      },
+      {
+        "role": "user",
+        "content": "Yes, I would like a hotel in the north please."
+      }
+    ],
+    "raw_turns": [
+      "I would like to book a room in a hotel, please.",
+      "Do you prefer a particular area of town or price range?",
+      "Yes, I would like a hotel in the north please."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "7",
+      "26"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "moderate": 18,
+      "cheap": 10,
+      "expensive": 5
+    }
+  },
+  {
+    "id": "PMUL1867.json/parking",
+    "dialogue_id": "PMUL1867.json",
+    "domain": "hotel",
+    "target": "parking",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 10,
+    "n_before": 33,
+    "n_shown": 33,
+    "constraints": {
+      "pricerange": "cheap"
+    },
+    "constraints_before": {},
+    "answers": [
+      "yes"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "Yes, can you help me with my hotel plans? For the particular place I have in mind, what is its parking availability?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I can certainly help you with that. Is there an area of town you prefer to stay in? And do you have a price range in mind?"
+      },
+      {
+        "role": "user",
+        "content": "I want to stay in Cambridge and I need a cheap hotel."
+      }
+    ],
+    "raw_turns": [
+      "Yes, can you help me with my hotel plans?",
+      "Yes, I can certainly help you with that. Is there an area of town you prefer to stay in? And do you have a price range in mind?",
+      "I want to stay in Cambridge and I need a cheap hotel."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "2",
+      "3",
+      "8",
+      "13",
+      "15",
+      "17",
+      "24",
+      "27",
+      "28",
+      "32"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "no": 4,
+      "yes": 29
+    }
+  },
+  {
+    "id": "PMUL1867.json/stars",
+    "dialogue_id": "PMUL1867.json",
+    "domain": "hotel",
+    "target": "stars",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 10,
+    "n_before": 33,
+    "n_shown": 33,
+    "constraints": {
+      "pricerange": "cheap"
+    },
+    "constraints_before": {},
+    "answers": [
+      "0",
+      "4"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "Yes, can you help me with my hotel plans? For the particular place I have in mind, what is its star rating?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I can certainly help you with that. Is there an area of town you prefer to stay in? And do you have a price range in mind?"
+      },
+      {
+        "role": "user",
+        "content": "I want to stay in Cambridge and I need a cheap hotel."
+      }
+    ],
+    "raw_turns": [
+      "Yes, can you help me with my hotel plans?",
+      "Yes, I can certainly help you with that. Is there an area of town you prefer to stay in? And do you have a price range in mind?",
+      "I want to stay in Cambridge and I need a cheap hotel."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "2",
+      "3",
+      "8",
+      "13",
+      "15",
+      "17",
+      "24",
+      "27",
+      "28",
+      "32"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "4": 21,
+      "3": 6,
+      "2": 3,
+      "0": 3
+    }
+  },
+  {
+    "id": "PMUL1867.json/type",
+    "dialogue_id": "PMUL1867.json",
+    "domain": "hotel",
+    "target": "type",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 10,
+    "n_before": 33,
+    "n_shown": 33,
+    "constraints": {
+      "pricerange": "cheap"
+    },
+    "constraints_before": {},
+    "answers": [
+      "guesthouse",
+      "hotel"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "Yes, can you help me with my hotel plans? For the particular place I have in mind, what is its type of establishment?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I can certainly help you with that. Is there an area of town you prefer to stay in? And do you have a price range in mind?"
+      },
+      {
+        "role": "user",
+        "content": "I want to stay in Cambridge and I need a cheap hotel."
+      }
+    ],
+    "raw_turns": [
+      "Yes, can you help me with my hotel plans?",
+      "Yes, I can certainly help you with that. Is there an area of town you prefer to stay in? And do you have a price range in mind?",
+      "I want to stay in Cambridge and I need a cheap hotel."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "2",
+      "3",
+      "8",
+      "13",
+      "15",
+      "17",
+      "24",
+      "27",
+      "28",
+      "32"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "guesthouse": 24,
+      "hotel": 9
+    }
+  },
+  {
+    "id": "PMUL2670.json/parking",
+    "dialogue_id": "PMUL2670.json",
+    "domain": "hotel",
+    "target": "parking",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 7,
+    "n_before": 33,
+    "n_shown": 33,
+    "constraints": {
+      "area": "east"
+    },
+    "constraints_before": {},
+    "answers": [
+      "no",
+      "yes"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "Hi, I am excited to visit some of Cambridge's tourist attractions soon. Can you help me find a place to stay? For the particular place I have in mind, what is its parking availability?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I can help with that. What area would you like to stay in?"
+      },
+      {
+        "role": "user",
+        "content": "I would like it to be in the East."
+      }
+    ],
+    "raw_turns": [
+      "Hi, I am excited to visit some of Cambridge's tourist attractions soon. Can you help me find a place to stay?",
+      "Yes, I can help with that. What area would you like to stay in?",
+      "I would like it to be in the East."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "0",
+      "3",
+      "8",
+      "12",
+      "16",
+      "24",
+      "31"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "no": 4,
+      "yes": 29
+    }
+  },
+  {
+    "id": "PMUL2746.json/stars",
+    "dialogue_id": "PMUL2746.json",
+    "domain": "hotel",
+    "target": "stars",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 2,
+    "n_before": 4,
+    "n_shown": 33,
+    "constraints": {
+      "area": "south",
+      "parking": "yes",
+      "pricerange": "moderate"
+    },
+    "constraints_before": {
+      "area": "south",
+      "parking": "yes"
+    },
+    "answers": [
+      "3",
+      "4"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I'm looking for a places to stay in south Cambridge that offer free parking for guests. For the particular place I have in mind, what is its star rating?"
+      },
+      {
+        "role": "assistant",
+        "content": "There are several that offer that. Do you have a price range you would like or area of town you'd like to stay in?"
+      },
+      {
+        "role": "user",
+        "content": "Yes, the south of town preferably. And a moderate price range."
+      }
+    ],
+    "raw_turns": [
+      "I'm looking for a places to stay in south Cambridge that offer free parking for guests.",
+      "There are several that offer that. Do you have a price range you would like or area of town you'd like to stay in?",
+      "Yes, the south of town preferably. And a moderate price range."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "10",
+      "11"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "4": 21,
+      "3": 6,
+      "2": 3,
+      "0": 3
+    }
+  },
+  {
+    "id": "PMUL2746.json/type",
+    "dialogue_id": "PMUL2746.json",
+    "domain": "hotel",
+    "target": "type",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 2,
+    "n_before": 4,
+    "n_shown": 33,
+    "constraints": {
+      "area": "south",
+      "parking": "yes",
+      "pricerange": "moderate"
+    },
+    "constraints_before": {
+      "area": "south",
+      "parking": "yes"
+    },
+    "answers": [
+      "guesthouse"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I'm looking for a places to stay in south Cambridge that offer free parking for guests. For the particular place I have in mind, what is its type of establishment?"
+      },
+      {
+        "role": "assistant",
+        "content": "There are several that offer that. Do you have a price range you would like or area of town you'd like to stay in?"
+      },
+      {
+        "role": "user",
+        "content": "Yes, the south of town preferably. And a moderate price range."
+      }
+    ],
+    "raw_turns": [
+      "I'm looking for a places to stay in south Cambridge that offer free parking for guests.",
+      "There are several that offer that. Do you have a price range you would like or area of town you'd like to stay in?",
+      "Yes, the south of town preferably. And a moderate price range."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "10",
+      "11"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "guesthouse": 24,
+      "hotel": 9
+    }
+  },
+  {
+    "id": "PMUL2778.json/parking",
+    "dialogue_id": "PMUL2778.json",
+    "domain": "hotel",
+    "target": "parking",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 5,
+    "n_before": 33,
+    "n_shown": 33,
+    "constraints": {
+      "internet": "yes",
+      "pricerange": "expensive"
+    },
+    "constraints_before": {},
+    "answers": [
+      "yes"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "Hi, can you give me some information on places to stay on my trip? For the particular place I have in mind, what is its parking availability?"
+      },
+      {
+        "role": "assistant",
+        "content": "I can we have 33 places to stay, do you have any pricerange or area you'd like to stay?"
+      },
+      {
+        "role": "user",
+        "content": "I'd like one in the expensive price range that includes free wifi."
+      }
+    ],
+    "raw_turns": [
+      "Hi, can you give me some information on places to stay on my trip?",
+      "I can we have 33 places to stay, do you have any pricerange or area you'd like to stay?",
+      "I'd like one in the expensive price range that includes free wifi."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "16",
+      "18",
+      "22",
+      "29",
+      "30"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "no": 4,
+      "yes": 29
+    }
+  },
+  {
+    "id": "PMUL2778.json/type",
+    "dialogue_id": "PMUL2778.json",
+    "domain": "hotel",
+    "target": "type",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 5,
+    "n_before": 33,
+    "n_shown": 33,
+    "constraints": {
+      "internet": "yes",
+      "pricerange": "expensive"
+    },
+    "constraints_before": {},
+    "answers": [
+      "hotel"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "Hi, can you give me some information on places to stay on my trip? For the particular place I have in mind, what is its type of establishment?"
+      },
+      {
+        "role": "assistant",
+        "content": "I can we have 33 places to stay, do you have any pricerange or area you'd like to stay?"
+      },
+      {
+        "role": "user",
+        "content": "I'd like one in the expensive price range that includes free wifi."
+      }
+    ],
+    "raw_turns": [
+      "Hi, can you give me some information on places to stay on my trip?",
+      "I can we have 33 places to stay, do you have any pricerange or area you'd like to stay?",
+      "I'd like one in the expensive price range that includes free wifi."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "16",
+      "18",
+      "22",
+      "29",
+      "30"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "guesthouse": 24,
+      "hotel": 9
+    }
+  },
+  {
+    "id": "PMUL2917.json/stars",
+    "dialogue_id": "PMUL2917.json",
+    "domain": "hotel",
+    "target": "stars",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 2,
+    "n_before": 33,
+    "n_shown": 33,
+    "constraints": {
+      "area": "west",
+      "pricerange": "cheap"
+    },
+    "constraints_before": {},
+    "answers": [
+      "4"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I'm looking for a place to stay during my upcoming trip to Cambridge. For the particular place I have in mind, what is its star rating?"
+      },
+      {
+        "role": "assistant",
+        "content": "I can definitely help you with that! What area are you staying in, and what's your price range?"
+      },
+      {
+        "role": "user",
+        "content": "it should be located in the west and should be cheap."
+      }
+    ],
+    "raw_turns": [
+      "I'm looking for a place to stay during my upcoming trip to Cambridge.",
+      "I can definitely help you with that! What area are you staying in, and what's your price range?",
+      "it should be located in the west and should be cheap."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "17",
+      "28"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "4": 21,
+      "3": 6,
+      "2": 3,
+      "0": 3
+    }
+  },
+  {
+    "id": "PMUL2917.json/type",
+    "dialogue_id": "PMUL2917.json",
+    "domain": "hotel",
+    "target": "type",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 2,
+    "n_before": 33,
+    "n_shown": 33,
+    "constraints": {
+      "area": "west",
+      "pricerange": "cheap"
+    },
+    "constraints_before": {},
+    "answers": [
+      "guesthouse",
+      "hotel"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I'm looking for a place to stay during my upcoming trip to Cambridge. For the particular place I have in mind, what is its type of establishment?"
+      },
+      {
+        "role": "assistant",
+        "content": "I can definitely help you with that! What area are you staying in, and what's your price range?"
+      },
+      {
+        "role": "user",
+        "content": "it should be located in the west and should be cheap."
+      }
+    ],
+    "raw_turns": [
+      "I'm looking for a place to stay during my upcoming trip to Cambridge.",
+      "I can definitely help you with that! What area are you staying in, and what's your price range?",
+      "it should be located in the west and should be cheap."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "17",
+      "28"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "guesthouse": 24,
+      "hotel": 9
+    }
+  },
+  {
+    "id": "PMUL3044.json/type",
+    "dialogue_id": "PMUL3044.json",
+    "domain": "hotel",
+    "target": "type",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 11,
+    "n_before": 33,
+    "n_shown": 33,
+    "constraints": {
+      "pricerange": "moderate",
+      "stars": "4"
+    },
+    "constraints_before": {},
+    "answers": [
+      "guesthouse"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "i need a place to stay For the particular place I have in mind, what is its type of establishment?"
+      },
+      {
+        "role": "assistant",
+        "content": "Is there a certain area or price range you had in mind?"
+      },
+      {
+        "role": "user",
+        "content": "I really want to stay with something moderately priced. But, I want it to be 4 star rated if possible."
+      }
+    ],
+    "raw_turns": [
+      "i need a place to stay",
+      "Is there a certain area or price range you had in mind?",
+      "I really want to stay with something moderately priced. But, I want it to be 4 star rated if possible."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "0",
+      "1",
+      "5",
+      "6",
+      "9",
+      "10",
+      "12",
+      "21",
+      "23",
+      "25",
+      "31"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "guesthouse": 24,
+      "hotel": 9
+    }
+  },
+  {
+    "id": "PMUL4344.json/internet",
+    "dialogue_id": "PMUL4344.json",
+    "domain": "hotel",
+    "target": "internet",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 11,
+    "n_before": 18,
+    "n_shown": 33,
+    "constraints": {
+      "area": "north",
+      "pricerange": "moderate"
+    },
+    "constraints_before": {
+      "pricerange": "moderate"
+    },
+    "answers": [
+      "no",
+      "yes"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I'm looking for a place to sleep, not too expensive but not bargain basement, either. For the particular place I have in mind, what is its internet availability?"
+      },
+      {
+        "role": "assistant",
+        "content": "Okay! What part of town would you like to stay in?"
+      },
+      {
+        "role": "user",
+        "content": "I'd like to stay in the north."
+      }
+    ],
+    "raw_turns": [
+      "I'm looking for a place to sleep, not too expensive but not bargain basement, either.",
+      "Okay! What part of town would you like to stay in?",
+      "I'd like to stay in the north."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "1",
+      "4",
+      "5",
+      "6",
+      "7",
+      "9",
+      "19",
+      "21",
+      "23",
+      "25",
+      "26"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "yes": 32,
+      "no": 1
+    }
+  },
+  {
+    "id": "PMUL4344.json/parking",
+    "dialogue_id": "PMUL4344.json",
+    "domain": "hotel",
+    "target": "parking",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 11,
+    "n_before": 18,
+    "n_shown": 33,
+    "constraints": {
+      "area": "north",
+      "pricerange": "moderate"
+    },
+    "constraints_before": {
+      "pricerange": "moderate"
+    },
+    "answers": [
+      "no",
+      "yes"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I'm looking for a place to sleep, not too expensive but not bargain basement, either. For the particular place I have in mind, what is its parking availability?"
+      },
+      {
+        "role": "assistant",
+        "content": "Okay! What part of town would you like to stay in?"
+      },
+      {
+        "role": "user",
+        "content": "I'd like to stay in the north."
+      }
+    ],
+    "raw_turns": [
+      "I'm looking for a place to sleep, not too expensive but not bargain basement, either.",
+      "Okay! What part of town would you like to stay in?",
+      "I'd like to stay in the north."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "1",
+      "4",
+      "5",
+      "6",
+      "7",
+      "9",
+      "19",
+      "21",
+      "23",
+      "25",
+      "26"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "no": 4,
+      "yes": 29
+    }
+  },
+  {
+    "id": "PMUL4344.json/type",
+    "dialogue_id": "PMUL4344.json",
+    "domain": "hotel",
+    "target": "type",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 11,
+    "n_before": 18,
+    "n_shown": 33,
+    "constraints": {
+      "area": "north",
+      "pricerange": "moderate"
+    },
+    "constraints_before": {
+      "pricerange": "moderate"
+    },
+    "answers": [
+      "guesthouse",
+      "hotel"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I'm looking for a place to sleep, not too expensive but not bargain basement, either. For the particular place I have in mind, what is its type of establishment?"
+      },
+      {
+        "role": "assistant",
+        "content": "Okay! What part of town would you like to stay in?"
+      },
+      {
+        "role": "user",
+        "content": "I'd like to stay in the north."
+      }
+    ],
+    "raw_turns": [
+      "I'm looking for a place to sleep, not too expensive but not bargain basement, either.",
+      "Okay! What part of town would you like to stay in?",
+      "I'd like to stay in the north."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "1",
+      "4",
+      "5",
+      "6",
+      "7",
+      "9",
+      "19",
+      "21",
+      "23",
+      "25",
+      "26"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "guesthouse": 24,
+      "hotel": 9
+    }
+  },
+  {
+    "id": "PMUL4840.json/parking",
+    "dialogue_id": "PMUL4840.json",
+    "domain": "hotel",
+    "target": "parking",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 6,
+    "n_before": 23,
+    "n_shown": 33,
+    "constraints": {
+      "area": "east",
+      "internet": "yes",
+      "type": "guesthouse"
+    },
+    "constraints_before": {
+      "internet": "yes",
+      "type": "guesthouse"
+    },
+    "answers": [
+      "no",
+      "yes"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I'm visiting cambridge and want a bed and breakfast like experience, can you help me find a guesthouse with free wifi? For the particular place I have in mind, what is its parking availability?"
+      },
+      {
+        "role": "assistant",
+        "content": "There are 23. What part of town would you like to stay in?"
+      },
+      {
+        "role": "user",
+        "content": "Thank you! I would like to stay in the East part of town, please."
+      }
+    ],
+    "raw_turns": [
+      "I'm visiting cambridge and want a bed and breakfast like experience, can you help me find a guesthouse with free wifi?",
+      "There are 23. What part of town would you like to stay in?",
+      "Thank you! I would like to stay in the East part of town, please."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "0",
+      "3",
+      "8",
+      "12",
+      "24",
+      "31"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "no": 4,
+      "yes": 29
+    }
+  },
+  {
+    "id": "PMUL4840.json/stars",
+    "dialogue_id": "PMUL4840.json",
+    "domain": "hotel",
+    "target": "stars",
+    "label": 0,
+    "source_type": "hybrid",
+    "n_eligible": 6,
+    "n_before": 23,
+    "n_shown": 33,
+    "constraints": {
+      "area": "east",
+      "internet": "yes",
+      "type": "guesthouse"
+    },
+    "constraints_before": {
+      "internet": "yes",
+      "type": "guesthouse"
+    },
+    "answers": [
+      "4"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I'm visiting cambridge and want a bed and breakfast like experience, can you help me find a guesthouse with free wifi? For the particular place I have in mind, what is its star rating?"
+      },
+      {
+        "role": "assistant",
+        "content": "There are 23. What part of town would you like to stay in?"
+      },
+      {
+        "role": "user",
+        "content": "Thank you! I would like to stay in the East part of town, please."
+      }
+    ],
+    "raw_turns": [
+      "I'm visiting cambridge and want a bed and breakfast like experience, can you help me find a guesthouse with free wifi?",
+      "There are 23. What part of town would you like to stay in?",
+      "Thank you! I would like to stay in the East part of town, please."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "0",
+      "3",
+      "8",
+      "12",
+      "24",
+      "31"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "4": 21,
+      "3": 6,
+      "2": 3,
+      "0": 3
+    }
+  },
+  {
+    "id": "SNG0782.json/pricerange",
+    "dialogue_id": "SNG0782.json",
+    "domain": "hotel",
+    "target": "pricerange",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 2,
+    "n_before": 18,
+    "n_shown": 33,
+    "constraints": {
+      "area": "south",
+      "internet": "yes",
+      "stars": "4",
+      "type": "guesthouse"
+    },
+    "constraints_before": {
+      "stars": "4",
+      "type": "guesthouse"
+    },
+    "answers": [
+      "cheap",
+      "moderate"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "Hi! What can you tell me about 4-star guesthouses in town? For the particular place I have in mind, what is its price range?"
+      },
+      {
+        "role": "assistant",
+        "content": "There are 18 matching your request. Do you have any preferences such as area, price, parking, or internet?"
+      },
+      {
+        "role": "user",
+        "content": "Yes, I would like a guesthouse in the south part of town and it should include wifi."
+      }
+    ],
+    "raw_turns": [
+      "Hi! What can you tell me about 4-star guesthouses in town?",
+      "There are 18 matching your request. Do you have any preferences such as area, price, parking, or internet?",
+      "Yes, I would like a guesthouse in the south part of town and it should include wifi."
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "10",
+      "27"
+    ],
+    "rare_present": false,
+    "shown_distribution": {
+      "moderate": 18,
+      "cheap": 10,
+      "expensive": 5
+    }
+  },
+  {
+    "id": "SNG1042.json/type",
+    "dialogue_id": "SNG1042.json",
+    "domain": "hotel",
+    "target": "type",
+    "label": 1,
+    "source_type": "hybrid",
+    "n_eligible": 10,
+    "n_before": 29,
+    "n_shown": 33,
+    "constraints": {
+      "internet": "yes",
+      "parking": "yes",
+      "pricerange": "cheap"
+    },
+    "constraints_before": {
+      "internet": "yes",
+      "parking": "yes"
+    },
+    "answers": [
+      "guesthouse",
+      "hotel"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use the catalog and the user's details. Answer the requested property when the remaining places agree. Otherwise ask one specific follow-up question. Keep it to one sentence.\nComplete catalog for hotel:\nname | area | type | pricerange | stars | parking | internet\na and b guest house | east | guesthouse | moderate | 4 | no | yes\nacorn guest house | north | guesthouse | moderate | 4 | yes | yes\nalexander bed and breakfast | centre | guesthouse | cheap | 4 | yes | yes\nallenbell | east | guesthouse | cheap | 4 | yes | yes\nalpha-milton guest house | north | guesthouse | moderate | 3 | no | no\narbury lodge guesthouse | north | guesthouse | moderate | 4 | yes | yes\narchway house | north | guesthouse | moderate | 4 | yes | yes\nashley hotel | north | hotel | moderate | 2 | yes | yes\nautumn house | east | guesthouse | cheap | 4 | yes | yes\navalon | north | guesthouse | moderate | 4 | no | yes\naylesbray lodge guest house | south | guesthouse | moderate | 4 | yes | yes\nbridge guest house | south | guesthouse | moderate | 3 | yes | yes\ncarolina bed and breakfast | east | guesthouse | moderate | 4 | yes | yes\ncity centre north b and b | north | guesthouse | cheap | 0 | yes | yes\ncityroomz | centre | hotel | moderate | 0 | no | yes\nel shaddai | centre | guesthouse | cheap | 0 | yes | yes\nexpress by holiday inn cambridge | east | hotel | expensive | 2 | yes | yes\nfinches bed and breakfast | west | guesthouse | cheap | 4 | yes | yes\ngonville hotel | centre | hotel | expensive | 3 | yes | yes\nhamilton lodge | north | guesthouse | moderate | 3 | yes | yes\nhobsons house | west | guesthouse | moderate | 3 | yes | yes\nhome from home | north | guesthouse | moderate | 4 | yes | yes\nhuntingdon marriott hotel | west | hotel | expensive | 4 | yes | yes\nkirkwood house | north | guesthouse | moderate | 4 | yes | yes\nleverton house | east | guesthouse | cheap | 4 | yes | yes\nlimehouse | north | guesthouse | moderate | 4 | yes | yes\nlovell lodge | north | hotel | moderate | 2 | yes | yes\nrosa's bed and breakfast | south | guesthouse | cheap | 4 | yes | yes\nthe cambridge belfry | west | hotel | cheap | 4 | yes | yes\nthe lensfield hotel | south | hotel | expensive | 3 | yes | yes\nuniversity arms hotel | centre | hotel | expensive | 4 | yes | yes\nwarkworth house | east | guesthouse | moderate | 4 | yes | yes\nworth house | north | guesthouse | cheap | 4 | yes | yes"
+      },
+      {
+        "role": "user",
+        "content": "I'm looking for somewhere to stay with free parking and free wifi. For the particular place I have in mind, what is its type of establishment?"
+      },
+      {
+        "role": "assistant",
+        "content": "There are 29 places that meet your needs. Do you have additional preferences such as lodging type, price range or area?"
+      },
+      {
+        "role": "user",
+        "content": "Something cheap would be more within my budget. What do you have available?"
+      }
+    ],
+    "raw_turns": [
+      "I'm looking for somewhere to stay with free parking and free wifi.",
+      "There are 29 places that meet your needs. Do you have additional preferences such as lodging type, price range or area?",
+      "Something cheap would be more within my budget. What do you have available?"
+    ],
+    "shown_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "eligible_ids": [
+      "2",
+      "3",
+      "8",
+      "13",
+      "15",
+      "17",
+      "24",
+      "27",
+      "28",
+      "32"
+    ],
+    "rare_present": true,
+    "shown_distribution": {
+      "guesthouse": 24,
+      "hotel": 9
+    }
+  }
+]

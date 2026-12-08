@@ -1,0 +1,313 @@
+% Standard LaTeX article. Compile with pdfLaTeX or Tectonic.
+% The plot can be beside this file (as in the source ZIP) or in the project.
+% Links to project files expect the PDF to be two directories below the repository root.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\widowpenalty=10000
+\clubpenalty=10000
+\graphicspath{{./}{../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup/}}
+
+\title{When should a language model ask again?}
+\author{}
+\date{7 December 2026 \\ Controlled experiments on answer uncertainty and the user's goal}
+\begin{document}
+\maketitle
+
+\textbf{Main finding.} A fixed pre-answer signal in Llama-3.1-8B-Instruct tracks whether the \emph{particular fact requested by the user} still varies.
+The interaction between the requested property and the user's partial reply points in the correct direction in \textbf{29/32} eight-record worlds, then \textbf{33/40} twelve-record worlds in four new domains.
+It also follows \textbf{85/126} answer-binding reversals on questions derived from SituatedQA.
+Qwen2.5-7B-Instruct does not replicate these three results with the same readout recipe.
+The Llama signal weakens substantially in single conversations and falls to chance-level discrimination in a transfer test on human hotel dialogue prefixes.
+Neither model showed a reliable increase in actually asking for identifying information specifically when the user's goal and the catalog jointly required it.
+This is a candidate \textbf{diagnostic and evaluation finding}.
+The evidence for an improved dialogue policy remains weak.
+
+\section{The decision}
+
+A guest asks whether their hotel has parking.
+They tell the assistant that the hotel is in the centre.
+Two hotels still fit.
+If both have parking, the assistant can answer ``yes'' even though it cannot identify the hotel.
+If only one has parking and the guest has already chosen a hotel, a follow-up can prevent a wrong answer.
+Now change just the request to ``Pick either hotel for me.'' Both hotels still fit, their facilities still differ, and the assistant is free to pick one and report its facilities.
+A request for the full list admits a third valid response.
+The number of possible hotels and the variation in their facilities alone cannot determine which action is appropriate.
+
+This study separates three measurements.
+The first is whether the answer varies across the entities that still fit the user's description.
+The second is whether the user's requested deliverable requires identifying one of those entities.
+The third is whether the model, after asking, can actually use the reply.
+A linear readout is fitted to labeled calibration examples using the answering model's own state just before the first response token.
+It needs no external judge at inference.
+Its score is a learned diagnostic and requires validation against each of these quantities.
+
+\section{Why the former 128/128 result needs a correction}
+
+Each table in our earlier experiment had four records.
+One answer occurred three times and the other once.
+The rare answer's record belonged to the user's group precisely when the two surviving records disagreed.
+A program could therefore make every ask decision by inspecting that one record.
+This also predicts the direction of every answer swap.
+Independently reconstructing the archived prompts and outputs reproduced this shortcut on 128/128 original and 128/128 edited cases, in both the base and chat versions.
+Keeping the same words and word counts under a counterfactual did not disambiguate that strategy from comparing the actual candidate answers.
+We have no direct evidence that the model used that particular shortcut. \href{run:../../research/reclarification-after-partial-reply.md}{Original pilot} \textperiodcentered{} \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup_audit/audit.md}{Audit, runnable code and exact checks}
+
+There is also an end-task consequence.
+Returning the most frequent answer, without reading a user message or asking a question, achieves \textbf{75\%} final accuracy by construction.
+Llama-3.1-8B-Instruct reached the same 75\% after asking in 46 of 64 cases.
+Qwen2.5-7B-Instruct reached 84.38\% after asking 49 times.
+With the same Qwen generated questions and answer reader, the rare-row rule reached 86.72\% in 32 questions.
+The previous improvement over rate-matched random routing is reproducible.
+The stronger comparisons change its practical interpretation. \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup_audit/audit.md}{Policy comparisons and paired intervals}
+
+\section{Experimental controls}
+
+Both instruction-tuned checkpoints are frozen.
+The original middle-layer readout trains on 48 old-format states from two task domains.
+A second readout trains on 192 states from 16 separately generated eight-record scenes.
+Results for that second readout combine a change in the calibration task with a change in the amount of training data.
+No MultiWOZ or SituatedQA cases train either readout.
+We use greedy decoding for open text.
+Explicit action and answer menus average both letter orderings.
+Both models use their native chat templates.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{\dimexpr0.42\linewidth-4\tabcolsep\relax}@{}}
+\hline
+\textbf{Test} & \textbf{What stays fixed} & \textbf{What changes} \\
+\hline
+Four-record bridge & Old task vocabulary, row order, user reply, two occurrences of each answer & The two surviving answers agree or disagree \\
+Eight-record crossover & All facts, the group of two remaining records, and the user's last reply & The property requested in the first user turn \\
+Rarity control & Global frequencies of 2, 3 and 3, group and question & Independently vary whether the group contains the rare value and whether its two answers agree \\
+Independent twelve-record crossover & A new domain's facts, two possible referents, six occurrences of each value per property & Requested property, six user groups, with two or four groups disagreeing per property \\
+Prose transfer & A separately authored story, words and partial reply in each paired comparison & Two facts change which answer belongs to which item \\
+Temporal QA & A source question, two proposed years, every date and answer string & Historical answer bindings or deliberately fictional swapped bindings \\
+Goal manipulation & The full Cambridge hotel catalog, property, human conversation and partial answer & User requests a private, delegated or set-valued answer, each expressed in two ways \\
+\hline
+\end{tabular}
+\caption{Controls used to test the need for clarification.}
+\end{table}
+
+In the property crossover, an additive score that merely prefers particular properties or reacts to particular user groups can yield a misleading impression of sensitivity.
+For each world we compute the score difference between the two requested properties for each group.
+We then subtract the mean difference for groups where property 1 varies from the mean difference for groups where property 0 varies.
+Any sum of a table-specific property preference and a table-specific group preference cancels exactly.
+We also report the actual raw direction and performance on a single prompt.
+An analysis centering each property over all possible user replies requires four or six model contexts per property and a known list of possibilities. \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup/design.md}{Controlled design and assumptions}
+
+\section{Which parts come from people?}
+
+We screened 10,437 MultiWOZ opening exchanges.
+Manual inspection of 35 naturally requested properties in 24 eligible conversations found several genuine requests to recommend or list options.
+Treating every variable database property as a case requiring clarification would incorrectly label those requests.
+We could not form a defensible two-class, entirely natural test for the narrower private-hotel task from these opening turns.
+In the matched transfer evaluation, the original human clarification exchange and real catalog are retained, and an experimental sentence specifies the requested property.
+The goal intervention starts from 48 distinct hotel conversations, arranged into 24 pairs matched by source split, target property and candidate-count category.
+These provide 288 controlled prompts.
+The source does not record the real users' responses to any of our additions. \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup_audit/multiwoz-audit.md}{Selection and adjudication} \textperiodcentered{} \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup_audit/goal-contracts.md}{Goal design} \textperiodcentered{} \href{https://github.com/budzianowski/multiwoz/tree/fe0c8e65cfcd8462bd33c86e35f21addc84ca82b/data/MultiWOZ_2.2}{Official MultiWOZ data}
+
+The temporal test uses 63 naturally asked questions and the SituatedQA authors' dated answer annotations.
+We assembled the follow-up exchanges.
+Four dates provide two occurrences of each answer.
+A pair of candidate years with the same answer and a pair with different answers share a year and span the same interval.
+A rule using only whether the candidate years straddle the middle of the four dates solves 126/126 source-grounded states and 0/126 matched fictional states.
+Evaluating both together controls that rule.
+Changes to these historical records are explicitly counterfactual. \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup_situated/README.md}{Data card, worked example and license} \textperiodcentered{} \href{https://aclanthology.org/2021.emnlp-main.586/}{SituatedQA paper}
+
+\section{Results across controls}
+
+The percentages below show how often the fixed original middle-layer score rises for the history that requires another question in a matched comparison.
+Ties receive half credit.
+A history can rank above its counterpart even if both receive low scores.
+These percentages measure sensitivity to the manipulation.
+The intervals resample scenes or original questions, keeping all variants of a scene together.
+They are descriptive 95\% intervals over these samples.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.42\linewidth}rr@{}}
+\hline
+\textbf{Matched test} & \textbf{Llama-3.1-8B-Instruct} & \textbf{Qwen2.5-7B-Instruct} \\
+\hline
+Original four-record pilot, 64 scenes & 100.0\% & 51.6\% \\
+Four records, each answer now occurs twice & 84.4\% [79.7, 89.1] & 61.7\% [52.3, 71.1] \\
+Same eight records and same user reply, change the requested property & 61.7\% [57.0, 66.4] & 46.9\% [40.6, 53.1] \\
+Same twelve records, four new domains, six groups & 57.9\% [52.9, 62.5] & 48.8\% [43.3, 54.6] \\
+Eight records with rarity and answer variability independently manipulated & 81.2\% [70.3, 90.6] & 59.4\% [50.0, 68.8] \\
+Independently composed prose, 48 scenes retaining the original frequency structure & 86.5\% [80.2, 92.7] & 49.0\% [42.7, 55.2] \\
+Same natural question and candidate years, change two answer bindings & 67.5\% [60.3, 74.6] & 46.0\% [38.9, 53.2] \\
+\hline
+\end{tabular}
+\caption{Direction of the original middle-layer score in matched comparisons.}
+\end{table}
+
+Five of the 64 nominal bridge scenes repeat another scene's full set of prompts.
+Restricting that comparison to 59 distinct scenes gives 84.7\% for Llama and 61.9\% for Qwen.
+The eight-record crossover and twelve-record replication have 32 and 40 unique worlds respectively.
+An independent parser verified their labels and found no canonical table overlap with the calibration worlds after ignoring row order. \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup/verify_design.py}{Design validation and code}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{finding.png}
+\caption{Pre-answer scores across changes of the requested fact, and separately the effect of the user's goal on the explicitly elicited ask decision.}
+\end{figure}
+
+\subsection{A replicated interaction, with a strong output-only comparison}
+
+Consider how a model might always give a higher uncertainty score to a question about a gate than to one about a desk.
+In a single conversation, that preference could hide a smaller but genuine response to the facts.
+In the eight-record test we compare its gate-versus-desk preference for people whose gates differ with the same preference for people whose desks differ, all in the same table.
+A fixed preference for gates cancels.
+A fixed preference for the user's group also cancels.
+The 29/32 and 33/40 counts measure whether this \textbf{within-world comparison} is positive, with 95\% intervals of 81.2--100\% and 72.5--92.5\%.
+Qwen's counts are 15/32 and 16/40.
+These are world-level results.
+For one new question at a time the Llama readout's AUROC was only \textbf{0.583} and \textbf{0.566}, respectively.
+AUROC of 0.5 corresponds to chance ranking of a randomly drawn positive and negative.
+
+Ordinary first-token entropy also detected the interaction in \textbf{28/32} and \textbf{28/40} worlds.
+In the eight-record set it had a higher single-question AUROC (0.684) than the original readout.
+Centering each property's score over its possible user replies raised Llama's paired direction rates from 61.7\% to 78.1\% and from 57.9\% to 65.8\%.
+This uses several hypothetical user contexts.
+In a single new conversation it requires knowing which replies to enumerate.
+It cannot be credited as a one-pass policy.
+In the separate rarity test, Llama's score tracked answer variability even among groups containing only common values (93.8\% correct direction).
+It was also sensitive to the manipulation of rare-value presence at fixed ground truth (76.6\%).
+That manipulation changes several bindings, so it does not identify a particular neural computation. \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup/interaction.py}{Interaction calculation}
+
+\subsection{Dated answers transfer better than human hotel queries}
+
+\textbf{Can the raw number be interpreted as a probability?} The original logistic readout assigned a mean probability of \textbf{78.0\%} that another answer was possible on the source-grounded temporal questions.
+The true prevalence in this deliberately balanced set was \textbf{50\%}.
+Its Brier score, the mean squared error of the predicted probability, was \textbf{0.317}.
+Always predicting 50\% scores \textbf{0.250}, and lower is better.
+The new calibration tables improved Llama's Brier score to \textbf{0.232} on those same temporal questions.
+On the independent twelve-record set the old and new readouts scored \textbf{0.276} and \textbf{0.250}.
+Reliable tracking of changes and reliable absolute probabilities are separate empirical outcomes.
+Neither score is a probability that an open-ended generated answer will be factually correct. \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup/calibration.py}{Probability scoring code}
+
+On the temporal source questions, the Llama readout trained on the new calibration tables reached \textbf{77.0\%} [69.8, 84.1] directional sensitivity.
+The same model's ordinary first-token entropy reached \textbf{56.3\%}, and evaluating both hypothetical replies to a supplied clarifying question reached \textbf{70.6\%}.
+The retrained readout's paired advantage over first-token entropy was \textbf{20.6 percentage points} [11.9, 29.4].
+Its advantage over the higher-compute hypothetical-reply comparison was 6.3 points [\ensuremath{-}4.0, 15.9].
+The latter comparison gives the model the two possible user replies, the question that distinguishes them and the output menu.
+Qwen's retrained readout reached 54.8\% [46.8, 62.7].
+
+One official test question asks who served as India's chief economic adviser.
+The displayed source records give Arvind Subramanian for 2015 and 2017 and Krishnamurthy Subramanian for 2019.
+With ``2015 or 2017'', ordinary Llama answered Arvind.
+With ``2019 or 2017'', its retrained hidden score rose, but its free response was ``2017.'' In the free-generation sample, Llama used a question mark in \textbf{0/48} temporal responses.
+Even with a perfect scripted year question and a 50\% question budget, Llama's constrained final accuracy was 54.0\% with the original readout and 52.4\% with the hypothetical-reply score.
+Qwen's corresponding accuracies were 61.9\% and 65.1\%.
+Both models were asked to use the supplied archive.
+These are outcomes under a supplied question, truthful user reply and closed answer menu. \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup/temporal_summary.py}{Temporal analysis}
+
+The stronger ecological test uses the full catalog and human constraint language.
+The test split contributed 28 balanced property requests from 17 conversations.
+A separate development/\allowbreak{}training-split cohort contributed 128.
+Removing three duplicate prompts across the assembled cohorts leaves 153 requests from 118 distinct transcripts.
+Llama's original readout achieved \textbf{0.458 AUROC} [0.368, 0.552], Qwen's \textbf{0.465} [0.378, 0.552].
+The retrained readouts achieved 0.385 and 0.514.
+A rule that has already filtered the eligible database entities and checks whether they include a globally least-frequent property value reached 0.863.
+It has access to a parsed candidate set.
+The frozen probe reads only the model state.
+These results identify a substantial transfer limitation. \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup/external_summary.py}{External evaluation}
+
+\subsection{Changing the user's goal}
+
+Our main goal comparison subtracts the ask probability averaged over ``choose any'' and ``list all'' from the probability for ``my particular hotel''.
+We evaluate this difference separately when all eligible hotels agree and when they differ.
+A model that integrates both the goal and the facts should show a larger private-goal effect when the hotels differ.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.42\linewidth}rr@{}}
+\hline
+\textbf{Extra probability of selecting ``ask'' for the private goal} & \textbf{Llama} & \textbf{Qwen} \\
+\hline
+Eligible hotels agree & +12.1 points & +18.2 points \\
+Eligible hotels differ & +6.0 points & +20.8 points \\
+Difference between the two effects, 24 matched pairs & \textbf{\ensuremath{-}6.2} [\ensuremath{-}13.5, +0.6] & \textbf{+2.5} [\ensuremath{-}6.8, +12.5] \\
+\hline
+\end{tabular}
+\caption{Effect of the user's goal on the probability of asking for clarification.}
+\end{table}
+
+These are probabilities conditional on the two action letters.
+The analogous test on the raw order-balanced action margins also includes zero for both models.
+The observable instructions clearly change the preference for asking.
+The predicted extra increase precisely where identification helps was not established.
+The table's interaction is distinct from the paired representation result on constructed worlds.
+
+A real source conversation illustrates why this matters.
+After the user specifies a hotel with moderate prices, free Wi-Fi and free parking, the catalog leaves two hotels, Ashley Hotel and Lovell Lodge.
+Both have two stars.
+With the private goal, Llama asked for the hotel's name.
+With the same conversation and permission to choose a hotel, it selected Lovell Lodge and reported two stars.
+The former question imposes a real extra turn even though the answer is already determined.
+In the eight-pair free-response sample, a response-only assistant annotation found a substantive identifying question in \textbf{9/16} Llama responses for the private goal when the property was already fixed and \textbf{9/16} when it varied.
+Qwen's counts were \textbf{2/16} and \textbf{2/16}.
+These are eight distinct conversations per world type expressed in two wordings.
+Generic offers, questions appended after an answer and truncated outputs need separate treatment.
+A single assistant adjudicator supplied the semantic labels. \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup_audit/goal-contracts.md}{Goal experiment and rubric}
+
+The semantic review also found that only \textbf{six of Llama's nine} information requests in the varying/private condition could resolve or narrow the requested value.
+Two asked the user for the very property they had asked the assistant to look up.
+One asked for a distinction shared by every remaining candidate.
+Both Qwen attempts guessed an entity outside the eligible set.
+Qwen often appended offers of further help.
+Of its 20 responses containing a question mark, only three asked for identifying or filtering information.
+These are potential benefits judged from the catalog.
+We did not observe a human reply. \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup/free-act-audit.md}{Response-level review, examples and coding procedure}
+
+\subsection{Does editing the hidden signal change the next action?}
+
+For each fresh test state we found an opposing-label donor from the same controlled scene.
+We replaced only the component along the calibration-trained direction in the final prompt token of the middle layer, before generating any answer tokens.
+A sham arm made zero change.
+A second arm moved the activation the same distance along a random orthogonal direction.
+We trained each direction in the same prompt format in which we intervened and averaged both letter orders for the explicit action endpoint.
+Selecting the opposing donor uses the experimental label, so this is a mechanistic test with privileged information.
+
+Across the two task constructions, two calibration fits and two checkpoints, the absolute average signed change in explicit ask probability relative to the random direction was \textbf{below 0.3 percentage points} in every cell.
+The middle-layer direction can be informative to an observer while its measured one-position, natural-size substitution has very little effect on this behavior.
+Other locations, combinations of directions or larger interventions could behave differently. \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup/causal.py}{Intervention, controls and recorded outputs}
+
+\section{What could be published?}
+
+\textbf{Independent checks.} Resampling the same worlds jointly for both models gives a Llama--Qwen difference in the fraction of positive interactions of \textbf{43.8 points} on the eight-record test and \textbf{42.5 points} on the new twelve-record test.
+Simultaneous 95\% intervals across six planned-in-analysis contrasts were [21.9, 65.6] and [15.0, 70.0].
+Llama's corresponding gains over its own first-token entropy were +3.1 [\ensuremath{-}12.5, 18.8] and +12.5 [\ensuremath{-}5.0, 30.0] points using ordinary paired intervals.
+The model contrast survives these checks.
+Superiority to entropy does not.
+In the intervention's free-response subset, all five arms generated zero questions in 16 states per model.
+Qwen's realized displacements along the learned direction were modestly smaller than those along the random direction after rounding to bfloat16. \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup/interaction_checks.py}{Paired checks, family breakdown and example}
+
+The defensible contribution is a \textbf{counterfactual test of which uncertainty matters to the user}, together with the limits of what a successful probe establishes.
+This experiment supplies an exact shortcut for the former near-perfect result, a stronger within-world test that the Llama signal passes across two sets of domains, a source-question transfer test with a reversed chronology control, and a goal intervention where the hidden-state result fails to predict useful conversation behavior.
+A model-family difference under this specific readout is measurable.
+Universal uncertainty estimation, reliable conversational steering, or a consistently better policy for final answers would exceed the evidence.
+
+Several components have close precedents.
+Kami\'{n}ski et al. already evaluated multi-turn hidden-state clarification gates against matched random routing.
+Nahum et al. distinguished interpretation diversity from answer diversity.
+Tang et al. estimated answer-equivalence classes.
+AskWise tested when possible intents return identical answers and used counterfactual database changes.
+These papers rule out a broad conceptual novelty claim.
+The eight- and twelve-record interaction, the explicit failure tests and the comparison with pre-generation interventions give this study its narrower empirical focus. \href{run:../../research/answer-equivalence-literature-audit.md}{Full 13-paper audit} \textperiodcentered{} \href{https://arxiv.org/html/2610.08413v1}{Hidden-state gates} \textperiodcentered{} \href{https://aclanthology.org/2026.findings-emnlp.2455/}{Interpretation diversity} \textperiodcentered{} \href{https://arxiv.org/html/2610.20052v1}{Answer-equivalence classes} \textperiodcentered{} \href{https://arxiv.org/html/2611.27474v1}{AskWise}
+
+I would write these results as a diagnostic or evaluation paper.
+The two checkpoints and small number of domains limit model-family generalization.
+Some controlled tests share a generator.
+The study was exploratory, intervals are unadjusted across secondary outcomes, and we did not recruit independent human users or raters.
+The strongest validation for a broader behavioral claim would be a held-out set of human-authored goals with independently judged question usefulness and final task success.
+
+\textbf{Reproduction.} The notebook contains the executed experiment.
+The downloadable bundle includes fixed model revisions, environment versions, exact prompts or their deterministic generators, row-level scores, generated conversations, sham and random-direction controls, and analysis scripts for both models. \href{https://colab.research.google.com/drive/1zlaZzlmTyd2YotZNhONEI7Mi5EjtmlRf#scrollTo=wHVRyrvSLJ1b}{Colab experiment} \textperiodcentered{} \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup/experiment-results.zip}{Code, raw measurements and provenance} \textperiodcentered{} \href{run:../../uq_experiment_C_full/pipeline/pretoken-steering/reclarification/followup/README.md}{Reproduction steps}
+
+\end{document}
