@@ -1,0 +1,70 @@
+# New files are opt-in. Keep directories traversable so nested reports can match.
+*
+!*/
+!/.gitignore
+!*.md
+!*.pdf
+!*.tex
+
+# Never publish local workspaces, dependencies, raw Wi-Fi data, or generated runs.
+/tmp/
+/.codex/
+/.kilo/
+/.kilocode/
+/.claude/
+.venv/
+venv/
+node_modules/
+site-packages/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+output/
+outputs/
+
+# The .updated.pdf is the compiled report matching the current LaTeX source.
+/technical-report/answer-uncertainty.pdf
+
+# Original Experiment C
+!/uq_experiment_C/scripts/generation.py
+!/uq_experiment_C/scripts/probes.py
+
+# Termination
+!/pipeline/termination/experiments/archive-audit/audit.py
+!/pipeline/termination/experiments/binary-transfer/boolq_transfer.py
+!/pipeline/termination/experiments/generated-errors/generated_errors.py
+!/pipeline/termination/experiments/latent-steering/steer.py
+!/pipeline/termination/experiments/paired-answers/paired.py
+!/pipeline/termination/experiments/sciq-confirmation/sciq.py
+
+# Generated-answer error detection
+!/pipeline/error-detection/analyze.py
+!/pipeline/error-detection/audits.py
+!/pipeline/error-detection/evidence_analyze.py
+!/pipeline/error-detection/evidence_qa.py
+!/pipeline/error-detection/pop_confirmation.py
+!/pipeline/error-detection/retrieval_eval.py
+!/pipeline/error-detection/runner.py
+!/pipeline/error-detection/semantic_agreement.py
+
+# Missing evidence
+!/pipeline/missing-evidence/boolq/choices.py
+!/pipeline/missing-evidence/confidence.py
+!/pipeline/missing-evidence/confirmation/holdout.py
+!/pipeline/missing-evidence/corpus/passages.py
+!/pipeline/missing-evidence/endings.py
+!/pipeline/missing-evidence/evidence_scoring.py
+!/pipeline/missing-evidence/monitor/source_loss.py
+!/pipeline/missing-evidence/passage_editing/*.py
+!/pipeline/pretoken-steering/*.py
+!/pipeline/pretoken-steering/reclarification/*.py
+!/pipeline/pretoken-steering/reclarification/followup*/*.py
+!/pipeline/pretoken-steering/reclarification/followup/finding.png
+!/pipeline/pretoken-steering/reclarification/followup/experiment-results.zip
+!/pipeline/pretoken-steering/reclarification/followup/free-act-audit.json
+!/pipeline/pretoken-steering/reclarification/followup_audit/*.json
+!/pipeline/pretoken-steering/reclarification/followup_situated/*.json
+!/pipeline/pretoken-steering/reclarification/signal-and-questions.png
+!/pipeline/pretoken-steering/pretoken-findings.png
+!/pipeline/missing-evidence/verify.py
