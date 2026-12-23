@@ -68,3 +68,13 @@ outputs/
 !/pipeline/pretoken-steering/reclarification/signal-and-questions.png
 !/pipeline/pretoken-steering/pretoken-findings.png
 !/pipeline/missing-evidence/verify.py
+
+# ClariQ follow-ups. Both studies share research/clarification-results.md.
+/research/reply-value/**
+!/research/reply-value/*/
+!/research/reply-value/*.py
+!/research/reply-value/*/*.py
+/research/intent-consensus/**
+!/research/intent-consensus/*/
+!/research/intent-consensus/*.py
+!/research/intent-consensus/*/*.py
