@@ -1,0 +1,26 @@
+{
+  "sha256": "7f4b4e08b4d2014ccdc59aae84ecde2da66d9b96298c1660aaf63262eaae5788",
+  "rows": 450,
+  "topics": 51,
+  "options_total": 2466,
+  "menu_sizes": {
+    "2": 3,
+    "3": 3,
+    "4": 9,
+    "5": 17,
+    "6": 11,
+    "7": 7,
+    "8": 1
+  },
+  "visible_histories": 427,
+  "repeated_history_groups": 10,
+  "episodes_in_repeats": 33,
+  "repeat_multiplicities": {
+    "2": 6,
+    "4": 1,
+    "5": 1,
+    "6": 2
+  },
+  "cross_topic_exact_requests": {},
+  "q3_a3_nonempty": 449
+}

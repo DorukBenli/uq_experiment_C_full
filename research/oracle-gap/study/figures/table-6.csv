@@ -1,0 +1,4 @@
+,Direct,Reply,Random,Entropy,History oracle,Episode oracle,Ceiling Δ [95%]
+4B only,82.8,92.26,87.53,90.66,93.71,94.31,Reference
+Six readers,83.78,90.84,87.31,89.28,93.21,93.57,"-0.74 [-1.71, +0.08]"
+Six readers × three cues,83.5,90.35,86.92,88.6,92.93,93.26,"-1.05 [-2.01, -0.25]"

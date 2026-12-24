@@ -1,0 +1,198 @@
+[
+  {
+    "index": 63,
+    "id": "5qOgm0xofI2o",
+    "kind": "markdown",
+    "heading": "## How close can we get to the oracle before asking?",
+    "sha256": "0717ebd8e8a88b89e00d7e591574b9b69100624646e99da5dc1dc9c665bb107f"
+  },
+  {
+    "index": 64,
+    "id": "mKd6EqfhfMXx",
+    "kind": "code",
+    "heading": "#@title Start a separate replay and check available hardware",
+    "sha256": "70a31082a9739a18a61ace3c3c9060bfd8b7b2ffc6838dbb49c0b31b089045d6"
+  },
+  {
+    "index": 65,
+    "id": "2rzIbbZRfTZl",
+    "kind": "code",
+    "heading": "#@title Cache pinned public checkpoints",
+    "sha256": "e744f5ef6e8d14209ba54bcb2c0e1b2f8855f547a2009ff4fa0f71fb07028877"
+  },
+  {
+    "index": 66,
+    "id": "lFcgjg7xfo7r",
+    "kind": "code",
+    "heading": "#@title Reconstruct the pinned 450 public ClariQ cases and write separate inference inputs",
+    "sha256": "07f1bbb089f17f963eff1ea0e0b940c3ef356ab0a0048266d0eb1ef3d5805cc9"
+  },
+  {
+    "index": 67,
+    "id": "iGcPAxX-fy1U",
+    "kind": "code",
+    "heading": "#@title Install the standalone inference code and verify the pipeline on two synthetic replies",
+    "sha256": "7b2ac936af391d623252176acc2674d672f8920733e58cedd05ffd86adf049b7"
+  },
+  {
+    "index": 68,
+    "id": "QF26VrCOgE5b",
+    "kind": "markdown",
+    "heading": "### Evaluation fixed before the full runs",
+    "sha256": "c0d9758d2679e6758be7996bfe81a7dc598437c67a37f2003d26974d3194040b"
+  },
+  {
+    "index": 69,
+    "id": "bS4Ehrn4gGb2",
+    "kind": "code",
+    "heading": "#@title Primary comparison · Qwen3 4B",
+    "sha256": "ab9e0a32ec2825c751fa86f190ac61e0b909210ee53439fda4cd0ae396ef209e"
+  },
+  {
+    "index": 70,
+    "id": "nF-Yd7x0gJrV",
+    "kind": "code",
+    "heading": "#@title Replication · Qwen3 0.6B",
+    "sha256": "e89eddf1337ecd0f19b1cb49e8b8fb0908db64c95260f7ad16a3a8858fc4bba9"
+  },
+  {
+    "index": 71,
+    "id": "OPOdfdPHgLSA",
+    "kind": "code",
+    "heading": "#@title Replication · Qwen3 1.7B",
+    "sha256": "1145f9df36606d83ec7469323ceae8a025190572cc0e14f2b1cd5b836491c88b"
+  },
+  {
+    "index": 72,
+    "id": "dD1NToVigNqT",
+    "kind": "code",
+    "heading": "#@title Replication · Qwen3 8B",
+    "sha256": "e72257e36cfd1876b38556ca5bdf69a336f87fc7ed90e5490d6dcb4f08824adb"
+  },
+  {
+    "index": 73,
+    "id": "ftNE4L_8gPVr",
+    "kind": "code",
+    "heading": "#@title Replication · Qwen2.5 7B Instruct",
+    "sha256": "7d57c5dfb90195739c9afae2de10e1591a6e9d735b831a93c2fee343b657a2a9"
+  },
+  {
+    "index": 74,
+    "id": "aSO6PRq9gSPW",
+    "kind": "code",
+    "heading": "#@title Replication · Llama 3.1 8B Instruct",
+    "sha256": "d78a525c959cf04defc9dd080b5590ceff05a952234a74a5b57c68956d701c03"
+  },
+  {
+    "index": 75,
+    "id": "0qllZ-5Zhnmw",
+    "kind": "markdown",
+    "heading": "### Can a second follow-up raise the ceiling at the same turn budget?",
+    "sha256": "133141296238bf0d4f77908154fe89ed2f3b3acd25f10549213bad970247ecef"
+  },
+  {
+    "index": 76,
+    "id": "JNNua6qlho3o",
+    "kind": "code",
+    "heading": "#@title Check the third-reply reader on a synthetic fixture, then score all complete cases",
+    "sha256": "97d294ba454a8b9d640b451528d0005bfd5366e492b99501b4e52c7ef0e899a2"
+  },
+  {
+    "index": 77,
+    "id": "yQYCY-fCiTub",
+    "kind": "markdown",
+    "heading": "### How much accuracy is attainable?",
+    "sha256": "3dea0741af618ada9d1516c9f9076418f2e9ed286f3044c4fd7f9458aa784133"
+  },
+  {
+    "index": 78,
+    "id": "GnlByzLbiVL4",
+    "kind": "code",
+    "heading": "#@title Install the exact analysis modules in this run's fresh folder",
+    "sha256": "03d5aff91f7da92add2be9998facb13499de4b565be40938bf081782d5978582"
+  },
+  {
+    "index": 79,
+    "id": "_gQoQtsiiXM3",
+    "kind": "code",
+    "heading": "#@title Fit by held-out topic, compute both kinds of oracle and evaluate the extra-turn action",
+    "sha256": "5056cbb09c931b5e5a8db9520e845322098d25756eff270ff79e75fd33720265"
+  },
+  {
+    "index": 80,
+    "id": "c5udpbaOiZxU",
+    "kind": "code",
+    "heading": "#@title View the paired comparisons and the attainable accuracy",
+    "sha256": "9564f87e1ded71d0ccf08a72a4659fa2bde087a371d731eb1030a538f4fdf0dd"
+  },
+  {
+    "index": 81,
+    "id": "gZt1dXrpim_7",
+    "kind": "markdown",
+    "heading": "### What the oracle knows and what the predictors cost",
+    "sha256": "28a1807159fdd42d2bab2626035aaa7404ddacad68be0a757bd8ba845aa70fcb"
+  },
+  {
+    "index": 82,
+    "id": "iv5hojIHloaK",
+    "kind": "markdown",
+    "heading": "### Retrospective checks on the extra-turn result",
+    "sha256": "5bac84302833349ee06c734e5be051b8f732228dd700fd13cac0c0d65668beb9"
+  },
+  {
+    "index": 83,
+    "id": "gslUGgEwlp9t",
+    "kind": "code",
+    "heading": "#@title Check equal spending and sensitivity to which topics train the selector",
+    "sha256": "04dc0e77fe60403776e264374370137c2fcb6bb48f4578abc9ead9e3d416fadf"
+  },
+  {
+    "index": 84,
+    "id": "uItYoa29l994",
+    "kind": "markdown",
+    "heading": "### Can a cheaper policy do as well?",
+    "sha256": "769617fbf1f5ee47affc65db39afce7ab162130c9f5809fd27d1874640f144b3"
+  },
+  {
+    "index": 85,
+    "id": "VTjHBcNEl-xq",
+    "kind": "code",
+    "heading": "#@title Compare held-out features and adaptive entropy on all six models",
+    "sha256": "72c4edf5ad5e3dd93a66c8134a3cd0693d8f22b9ff90665a99bf56009378d269"
+  },
+  {
+    "index": 86,
+    "id": "S0gGU8vxmfWs",
+    "kind": "markdown",
+    "heading": "### What does the third reply contribute to the oracle?",
+    "sha256": "db52a3a5ba27efc87fc2aa9a59102fdaf1ee65fc01caffd4027f7c791369c13d"
+  },
+  {
+    "index": 87,
+    "id": "qL3uiT7pmgiv",
+    "kind": "code",
+    "heading": "#@title Score 449 paired question and reply views plus 30 alternative continuations",
+    "sha256": "105ffed8c80ca276f46146a120f0f299c09d6f29750fbdb60aca1ffde66a3e2c"
+  },
+  {
+    "index": 88,
+    "id": "jZDNZ941nW64",
+    "kind": "code",
+    "heading": "#@title Check path attribution, shared input histories and independent replay precision",
+    "sha256": "bb3a30dbc2681d2986359f48f1d7cbe777fbeda2b5c274a7da1f165cc29a3488"
+  },
+  {
+    "index": 89,
+    "id": "o235Ai9kn-m5",
+    "kind": "code",
+    "heading": "#@title Compare the gains and their uncertainty across models",
+    "sha256": "e45ae5678adad98bf87872666d9d40457105de17f529ff800b60e7271df1aeea"
+  },
+  {
+    "index": 90,
+    "id": "aGce3pQMoBBf",
+    "kind": "markdown",
+    "heading": "### Reading the results",
+    "sha256": "be037d1d8a9a6859272fffb0a26127418fc7334d8e06fde7ab336bc6638f5f8f"
+  }
+]

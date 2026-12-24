@@ -1,0 +1,41 @@
+{
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "3.0.0",
+ "sklearn": "1.8.0",
+ "files": {
+  "q3_06": {
+   "config.json": "5a0de670357e8dbf4ebba510f6ca504ba6d86eb16b9193789a966a827f12059c",
+   "hidden.npz": "d582dc0eb53359cd53fd1085813bb8340dd87caf5c4e98c9857a8297e7f110cf",
+   "results.jsonl": "36da6c13ee8ebe28ab3d4924563d79a3e1debffcf9bb11afa9e392a6770a4744"
+  },
+  "q3_17": {
+   "config.json": "821b6f01b3c960abfe21cfd88eaaa40e2e7ff4d8945db5f95ed7147e11a6905a",
+   "hidden.npz": "276c27893f670aaa1b685f967128a52dc06c89004a92ea3f5b429605e5e08225",
+   "results.jsonl": "fe3e547346985d68c859d7680f1c8d665fdbb707a076b3ee11e4fae7b66332ca"
+  },
+  "q3_4": {
+   "config.json": "536cc3e70cc8006f41ba2fcd77bc88e5a7b84fc8a0fc66e750ff780812bfffbd",
+   "hidden.npz": "b351f79d7c1fec5b4180f40b4d0e496562548dfcf98bee4eb8f27d1ee15275cb",
+   "results.jsonl": "36332a7b45a1ee244ab86c6e3310f922d8ca046a4880bf697167d19aadc15334"
+  },
+  "q3_8": {
+   "config.json": "800d7215ed28ae8f4a9452b7826a6335d9f3c6660c03e90b84e19b7f73e384d1",
+   "hidden.npz": "798925634a8da59a072d007b450585cef5552e80276202efb60d4591f6006c73",
+   "results.jsonl": "3e8bc09d78322df71b0d278b0e122dc2537c6588db8772099e379ddd64bedb62"
+  },
+  "q25_7": {
+   "config.json": "de14f98cdbcf281ba2842971cf96940db9efc3b8b9cb9b43609b3071e6494634",
+   "hidden.npz": "0dbf9cccaa6de39afd0ee9ee1f65f82cf38fc96c3edbbf3f67d1330bebbb0e51",
+   "results.jsonl": "9b16d845fcb68a05267573269d78654c3638c88f342e7085a40076f6d24c6b84"
+  },
+  "llama_8": {
+   "config.json": "87335000184f00b5f2fa7e72e981e64504f8ebe31101c2ecea3a1b67196fd050",
+   "hidden.npz": "c31825a85005dd3f480038069b96ab0ddbc5abdc498eefa5891f67c738841013",
+   "results.jsonl": "01ba1468a7d7ace62572e2962b1f7c199eb9726d99683504177da9e553a4666e"
+  }
+ },
+ "seconds": 31.844,
+ "input_hash": "7f4b4e08b4d2014ccdc59aae84ecde2da66d9b96298c1660aaf63262eaae5788",
+ "units": "percent and percentage points. Triples are point, lower, upper."
+}

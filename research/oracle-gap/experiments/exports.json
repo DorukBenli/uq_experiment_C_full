@@ -1,0 +1,44 @@
+{
+  "oracle_gap_932a1bf64b_q3_4.zip": {
+    "size": 4151469,
+    "sha256": "f7dd44048b2be4855d6a4df7039f7141e5f46fe845b2f9b5757bbb52ad25daf0",
+    "index": 69,
+    "id": "bS4Ehrn4gGb2"
+  },
+  "oracle_gap_932a1bf64b_q3_06.zip": {
+    "size": 2239759,
+    "sha256": "beff8cd011c26c07888e46acb764ea6fb2592a7315dec9c773b8e0993907b550",
+    "index": 70,
+    "id": "nF-Yd7x0gJrV"
+  },
+  "oracle_gap_932a1bf64b_q3_17.zip": {
+    "size": 3423007,
+    "sha256": "c11fba01ef2d23b8fe9439243292bccbefc9bda56fed70bad114afdfacca760d",
+    "index": 71,
+    "id": "OPOdfdPHgLSA"
+  },
+  "oracle_gap_932a1bf64b_q3_8.zip": {
+    "size": 6551736,
+    "sha256": "076ef7700c58636365a7b755a0bb3a4907d2bf84559c425a8ce1960e20568ee2",
+    "index": 72,
+    "id": "dD1NToVigNqT"
+  },
+  "oracle_gap_932a1bf64b_q25_7.zip": {
+    "size": 5744994,
+    "sha256": "89a1eeed59bf13864f1344a001955ba2e73248b08fd61829258fd761ec0c7c47",
+    "index": 73,
+    "id": "ftNE4L_8gPVr"
+  },
+  "oracle_gap_932a1bf64b_llama_8.zip": {
+    "size": 6827114,
+    "sha256": "8d65fbcc56dbc1c67b3a510fb0b2fd007163d84951b4a31bff0f097166156af0",
+    "index": 74,
+    "id": "aSO6PRq9gSPW"
+  },
+  "oracle_gap_932a1bf64b_third.zip": {
+    "size": 247924,
+    "sha256": "24dffd938e3dffc5c3486ffbd3917b614e0c8c204c1fa770675696b2e27a48e7",
+    "index": 76,
+    "id": "JNNua6qlho3o"
+  }
+}

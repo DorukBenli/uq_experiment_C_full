@@ -1,0 +1,2702 @@
+{
+  "records_sha256": "7f4b4e08b4d2014ccdc59aae84ecde2da66d9b96298c1660aaf63262eaae5788",
+  "n_rows": 450,
+  "n_histories": 427,
+  "protocol": "Scores are averaged within exact visible histories; 50% per topic; paired topic bootstrap 10000 seed 9421; primary intervals simultaneous alpha .05/3.",
+  "models": {
+    "q3_06": {
+      "shared": {
+        "B": {
+          "MU": [
+            -2.382420139773081,
+            -4.034887124041536,
+            -0.8687562777636277
+          ],
+          "MR": [
+            -2.4404231389525513,
+            -4.1097176244235065,
+            -0.8255117703646984
+          ],
+          "L": [
+            -0.05800299917946977,
+            -0.5248564072093483,
+            0.45129162776221593
+          ],
+          "reversal": false,
+          "MC": [
+            -2.0353924398042045,
+            -3.457801491808844,
+            -0.6892891626347515
+          ],
+          "R_minus_C": [
+            -0.4050306991483462,
+            -0.9101678550207961,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            0.5392156862745099,
+            -2.0574061695385226,
+            3.272122485357782
+          ],
+          "switched_pp": 17.79988257929434,
+          "distinct_topics": 50,
+          "U_contributions": {
+            "positive": {
+              "n": 16,
+              "points": 1.339055824349942
+            },
+            "negative": {
+              "n": 38,
+              "points": -3.721475964123023
+            },
+            "B_preferred": {
+              "n": 206,
+              "points": 0.5387912740853916
+            },
+            "H_preferred": {
+              "n": 160,
+              "points": -2.9212114138584724
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 18,
+              "points": 1.506963896669779
+            },
+            "negative": {
+              "n": 41,
+              "points": -3.9473870356223286
+            },
+            "B_preferred": {
+              "n": 206,
+              "points": 0.5387912740853916
+            },
+            "H_preferred": {
+              "n": 160,
+              "points": -2.9792144130379423
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 18,
+              "points": 1.5371148459383752
+            },
+            "negative": {
+              "n": 37,
+              "points": -3.57250728574258
+            },
+            "B_preferred": {
+              "n": 206,
+              "points": 0.5387912740853916
+            },
+            "H_preferred": {
+              "n": 160,
+              "points": -2.574183713889596
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 4,
+              "points": 0.41300611153552325
+            },
+            "negative": {
+              "n": 5,
+              "points": -0.4710091107149931
+            },
+            "B_preferred": {
+              "n": 206,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 160,
+              "points": -0.05800299917946977
+            }
+          },
+          "UU_score_accuracy": 80.17521149874091,
+          "UU_H_accuracy": 82.55763163851401
+        },
+        "shared_B_H_rank": {
+          "MU": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "MR": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "L": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "R_minus_C": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            0.5392156862745099,
+            -2.0574061695385226,
+            3.272122485357782
+          ],
+          "switched_pp": 0.0,
+          "distinct_topics": 0,
+          "U_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "UU_score_accuracy": 82.55763163851401,
+          "UU_H_accuracy": 82.55763163851401
+        },
+        "lex_of_shared_B_H": {
+          "MU": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "MR": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "L": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "R_minus_C": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            0.5392156862745099,
+            -2.0574061695385226,
+            3.272122485357782
+          ],
+          "switched_pp": 0.0,
+          "distinct_topics": 0,
+          "U_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "UU_score_accuracy": 82.55763163851401,
+          "UU_H_accuracy": 82.55763163851401
+        }
+      },
+      "original_primary": {
+        "MU": [
+          -2.32250728574258,
+          -3.9935131249469484,
+          -0.7864366706278438
+        ],
+        "MR": [
+          -2.3805102849220496,
+          -4.105487649605297,
+          -0.7660383597883534
+        ],
+        "L": [
+          -0.05800299917946977,
+          -0.5248564072093483,
+          0.45129162776221593
+        ],
+        "reversal": false,
+        "MC": [
+          -1.9754795857737033,
+          -3.412670118552471,
+          -0.6176174383894977
+        ],
+        "R_minus_C": [
+          -0.4050306991483462,
+          -0.9101678550207961,
+          0.0
+        ],
+        "gain_interaction_RC": [
+          0.5392156862745099,
+          -2.0574061695385226,
+          3.272122485357782
+        ],
+        "switched_pp": 18.044980618510028,
+        "distinct_topics": 50,
+        "U_contributions": {
+          "positive": {
+            "n": 17,
+            "points": 1.4207551707551709
+          },
+          "negative": {
+            "n": 38,
+            "points": -3.743262456497751
+          },
+          "B_preferred": {
+            "n": 209,
+            "points": 0.6204906204906204
+          },
+          "H_preferred": {
+            "n": 163,
+            "points": -2.9429979062332
+          }
+        },
+        "R_contributions": {
+          "positive": {
+            "n": 19,
+            "points": 1.5886632430750078
+          },
+          "negative": {
+            "n": 41,
+            "points": -3.969173527997057
+          },
+          "B_preferred": {
+            "n": 209,
+            "points": 0.6204906204906204
+          },
+          "H_preferred": {
+            "n": 163,
+            "points": -3.00100090541267
+          }
+        },
+        "C_contributions": {
+          "positive": {
+            "n": 19,
+            "points": 1.6188141923436044
+          },
+          "negative": {
+            "n": 37,
+            "points": -3.594293778117307
+          },
+          "B_preferred": {
+            "n": 209,
+            "points": 0.6204906204906204
+          },
+          "H_preferred": {
+            "n": 163,
+            "points": -2.5959702062643237
+          }
+        },
+        "L_contributions": {
+          "positive": {
+            "n": 4,
+            "points": 0.41300611153552325
+          },
+          "negative": {
+            "n": 5,
+            "points": -0.4710091107149931
+          },
+          "B_preferred": {
+            "n": 209,
+            "points": 0.0
+          },
+          "H_preferred": {
+            "n": 163,
+            "points": -0.05800299917946977
+          }
+        },
+        "zeros_B": 385
+      },
+      "history_sensitivity_verified": {
+        "B": 80.17521149874091,
+        "B_H": 82.55763163851401,
+        "H": 82.55763163851401
+      },
+      "hashes": {
+        "research\\oracle-gap\\study\\main\\q3_06.csv": "39996e03536a0481409f066ab6896bbdc6a77bf39d87e8f34f3ea0b36482ce40",
+        "research\\oracle-gap\\study\\main\\q3_06.json": "5aef9b53f20ca0d35b6c47fc2acf159b773cf4926e35e7a6ea21196f4c94e9ac",
+        "research\\oracle-gap\\experiments\\results\\q3_06-full-e4a5b200\\outputs\\results.jsonl": "36da6c13ee8ebe28ab3d4924563d79a3e1debffcf9bb11afa9e392a6770a4744"
+      }
+    },
+    "q3_17": {
+      "shared": {
+        "B": {
+          "MU": [
+            -0.94246385422856,
+            -2.457542335115864,
+            0.6095927765045424
+          ],
+          "MR": [
+            -1.1355714002772825,
+            -3.0927100132982486,
+            0.975942725575089
+          ],
+          "L": [
+            -0.1931075460487225,
+            -1.2701463161021984,
+            1.1029411764705883
+          ],
+          "reversal": false,
+          "MC": [
+            -1.1058625470390178,
+            -2.375024757377698,
+            0.18854210876269661
+          ],
+          "R_minus_C": [
+            -0.029708853238264978,
+            -0.9766785502079621,
+            1.1140819964349373
+          ],
+          "gain_interaction_RC": [
+            2.206589706589706,
+            -0.3923646478793538,
+            5.1081543728602545
+          ],
+          "switched_pp": 19.300073564779442,
+          "distinct_topics": 50,
+          "U_contributions": {
+            "positive": {
+              "n": 15,
+              "points": 1.731637099284158
+            },
+            "negative": {
+              "n": 28,
+              "points": -2.674100953512718
+            },
+            "B_preferred": {
+              "n": 200,
+              "points": 0.36838978015448604
+            },
+            "H_preferred": {
+              "n": 177,
+              "points": -1.3108536343830461
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 21,
+              "points": 2.439698101462807
+            },
+            "negative": {
+              "n": 36,
+              "points": -3.5752695017400895
+            },
+            "B_preferred": {
+              "n": 200,
+              "points": 1.1507229154287975
+            },
+            "H_preferred": {
+              "n": 177,
+              "points": -2.2862943157060798
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 15,
+              "points": 1.731637099284158
+            },
+            "negative": {
+              "n": 29,
+              "points": -2.8374996463231756
+            },
+            "B_preferred": {
+              "n": 200,
+              "points": 0.36838978015448604
+            },
+            "H_preferred": {
+              "n": 177,
+              "points": -1.4742523271935037
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 7,
+              "points": 0.7823331352743117
+            },
+            "negative": {
+              "n": 9,
+              "points": -0.9754406813230343
+            },
+            "B_preferred": {
+              "n": 200,
+              "points": 0.7823331352743117
+            },
+            "H_preferred": {
+              "n": 177,
+              "points": -0.9754406813230343
+            }
+          },
+          "UU_score_accuracy": 86.76500297088532,
+          "UU_H_accuracy": 87.70746682511388
+        },
+        "shared_B_H_rank": {
+          "MU": [
+            0.15305010893246188,
+            -0.2352941176470588,
+            0.6432461873638344
+          ],
+          "MR": [
+            0.15305010893246188,
+            -0.2352941176470588,
+            0.6432461873638344
+          ],
+          "L": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            0.15305010893246188,
+            -0.15686274509803919,
+            0.5582788671023965
+          ],
+          "R_minus_C": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            2.206589706589706,
+            -0.3923646478793538,
+            5.1081543728602545
+          ],
+          "switched_pp": 0.7679738562091502,
+          "distinct_topics": 3,
+          "U_contributions": {
+            "positive": {
+              "n": 3,
+              "points": 0.5718954248366013
+            },
+            "negative": {
+              "n": 8,
+              "points": -0.41884531590413937
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.5718954248366013
+            },
+            "H_preferred": {
+              "n": 15,
+              "points": -0.41884531590413937
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 3,
+              "points": 0.5718954248366013
+            },
+            "negative": {
+              "n": 8,
+              "points": -0.41884531590413937
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.5718954248366013
+            },
+            "H_preferred": {
+              "n": 15,
+              "points": -0.41884531590413937
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 3,
+              "points": 0.5718954248366013
+            },
+            "negative": {
+              "n": 8,
+              "points": -0.41884531590413937
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.5718954248366013
+            },
+            "H_preferred": {
+              "n": 15,
+              "points": -0.41884531590413937
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 15,
+              "points": 0.0
+            }
+          },
+          "UU_score_accuracy": 87.86051693404634,
+          "UU_H_accuracy": 87.70746682511388
+        },
+        "lex_of_shared_B_H": {
+          "MU": [
+            0.15305010893246188,
+            -0.2352941176470588,
+            0.6432461873638344
+          ],
+          "MR": [
+            0.15305010893246188,
+            -0.2352941176470588,
+            0.6432461873638344
+          ],
+          "L": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            0.15305010893246188,
+            -0.15686274509803919,
+            0.5582788671023965
+          ],
+          "R_minus_C": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            2.206589706589706,
+            -0.3923646478793538,
+            5.1081543728602545
+          ],
+          "switched_pp": 0.7679738562091502,
+          "distinct_topics": 3,
+          "U_contributions": {
+            "positive": {
+              "n": 3,
+              "points": 0.5718954248366013
+            },
+            "negative": {
+              "n": 8,
+              "points": -0.41884531590413937
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.5718954248366013
+            },
+            "H_preferred": {
+              "n": 15,
+              "points": -0.41884531590413937
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 3,
+              "points": 0.5718954248366013
+            },
+            "negative": {
+              "n": 8,
+              "points": -0.41884531590413937
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.5718954248366013
+            },
+            "H_preferred": {
+              "n": 15,
+              "points": -0.41884531590413937
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 3,
+              "points": 0.5718954248366013
+            },
+            "negative": {
+              "n": 8,
+              "points": -0.41884531590413937
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.5718954248366013
+            },
+            "H_preferred": {
+              "n": 15,
+              "points": -0.41884531590413937
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 15,
+              "points": 0.0
+            }
+          },
+          "UU_score_accuracy": 87.86051693404634,
+          "UU_H_accuracy": 87.70746682511388
+        }
+      },
+      "original_primary": {
+        "MU": [
+          -0.904882154882155,
+          -2.4008069136745602,
+          0.637427319412616
+        ],
+        "MR": [
+          -1.0979897009308774,
+          -3.112624847918965,
+          1.0327752313046465
+        ],
+        "L": [
+          -0.1931075460487225,
+          -1.2701463161021984,
+          1.1029411764705883
+        ],
+        "reversal": false,
+        "MC": [
+          -1.0682808476926127,
+          -2.3350124140565316,
+          0.2116198752228162
+        ],
+        "R_minus_C": [
+          -0.029708853238264978,
+          -0.9766785502079621,
+          1.1140819964349373
+        ],
+        "gain_interaction_RC": [
+          2.206589706589706,
+          -0.3923646478793538,
+          5.1081543728602545
+        ],
+        "switched_pp": 19.54517160399513,
+        "distinct_topics": 50,
+        "U_contributions": {
+          "positive": {
+            "n": 17,
+            "points": 1.8950357920946153
+          },
+          "negative": {
+            "n": 26,
+            "points": -2.7999179469767705
+          },
+          "B_preferred": {
+            "n": 203,
+            "points": 0.5317884729649436
+          },
+          "H_preferred": {
+            "n": 173,
+            "points": -1.4366706278470982
+          }
+        },
+        "R_contributions": {
+          "positive": {
+            "n": 23,
+            "points": 2.603096794273265
+          },
+          "negative": {
+            "n": 34,
+            "points": -3.7010864952041413
+          },
+          "B_preferred": {
+            "n": 203,
+            "points": 1.3141216082392553
+          },
+          "H_preferred": {
+            "n": 173,
+            "points": -2.4121113091701325
+          }
+        },
+        "C_contributions": {
+          "positive": {
+            "n": 17,
+            "points": 1.8950357920946153
+          },
+          "negative": {
+            "n": 27,
+            "points": -2.9633166397872284
+          },
+          "B_preferred": {
+            "n": 203,
+            "points": 0.5317884729649436
+          },
+          "H_preferred": {
+            "n": 173,
+            "points": -1.6000693206575558
+          }
+        },
+        "L_contributions": {
+          "positive": {
+            "n": 7,
+            "points": 0.7823331352743117
+          },
+          "negative": {
+            "n": 9,
+            "points": -0.9754406813230343
+          },
+          "B_preferred": {
+            "n": 203,
+            "points": 0.7823331352743117
+          },
+          "H_preferred": {
+            "n": 173,
+            "points": -0.9754406813230343
+          }
+        },
+        "zeros_B": 391
+      },
+      "history_sensitivity_verified": {
+        "B": 86.76500297088532,
+        "B_H": 87.86051693404634,
+        "H": 87.70746682511388
+      },
+      "hashes": {
+        "research\\oracle-gap\\study\\main\\q3_17.csv": "198e3be6c635e3837da52aa8d8fdcefcb044966c41b3f093f01d15f931d04847",
+        "research\\oracle-gap\\study\\main\\q3_17.json": "c958776039895638011b34669a056a33e4bf47361546154a565debec460a6637",
+        "research\\oracle-gap\\experiments\\results\\q3_17-full-89610ca5\\outputs\\results.jsonl": "fe3e547346985d68c859d7680f1c8d665fdbb707a076b3ee11e4fae7b66332ca"
+      }
+    },
+    "q3_4": {
+      "shared": {
+        "B": {
+          "MU": [
+            -1.3903541991777286,
+            -3.2434768254621194,
+            0.3843485490544421
+          ],
+          "MR": [
+            -2.337288528464999,
+            -4.448370828517887,
+            -0.3196578884078812
+          ],
+          "L": [
+            -0.9469343292872703,
+            -2.4914799253034543,
+            0.2995642701525054
+          ],
+          "reversal": false,
+          "MC": [
+            -1.635452238393415,
+            -3.1775992117903886,
+            -0.13356680084621264
+          ],
+          "R_minus_C": [
+            -0.7018362900715841,
+            -1.9701213818860877,
+            0.3657018362900715
+          ],
+          "gain_interaction_RC": [
+            1.8565203859321504,
+            -0.3408029878618114,
+            4.419545596016184
+          ],
+          "switched_pp": 20.29612272259331,
+          "distinct_topics": 49,
+          "U_contributions": {
+            "positive": {
+              "n": 14,
+              "points": 1.30718954248366
+            },
+            "negative": {
+              "n": 30,
+              "points": -2.6975437416613888
+            },
+            "B_preferred": {
+              "n": 204,
+              "points": 0.3676470588235294
+            },
+            "H_preferred": {
+              "n": 189,
+              "points": -1.7580012580012578
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 19,
+              "points": 1.7320261437908497
+            },
+            "negative": {
+              "n": 42,
+              "points": -4.069314672255848
+            },
+            "B_preferred": {
+              "n": 204,
+              "points": 0.8905228758169934
+            },
+            "H_preferred": {
+              "n": 189,
+              "points": -3.227811404281992
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 14,
+              "points": 1.30718954248366
+            },
+            "negative": {
+              "n": 31,
+              "points": -2.9426417808770746
+            },
+            "B_preferred": {
+              "n": 204,
+              "points": 0.3676470588235294
+            },
+            "H_preferred": {
+              "n": 189,
+              "points": -2.003099297216944
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 6,
+              "points": 0.522875816993464
+            },
+            "negative": {
+              "n": 13,
+              "points": -1.4698101462807343
+            },
+            "B_preferred": {
+              "n": 204,
+              "points": 0.522875816993464
+            },
+            "H_preferred": {
+              "n": 189,
+              "points": -1.4698101462807343
+            }
+          },
+          "UU_score_accuracy": 89.24680167327227,
+          "UU_H_accuracy": 90.63715587244998
+        },
+        "shared_B_H_rank": {
+          "MU": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "MR": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "L": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "R_minus_C": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            1.8565203859321504,
+            -0.3408029878618114,
+            4.419545596016184
+          ],
+          "switched_pp": 0.0,
+          "distinct_topics": 0,
+          "U_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "UU_score_accuracy": 90.63715587244998,
+          "UU_H_accuracy": 90.63715587244998
+        },
+        "lex_of_shared_B_H": {
+          "MU": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "MR": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "L": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "R_minus_C": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            1.8565203859321504,
+            -0.3408029878618114,
+            4.419545596016184
+          ],
+          "switched_pp": 0.0,
+          "distinct_topics": 0,
+          "U_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "UU_score_accuracy": 90.63715587244998,
+          "UU_H_accuracy": 90.63715587244998
+        }
+      },
+      "original_primary": {
+        "MU": [
+          -1.48761532585062,
+          -3.337826525326525,
+          0.2874884510914057
+        ],
+        "MR": [
+          -2.4345496551378902,
+          -4.56081579096285,
+          -0.4297461797461787
+        ],
+        "L": [
+          -0.9469343292872703,
+          -2.4914799253034543,
+          0.2995642701525054
+        ],
+        "reversal": false,
+        "MC": [
+          -1.7327133650663062,
+          -3.2833929414811767,
+          -0.22994831965420212
+        ],
+        "R_minus_C": [
+          -0.7018362900715841,
+          -1.9701213818860877,
+          0.3657018362900715
+        ],
+        "gain_interaction_RC": [
+          1.8565203859321504,
+          -0.3408029878618114,
+          4.419545596016184
+        ],
+        "switched_pp": 20.366150733797788,
+        "distinct_topics": 50,
+        "U_contributions": {
+          "positive": {
+            "n": 14,
+            "points": 1.2799564270152506
+          },
+          "negative": {
+            "n": 31,
+            "points": -2.7675717528658703
+          },
+          "B_preferred": {
+            "n": 205,
+            "points": 0.3404139433551198
+          },
+          "H_preferred": {
+            "n": 190,
+            "points": -1.8280292692057398
+          }
+        },
+        "R_contributions": {
+          "positive": {
+            "n": 19,
+            "points": 1.7047930283224402
+          },
+          "negative": {
+            "n": 43,
+            "points": -4.139342683460329
+          },
+          "B_preferred": {
+            "n": 205,
+            "points": 0.8632897603485838
+          },
+          "H_preferred": {
+            "n": 190,
+            "points": -3.2978394154864734
+          }
+        },
+        "C_contributions": {
+          "positive": {
+            "n": 14,
+            "points": 1.2799564270152506
+          },
+          "negative": {
+            "n": 32,
+            "points": -3.012669792081556
+          },
+          "B_preferred": {
+            "n": 205,
+            "points": 0.3404139433551198
+          },
+          "H_preferred": {
+            "n": 190,
+            "points": -2.0731273084214257
+          }
+        },
+        "L_contributions": {
+          "positive": {
+            "n": 6,
+            "points": 0.522875816993464
+          },
+          "negative": {
+            "n": 13,
+            "points": -1.4698101462807343
+          },
+          "B_preferred": {
+            "n": 205,
+            "points": 0.522875816993464
+          },
+          "H_preferred": {
+            "n": 190,
+            "points": -1.4698101462807343
+          }
+        },
+        "zeros_B": 415
+      },
+      "history_sensitivity_verified": {
+        "B": 89.24680167327227,
+        "B_H": 90.63715587244998,
+        "H": 90.63715587244998
+      },
+      "hashes": {
+        "research\\oracle-gap\\study\\main\\q3_4.csv": "6c2cfaa043114db2772cae4e42206d49d7b926ce684ae480eea39b17b79cae03",
+        "research\\oracle-gap\\study\\main\\q3_4.json": "a39b00a3cc2a456105b972deb13e0a99b122aff6cdd4da644b367e3f35eabcf6",
+        "research\\oracle-gap\\experiments\\results\\q3_4-full-66f1d441\\outputs\\results.jsonl": "36332a7b45a1ee244ab86c6e3310f922d8ca046a4880bf697167d19aadc15334"
+      }
+    },
+    "q3_8": {
+      "shared": {
+        "B": {
+          "MU": [
+            -1.6875338713574006,
+            -3.3998126601067775,
+            -0.08966946044151868
+          ],
+          "MR": [
+            -1.9053987951046774,
+            -3.6403196136652016,
+            -0.23864396768808238
+          ],
+          "L": [
+            -0.21786492374727667,
+            -0.8714596949891067,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            -1.6875338713574006,
+            -3.0760575957267133,
+            -0.3776902563667273
+          ],
+          "R_minus_C": [
+            -0.21786492374727667,
+            -0.8714596949891067,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            0.2124183006535948,
+            -0.49019607843137253,
+            0.9967320261437908
+          ],
+          "switched_pp": 19.41964081669964,
+          "distinct_topics": 51,
+          "U_contributions": {
+            "positive": {
+              "n": 16,
+              "points": 1.062827151062445
+            },
+            "negative": {
+              "n": 26,
+              "points": -2.750361022419846
+            },
+            "B_preferred": {
+              "n": 214,
+              "points": 0.28334111422346714
+            },
+            "H_preferred": {
+              "n": 175,
+              "points": -1.9708749855808678
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 16,
+              "points": 1.062827151062445
+            },
+            "negative": {
+              "n": 28,
+              "points": -2.9682259461671223
+            },
+            "B_preferred": {
+              "n": 214,
+              "points": 0.28334111422346714
+            },
+            "H_preferred": {
+              "n": 175,
+              "points": -2.1887399093281443
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 16,
+              "points": 1.062827151062445
+            },
+            "negative": {
+              "n": 26,
+              "points": -2.750361022419846
+            },
+            "B_preferred": {
+              "n": 214,
+              "points": 0.28334111422346714
+            },
+            "H_preferred": {
+              "n": 175,
+              "points": -1.9708749855808678
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 2,
+              "points": -0.21786492374727667
+            },
+            "B_preferred": {
+              "n": 214,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 175,
+              "points": -0.21786492374727667
+            }
+          },
+          "UU_score_accuracy": 88.84760392113333,
+          "UU_H_accuracy": 90.53513779249072
+        },
+        "shared_B_H_rank": {
+          "MU": [
+            -0.1838235294117647,
+            -0.7352941176470588,
+            0.0
+          ],
+          "MR": [
+            -0.1838235294117647,
+            -0.7352941176470588,
+            0.0
+          ],
+          "L": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            -0.1838235294117647,
+            -0.551470588235294,
+            0.0
+          ],
+          "R_minus_C": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            0.2124183006535948,
+            -0.49019607843137253,
+            0.9967320261437908
+          ],
+          "switched_pp": 0.24509803921568626,
+          "distinct_topics": 1,
+          "U_contributions": {
+            "positive": {
+              "n": 2,
+              "points": 0.12254901960784313
+            },
+            "negative": {
+              "n": 2,
+              "points": -0.30637254901960786
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.061274509803921566
+            },
+            "H_preferred": {
+              "n": 1,
+              "points": -0.24509803921568626
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 2,
+              "points": 0.12254901960784313
+            },
+            "negative": {
+              "n": 2,
+              "points": -0.30637254901960786
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.061274509803921566
+            },
+            "H_preferred": {
+              "n": 1,
+              "points": -0.24509803921568626
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 2,
+              "points": 0.12254901960784313
+            },
+            "negative": {
+              "n": 2,
+              "points": -0.30637254901960786
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.061274509803921566
+            },
+            "H_preferred": {
+              "n": 1,
+              "points": -0.24509803921568626
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 1,
+              "points": 0.0
+            }
+          },
+          "UU_score_accuracy": 90.35131426307895,
+          "UU_H_accuracy": 90.53513779249072
+        },
+        "lex_of_shared_B_H": {
+          "MU": [
+            -0.1838235294117647,
+            -0.7352941176470588,
+            0.0
+          ],
+          "MR": [
+            -0.1838235294117647,
+            -0.7352941176470588,
+            0.0
+          ],
+          "L": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            -0.1838235294117647,
+            -0.551470588235294,
+            0.0
+          ],
+          "R_minus_C": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            0.2124183006535948,
+            -0.49019607843137253,
+            0.9967320261437908
+          ],
+          "switched_pp": 0.24509803921568626,
+          "distinct_topics": 1,
+          "U_contributions": {
+            "positive": {
+              "n": 2,
+              "points": 0.12254901960784313
+            },
+            "negative": {
+              "n": 2,
+              "points": -0.30637254901960786
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.061274509803921566
+            },
+            "H_preferred": {
+              "n": 1,
+              "points": -0.24509803921568626
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 2,
+              "points": 0.12254901960784313
+            },
+            "negative": {
+              "n": 2,
+              "points": -0.30637254901960786
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.061274509803921566
+            },
+            "H_preferred": {
+              "n": 1,
+              "points": -0.24509803921568626
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 2,
+              "points": 0.12254901960784313
+            },
+            "negative": {
+              "n": 2,
+              "points": -0.30637254901960786
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.061274509803921566
+            },
+            "H_preferred": {
+              "n": 1,
+              "points": -0.24509803921568626
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 4,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 1,
+              "points": 0.0
+            }
+          },
+          "UU_score_accuracy": 90.35131426307895,
+          "UU_H_accuracy": 90.53513779249072
+        }
+      },
+      "original_primary": {
+        "MU": [
+          -1.6330676404205813,
+          -3.3386658140334613,
+          -0.020205645389453977
+        ],
+        "MR": [
+          -1.8509325641678582,
+          -3.6106492091786206,
+          -0.174746502136207
+        ],
+        "L": [
+          -0.21786492374727667,
+          -0.8714596949891067,
+          0.0
+        ],
+        "reversal": false,
+        "MC": [
+          -1.6330676404205813,
+          -3.0241715188406366,
+          -0.31368359309535826
+        ],
+        "R_minus_C": [
+          -0.21786492374727667,
+          -0.8714596949891067,
+          0.0
+        ],
+        "gain_interaction_RC": [
+          0.2124183006535948,
+          -0.49019607843137253,
+          0.9967320261437908
+        ],
+        "switched_pp": 19.575612296200532,
+        "distinct_topics": 51,
+        "U_contributions": {
+          "positive": {
+            "n": 15,
+            "points": 1.1445264974676737
+          },
+          "negative": {
+            "n": 27,
+            "points": -2.7775941378882556
+          },
+          "B_preferred": {
+            "n": 212,
+            "points": 0.3650404606286959
+          },
+          "H_preferred": {
+            "n": 177,
+            "points": -1.9981081010492772
+          }
+        },
+        "R_contributions": {
+          "positive": {
+            "n": 15,
+            "points": 1.1445264974676737
+          },
+          "negative": {
+            "n": 29,
+            "points": -2.9954590616355317
+          },
+          "B_preferred": {
+            "n": 212,
+            "points": 0.3650404606286959
+          },
+          "H_preferred": {
+            "n": 177,
+            "points": -2.215973024796554
+          }
+        },
+        "C_contributions": {
+          "positive": {
+            "n": 15,
+            "points": 1.1445264974676737
+          },
+          "negative": {
+            "n": 27,
+            "points": -2.7775941378882556
+          },
+          "B_preferred": {
+            "n": 212,
+            "points": 0.3650404606286959
+          },
+          "H_preferred": {
+            "n": 177,
+            "points": -1.9981081010492772
+          }
+        },
+        "L_contributions": {
+          "positive": {
+            "n": 0,
+            "points": 0.0
+          },
+          "negative": {
+            "n": 2,
+            "points": -0.21786492374727667
+          },
+          "B_preferred": {
+            "n": 212,
+            "points": 0.0
+          },
+          "H_preferred": {
+            "n": 177,
+            "points": -0.21786492374727667
+          }
+        },
+        "zeros_B": 399
+      },
+      "history_sensitivity_verified": {
+        "B": 88.84760392113333,
+        "B_H": 90.35131426307895,
+        "H": 90.53513779249072
+      },
+      "hashes": {
+        "research\\oracle-gap\\study\\main\\q3_8.csv": "61928b222421d1a674eeb91dc55e61dec715581dafde932aa93f0d6e560a2012",
+        "research\\oracle-gap\\study\\main\\q3_8.json": "cd4be6f3c252e538ed624fc8d7c8f2dbb953c664af229012bdb96f6fe6161d20",
+        "research\\oracle-gap\\experiments\\results\\q3_8-full-dc71101a\\outputs\\results.jsonl": "3e8bc09d78322df71b0d278b0e122dc2537c6588db8772099e379ddd64bedb62"
+      }
+    },
+    "q25_7": {
+      "shared": {
+        "B": {
+          "MU": [
+            -1.5945133298074472,
+            -3.527700240935535,
+            0.14196570042158466
+          ],
+          "MR": [
+            -2.1827486239250944,
+            -4.0263609484197715,
+            -0.5460974483033266
+          ],
+          "L": [
+            -0.5882352941176471,
+            -2.0588235294117645,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            -2.0847094082388193,
+            -3.5891242608154372,
+            -0.7137316115257295
+          ],
+          "R_minus_C": [
+            -0.09803921568627451,
+            -0.39215686274509803,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            0.023271935036640934,
+            -1.519669736581501,
+            1.5468780946722147
+          ],
+          "switched_pp": 19.281883693648396,
+          "distinct_topics": 51,
+          "U_contributions": {
+            "positive": {
+              "n": 11,
+              "points": 1.0427948957360722
+            },
+            "negative": {
+              "n": 28,
+              "points": -2.6373082255435194
+            },
+            "B_preferred": {
+              "n": 212,
+              "points": -0.054699657640834135
+            },
+            "H_preferred": {
+              "n": 174,
+              "points": -1.5398136721666131
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 10,
+              "points": 0.7976968565203859
+            },
+            "negative": {
+              "n": 30,
+              "points": -2.9804454804454803
+            },
+            "B_preferred": {
+              "n": 212,
+              "points": -0.054699657640834135
+            },
+            "H_preferred": {
+              "n": 174,
+              "points": -2.1280489662842594
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 10,
+              "points": 0.7976968565203859
+            },
+            "negative": {
+              "n": 29,
+              "points": -2.8824062647592052
+            },
+            "B_preferred": {
+              "n": 212,
+              "points": -0.054699657640834135
+            },
+            "H_preferred": {
+              "n": 174,
+              "points": -2.0300097505979857
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 3,
+              "points": -0.5882352941176471
+            },
+            "B_preferred": {
+              "n": 212,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 174,
+              "points": -0.5882352941176471
+            }
+          },
+          "UU_score_accuracy": 88.58842954431191,
+          "UU_H_accuracy": 90.18294287411933
+        },
+        "shared_B_H_rank": {
+          "MU": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "MR": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "L": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "R_minus_C": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            0.023271935036640934,
+            -1.519669736581501,
+            1.5468780946722147
+          ],
+          "switched_pp": 0.0,
+          "distinct_topics": 0,
+          "U_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "UU_score_accuracy": 90.18294287411933,
+          "UU_H_accuracy": 90.18294287411933
+        },
+        "lex_of_shared_B_H": {
+          "MU": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "MR": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "L": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "R_minus_C": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            0.023271935036640934,
+            -1.519669736581501,
+            1.5468780946722147
+          ],
+          "switched_pp": 0.0,
+          "distinct_topics": 0,
+          "U_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 0,
+              "points": 0.0
+            },
+            "B_preferred": {
+              "n": 0,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 0,
+              "points": 0.0
+            }
+          },
+          "UU_score_accuracy": 90.18294287411933,
+          "UU_H_accuracy": 90.18294287411933
+        }
+      },
+      "original_primary": {
+        "MU": [
+          -1.550940345057992,
+          -3.4641232950056478,
+          0.1791429567164872
+        ],
+        "MR": [
+          -2.1391756391756394,
+          -3.9495528708764,
+          -0.5229555711173284
+        ],
+        "L": [
+          -0.5882352941176471,
+          -2.0588235294117645,
+          0.0
+        ],
+        "reversal": false,
+        "MC": [
+          -2.0411364234893643,
+          -3.5186714157302394,
+          -0.6944296036207801
+        ],
+        "R_minus_C": [
+          -0.09803921568627451,
+          -0.39215686274509803,
+          0.0
+        ],
+        "gain_interaction_RC": [
+          0.023271935036640934,
+          -1.519669736581501,
+          1.5468780946722147
+        ],
+        "switched_pp": 19.363583040053626,
+        "distinct_topics": 51,
+        "U_contributions": {
+          "positive": {
+            "n": 12,
+            "points": 1.124494242141301
+          },
+          "negative": {
+            "n": 27,
+            "points": -2.675434587199293
+          },
+          "B_preferred": {
+            "n": 213,
+            "points": 0.02699968876439464
+          },
+          "H_preferred": {
+            "n": 173,
+            "points": -1.5779400338223866
+          }
+        },
+        "R_contributions": {
+          "positive": {
+            "n": 11,
+            "points": 0.8793962029256147
+          },
+          "negative": {
+            "n": 29,
+            "points": -3.0185718421012533
+          },
+          "B_preferred": {
+            "n": 213,
+            "points": 0.02699968876439464
+          },
+          "H_preferred": {
+            "n": 173,
+            "points": -2.166175327940033
+          }
+        },
+        "C_contributions": {
+          "positive": {
+            "n": 11,
+            "points": 0.8793962029256147
+          },
+          "negative": {
+            "n": 28,
+            "points": -2.920532626414979
+          },
+          "B_preferred": {
+            "n": 213,
+            "points": 0.02699968876439464
+          },
+          "H_preferred": {
+            "n": 173,
+            "points": -2.0681361122537587
+          }
+        },
+        "L_contributions": {
+          "positive": {
+            "n": 0,
+            "points": 0.0
+          },
+          "negative": {
+            "n": 3,
+            "points": -0.5882352941176471
+          },
+          "B_preferred": {
+            "n": 213,
+            "points": 0.0
+          },
+          "H_preferred": {
+            "n": 173,
+            "points": -0.5882352941176471
+          }
+        },
+        "zeros_B": 397
+      },
+      "history_sensitivity_verified": {
+        "B": 88.58842954431191,
+        "B_H": 90.18294287411933,
+        "H": 90.18294287411933
+      },
+      "hashes": {
+        "research\\oracle-gap\\study\\main\\q25_7.csv": "737edad40ba1fe82570dde8571c86e5d56b133be762c60a875a5036a3728b31d",
+        "research\\oracle-gap\\study\\main\\q25_7.json": "7861a829f61110c76b0e6ab74df228dd9b66658146e0e443364820634661f686",
+        "research\\oracle-gap\\experiments\\results\\q25_7-full-125fa769\\outputs\\results.jsonl": "9b16d845fcb68a05267573269d78654c3638c88f342e7085a40076f6d24c6b84"
+      }
+    },
+    "llama_8": {
+      "shared": {
+        "B": {
+          "MU": [
+            -2.3129438644144527,
+            -4.649644024276377,
+            -0.20162868177573753
+          ],
+          "MR": [
+            -3.8449657640834105,
+            -6.112379307783719,
+            -1.8770442520442459
+          ],
+          "L": [
+            -1.5320218996689585,
+            -2.9227799705740876,
+            -0.43584479246243907
+          ],
+          "reversal": false,
+          "MC": [
+            -2.558041903630139,
+            -4.404406547972725,
+            -0.9047420988597472
+          ],
+          "R_minus_C": [
+            -1.2869238604532722,
+            -2.4377652576181985,
+            -0.4290462397080024
+          ],
+          "gain_interaction_RC": [
+            1.8122400475341651,
+            0.010806595365418965,
+            3.9542483660130716
+          ],
+          "switched_pp": 21.12635458223693,
+          "distinct_topics": 51,
+          "U_contributions": {
+            "positive": {
+              "n": 17,
+              "points": 1.4186472568825508
+            },
+            "negative": {
+              "n": 37,
+              "points": -3.731591121297004
+            },
+            "B_preferred": {
+              "n": 211,
+              "points": 0.3327886710239651
+            },
+            "H_preferred": {
+              "n": 194,
+              "points": -2.6457325354384174
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 16,
+              "points": 1.0731757349404407
+            },
+            "negative": {
+              "n": 49,
+              "points": -4.918141499023852
+            },
+            "B_preferred": {
+              "n": 211,
+              "points": 0.24330843448490508
+            },
+            "H_preferred": {
+              "n": 194,
+              "points": -4.088274198568316
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 17,
+              "points": 1.271588433353139
+            },
+            "negative": {
+              "n": 38,
+              "points": -3.829630336983278
+            },
+            "B_preferred": {
+              "n": 211,
+              "points": 0.08769063180827888
+            },
+            "H_preferred": {
+              "n": 194,
+              "points": -2.6457325354384174
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 4,
+              "points": 0.25365701836290067
+            },
+            "negative": {
+              "n": 17,
+              "points": -1.785678918031859
+            },
+            "B_preferred": {
+              "n": 211,
+              "points": -0.08948023653906008
+            },
+            "H_preferred": {
+              "n": 194,
+              "points": -1.4425416631298984
+            }
+          },
+          "UU_score_accuracy": 87.15405101434513,
+          "UU_H_accuracy": 89.46699487875959
+        },
+        "shared_B_H_rank": {
+          "MU": [
+            0.1838235294117647,
+            0.0,
+            0.7352941176470588
+          ],
+          "MR": [
+            -0.061274509803921566,
+            -0.24509803921568626,
+            0.0
+          ],
+          "L": [
+            -0.24509803921568626,
+            -0.9803921568627451,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            -0.061274509803921566,
+            -0.1838235294117647,
+            0.0
+          ],
+          "R_minus_C": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            1.8122400475341651,
+            0.010806595365418965,
+            3.9542483660130716
+          ],
+          "switched_pp": 0.24509803921568626,
+          "distinct_topics": 1,
+          "U_contributions": {
+            "positive": {
+              "n": 1,
+              "points": 0.24509803921568626
+            },
+            "negative": {
+              "n": 1,
+              "points": -0.061274509803921566
+            },
+            "B_preferred": {
+              "n": 1,
+              "points": 0.24509803921568626
+            },
+            "H_preferred": {
+              "n": 4,
+              "points": -0.061274509803921566
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 1,
+              "points": -0.061274509803921566
+            },
+            "B_preferred": {
+              "n": 1,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 4,
+              "points": -0.061274509803921566
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 1,
+              "points": -0.061274509803921566
+            },
+            "B_preferred": {
+              "n": 1,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 4,
+              "points": -0.061274509803921566
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 1,
+              "points": -0.24509803921568626
+            },
+            "B_preferred": {
+              "n": 1,
+              "points": -0.24509803921568626
+            },
+            "H_preferred": {
+              "n": 4,
+              "points": 0.0
+            }
+          },
+          "UU_score_accuracy": 89.65081840817135,
+          "UU_H_accuracy": 89.46699487875959
+        },
+        "lex_of_shared_B_H": {
+          "MU": [
+            0.1838235294117647,
+            0.0,
+            0.7352941176470588
+          ],
+          "MR": [
+            -0.061274509803921566,
+            -0.24509803921568626,
+            0.0
+          ],
+          "L": [
+            -0.24509803921568626,
+            -0.9803921568627451,
+            0.0
+          ],
+          "reversal": false,
+          "MC": [
+            -0.061274509803921566,
+            -0.1838235294117647,
+            0.0
+          ],
+          "R_minus_C": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_interaction_RC": [
+            1.8122400475341651,
+            0.010806595365418965,
+            3.9542483660130716
+          ],
+          "switched_pp": 0.24509803921568626,
+          "distinct_topics": 1,
+          "U_contributions": {
+            "positive": {
+              "n": 1,
+              "points": 0.24509803921568626
+            },
+            "negative": {
+              "n": 1,
+              "points": -0.061274509803921566
+            },
+            "B_preferred": {
+              "n": 1,
+              "points": 0.24509803921568626
+            },
+            "H_preferred": {
+              "n": 4,
+              "points": -0.061274509803921566
+            }
+          },
+          "R_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 1,
+              "points": -0.061274509803921566
+            },
+            "B_preferred": {
+              "n": 1,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 4,
+              "points": -0.061274509803921566
+            }
+          },
+          "C_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 1,
+              "points": -0.061274509803921566
+            },
+            "B_preferred": {
+              "n": 1,
+              "points": 0.0
+            },
+            "H_preferred": {
+              "n": 4,
+              "points": -0.061274509803921566
+            }
+          },
+          "L_contributions": {
+            "positive": {
+              "n": 0,
+              "points": 0.0
+            },
+            "negative": {
+              "n": 1,
+              "points": -0.24509803921568626
+            },
+            "B_preferred": {
+              "n": 1,
+              "points": -0.24509803921568626
+            },
+            "H_preferred": {
+              "n": 4,
+              "points": 0.0
+            }
+          },
+          "UU_score_accuracy": 89.65081840817135,
+          "UU_H_accuracy": 89.46699487875959
+        }
+      },
+      "original_primary": {
+        "MU": [
+          -2.524000509294627,
+          -4.783072142998614,
+          -0.5582565854624582
+        ],
+        "MR": [
+          -4.056022408963585,
+          -6.309836636674872,
+          -2.072615687689217
+        ],
+        "L": [
+          -1.5320218996689585,
+          -2.9227799705740876,
+          -0.43584479246243907
+        ],
+        "reversal": false,
+        "MC": [
+          -2.7690985485103132,
+          -4.6129484622131685,
+          -1.0946718586424473
+        ],
+        "R_minus_C": [
+          -1.2869238604532722,
+          -2.4377652576181985,
+          -0.4290462397080024
+        ],
+        "gain_interaction_RC": [
+          1.8122400475341651,
+          0.010806595365418965,
+          3.9542483660130716
+        ],
+        "switched_pp": 21.289753275047392,
+        "distinct_topics": 51,
+        "U_contributions": {
+          "positive": {
+            "n": 16,
+            "points": 1.5003466032877797
+          },
+          "negative": {
+            "n": 39,
+            "points": -4.024347112582407
+          },
+          "B_preferred": {
+            "n": 209,
+            "points": 0.41448801742919383
+          },
+          "H_preferred": {
+            "n": 195,
+            "points": -2.938488526723821
+          }
+        },
+        "R_contributions": {
+          "positive": {
+            "n": 15,
+            "points": 1.1548750813456694
+          },
+          "negative": {
+            "n": 51,
+            "points": -5.210897490309255
+          },
+          "B_preferred": {
+            "n": 209,
+            "points": 0.32500778089013377
+          },
+          "H_preferred": {
+            "n": 195,
+            "points": -4.381030189853718
+          }
+        },
+        "C_contributions": {
+          "positive": {
+            "n": 16,
+            "points": 1.3532877797583678
+          },
+          "negative": {
+            "n": 40,
+            "points": -4.122386328268681
+          },
+          "B_preferred": {
+            "n": 209,
+            "points": 0.1693899782135076
+          },
+          "H_preferred": {
+            "n": 195,
+            "points": -2.9384885267238205
+          }
+        },
+        "L_contributions": {
+          "positive": {
+            "n": 4,
+            "points": 0.25365701836290067
+          },
+          "negative": {
+            "n": 17,
+            "points": -1.785678918031859
+          },
+          "B_preferred": {
+            "n": 209,
+            "points": -0.08948023653906008
+          },
+          "H_preferred": {
+            "n": 195,
+            "points": -1.4425416631298984
+          }
+        },
+        "zeros_B": 422
+      },
+      "history_sensitivity_verified": {
+        "B": 87.15405101434513,
+        "B_H": 89.65081840817135,
+        "H": 89.46699487875959
+      },
+      "hashes": {
+        "research\\oracle-gap\\study\\main\\llama_8.csv": "016ebf455feace8773c44eec3341dfe92b3a37e17aa8329630ac68b86ec16e25",
+        "research\\oracle-gap\\study\\main\\llama_8.json": "805f8fa1d6e3f732b62279b9a587e9582d577236c405c57f5dae768fe5dc78d5",
+        "research\\oracle-gap\\experiments\\results\\llama_8-full-5974d1b4\\outputs\\results.jsonl": "01ba1468a7d7ace62572e2962b1f7c199eb9726d99683504177da9e553a4666e"
+      }
+    }
+  }
+}

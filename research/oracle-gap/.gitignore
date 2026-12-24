@@ -1,0 +1,26 @@
+# Keep source, protocol, compact diagnostics and notebook. No generated raw activations.
+!.gitignore
+!*.py
+!*.yaml
+!analysis/initial-lock.json
+!experiments/exports.json
+!notebook/*.ipynb
+!notebook/cells.json
+!study/registry.jsonl
+!study/diagnostics.jsonl
+!study/turns/*.json
+!study/turns/depth.csv
+!reviews/*.md
+!study/main/*.json
+!study/main/scores.csv
+!study/turns/turns.json
+!study/turns/turns.csv
+!study/figures/*.csv
+!study/figures/*.png
+!study/figures/*.html
+!data/replay-audit.json
+__pycache__/
+!experiments/audit-export.json
+!study/turns/paths.csv
+!study/operational-log.jsonl
+experiments/check-24dec/

@@ -1,0 +1,7 @@
+﻿# Third-turn independent verification
+
+Ran `python -B research/oracle-gap/analysis/check_turns.py research/oracle-gap/study/turns`. All six models passed. Independently decoded D_U, T_U and T3 from canonical order-averaged normalized raw outputs, checked matching IDs, facet option order and binary labels against all 449 allocation rows, and checked 51-topic aggregation. Full and third runs match on model, snapshot path, dtype, letter tokens, chat template and thinking mode.
+
+All policy mixtures sum to one and respect each topic's at-most 0.5 budget; history-constrained and forecast allocations agree within exact visible histories. Independently solved every episode- and history-constrained oracle and forecast allocation as a SciPy linear program per topic, including exact-one and at-most variants; objective values agree within 1e-8. Recomputed policy accuracy estimates and 95% intervals, and all reported paired accuracy contrast estimates and intervals, from the saved allocations using 10,000 paired topic resamples and seed 9421; all agree within 1e-10. No arithmetic discrepancies found.
+
+This audit conditions on saved predictions and does not independently refit the learned model or verify its training isolation. It checks configuration equality and output alignment, not the authenticity of remote inference, all prompt contents, or deployment validity. Bootstrap intervals condition on fitted forecasts and do not incorporate overlapping training-fold uncertainty. Spend and other reported secondary metric intervals were not independently recomputed.

@@ -1,0 +1,22 @@
+{
+  "description": "Before computing any new study scores. Third-reply extension tracked separately.",
+  "files": {
+    "analysis/allocation.py": "3e2c08a11ec17475d6df75f04a38f668246c8dbe044f73929b1350ac11b286a5",
+    "analysis/batch.py": "01cdf1d84a3b46997893b3489e6fd4b2afd4421e27e3773eb0b7dfb915ac2d4d",
+    "analysis/consensus.py": "1e5d5006f43d31e9ac1160107ac54c4e3f1ddcb2ff9e7b86b562711ad3b2ff3d",
+    "analysis/core.py": "6cdcb82e79eb489f87bde59db48e5b8e1a482fc008a704a70242f17fe71ac733",
+    "analysis/evaluate.py": "0f4dc763359a02b9ba1c263af326a1dbfe1bf68c2390dbb97187c381c40dd54d",
+    "analysis/extension.py": "fa9c669187cc96af3727e6c8db9c977504d92c0b2786e5ae854d95d57152bbb9",
+    "analysis/independent.py": "25eb788825a4184dd5d5e28b5d8991e278a293eb6eb39b82659f48928ff24253",
+    "analysis/probes.py": "e744c09f6c8b78af78d8aa9407d5a2c61a901233ee367d3772ab0aa7b7c72a06",
+    "analysis/test_consensus.py": "cd26b635e354dee2610eebf4d1de5853f5c1e286a747187c25669e40358b2081",
+    "analysis/test_core.py": "137fa37684f5f1a71dd13aef0d976dcd86d83a91175a9ee4fa3972928986b781",
+    "analysis/test_crossfit.py": "46dd81d43ed0fc5f64545eb7f6f47b0fe5721ff731ebae6b035a5f0725e23857",
+    "analysis/test_pipeline.py": "94059dcea970de4aac176361ffc7f282794f2ea37f6e656325b8430748836a68",
+    "plan.md": "d80d35f000387b3dfb0461693f6cd4764bcd1e61219cf8fa9334d4fd80f5b5ac",
+    "lock.md": "24d09e42dcad47a632cb6edc2bf6e38b5f1a6e22d7f9624aed058e9fb1083d0c",
+    "analysis/extension-plan.md": "7cb129d0c42259de137acd7363d23cbe04c8ed76fd78d9a3349d817fc2cf1b02",
+    "analysis/consensus-plan.md": "81318309b8f731c556c747cbba87e84c298ac294a8776381af9ea5f27a1470a9",
+    "experiments/runner.py": "5392076571ba2faf4c81e7b681b8c44975a6bac38325589d11ea0fe7ab1783a4"
+  }
+}

@@ -1,0 +1,115 @@
+round: 2
+protocol: plan.md
+target: EMNLP Main
+operator: parent
+tasks:
+  - task_id: A
+    owner: inference
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Build and validate serialized Colab inference for the crossed task and reply channel."
+    dependencies: []
+    inputs: [plan.md, ../reply-value/gpu/matched2.py, ../reply-value/gpu/channel_v2.py]
+    deliverables: ["Runner and tests", "Prompt and output contract", "Pilot and run handoff"]
+    acceptance_criteria: ["Original and reversed menus align", "No actual reply in forecast views", "Both actions receive all three cues", "D_U and Q midpoint vectors"]
+    resource_limits: {gpu: one_existing, colab: parent_relay_only}
+    artifact_paths: [experiments/, notebook/, workers/]
+  - task_id: B
+    owner: analysis
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Compute pre-reply scores, features, exact ties and outcome-blind baselines."
+    dependencies: []
+    inputs: [plan.md, ../reply-value/code/scores.py, ../reply-value/code/spherical.py]
+    deliverables: ["Feature code", "Analytic tests", "Evaluation handoff"]
+    acceptance_criteria: ["Reproduce H and B", "Check coarsened and hypothetical controls", "No reply, gold or outcome leakage"]
+    resource_limits: {compute: local_cpu}
+    artifact_paths: [analysis/, workers/]
+  - task_id: C
+    owner: literature
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Use the research skill for prior work on decision reversals, expected reply value and hindsight bounds."
+    dependencies: []
+    inputs: [plan.md, ../ask-again-uncertainty/literature-review.md]
+    deliverables: ["Primary-source literature review", "Competitor and novelty assessment"]
+    acceptance_criteria: ["Specify target and access differences", "Locate evidence and flag unresolved coverage"]
+    resource_limits: {network: public_sources_only, colab: false}
+    artifact_paths: [literature-review.md, workers/]
+  - task_id: D
+    owner: validation
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Prepare and audit the fixed cohort independently."
+    dependencies: []
+    inputs: [plan.md, ../reply-value/local-data/records.jsonl]
+    deliverables: ["Input manifest", "Leakage and duplication audit"]
+    acceptance_criteria: ["Verify 450 cases and 51 topics", "Validate forecast separation"]
+    resource_limits: {compute: local_cpu}
+    artifact_paths: [data/, workers/]
+  - task_id: E
+    owner: parent
+    model: invoking_session
+    status: completed
+    objective: "Run the locked study, fit held-out-topic models, and integrate evidence for independent review."
+    dependencies: [A, B, D]
+    inputs: [plan.md, data/, analysis/, experiments/]
+    deliverables: ["Run registry", "Saved raw and derived outputs", "Per-topic held-out predictions", "Evidence packet"]
+    acceptance_criteria: ["Honor the lock", "Retain adverse and failed attempts", "Obtain D verification and C literature before independent review"]
+    resource_limits: {colab: one_existing_runtime, paid_services: false}
+    artifact_paths: [experiments/, analysis/, research-packet.md]
+  - task_id: D2
+    owner: validation
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Audit output and evaluation independently."
+    dependencies: [E]
+    inputs: [plan.md, data/, experiments/, analysis/]
+    deliverables: ["Independent arithmetic verification"]
+    acceptance_criteria: ["Recompute paired estimates and oracle bounds from saved results"]
+    resource_limits: {compute: local_cpu}
+    artifact_paths: [workers/]
+  - task_id: R2-A
+    owner: parent
+    model: invoking_session
+    status: completed
+    objective: "Review question and reply increments and alternative continuations on all six pinned readers."
+    dependencies: [D2]
+    inputs: [reviews/audit-plan.md, experiments/third.py, data/pairs.py]
+    deliverables: ["Additional Colab cells", "Verified exports", "Frozen decomposition", "Alternative and averaged path checks"]
+    acceptance_criteria: ["958 rows per model", "Both orders and hashed source joins", "All policy decomposition identities hold"]
+    resource_limits: {gpu: one_existing, colab: parent_relay_only}
+    artifact_paths: [experiments/audit-results/, study/turns/paths.json]
+  - task_id: R2-B
+    owner: analysis
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Recompute shared-history contrasts."
+    dependencies: [D2]
+    inputs: [study/main/, reviews/audit-plan.md]
+    deliverables: ["All three simultaneous estimates and tie variants"]
+    acceptance_criteria: ["Equal initial probabilities for identical histories", "Prior sensitivity reproduced"]
+    resource_limits: {compute: local_cpu}
+    artifact_paths: [analysis/history_check.py, study/main/history-check.json]
+  - task_id: R2-C
+    owner: validation
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Check paths against an independent LP and inspect masking."
+    dependencies: [R2-A]
+    inputs: [experiments/audit-results/, study/turns/]
+    deliverables: ["Path LPs", "Repeat drift and uncertainty checks"]
+    acceptance_criteria: ["Verify all six models", "Expose data and inference limitations"]
+    resource_limits: {compute: local_cpu}
+    artifact_paths: [analysis/check_paths.py, workers/check-paths.md]
+  - task_id: R2-D
+    owner: literature
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Check available upstream source and redistribution evidence."
+    dependencies: [D2]
+    inputs: [reviews/audit-plan.md]
+    deliverables: ["Provenance and unresolved license questions"]
+    acceptance_criteria: ["Record inspected sources and state unavailable evidence explicitly"]
+    resource_limits: {network: public_sources_only}
+    artifact_paths: [data/source-terms.md]
