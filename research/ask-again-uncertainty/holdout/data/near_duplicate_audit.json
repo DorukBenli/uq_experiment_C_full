@@ -1,0 +1,279 @@
+{
+  "method": "For each new source question, closest prior/excluded question by character SequenceMatcher on NFKC/casefold/whitespace normalized text; report similarity >= 0.80; false positives and false negatives expected.",
+  "threshold": 0.8,
+  "flagged": [
+    {
+      "source_id": "4256420094032519493",
+      "question": "highest gold medal for india in commonwealth games",
+      "matched_id": "-3843415372056034449",
+      "matched_question": "highest gold medals for india in common wealth games",
+      "similarity": 0.9803921568627451,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "3266482288575470496",
+      "question": "when is the last time the celtics won a championship",
+      "matched_id": "-4509118558072041562",
+      "matched_question": "when was the last time the celtics won the championship",
+      "similarity": 0.9345794392523364,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-3670866671527666176",
+      "question": "when's the last time georgia bulldogs won the championship",
+      "matched_id": "-6347175717720372460",
+      "matched_question": "when was the last time the georgia bulldogs won the sec championship",
+      "similarity": 0.9047619047619048,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-4393432744035945245",
+      "question": "when was the last world cup and who won",
+      "matched_id": "7353022013511638872",
+      "matched_question": "where was the last world cup held and who won",
+      "similarity": 0.9047619047619048,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "2239969966497173525",
+      "question": "when was the last time carlton was in a grand final",
+      "matched_id": "-8329743888768869377",
+      "matched_question": "when was the last time adelaide was in a grand final",
+      "similarity": 0.8932038834951457,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-1244473100428477311",
+      "question": "when was the last time norway was in the world cup",
+      "matched_id": "1320175841533754901",
+      "matched_question": "when was the last time usa was in the fifa world cup",
+      "similarity": 0.8823529411764706,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-4557763374561752540",
+      "question": "when was the last time the sixers won a championship",
+      "matched_id": "-4509118558072041562",
+      "matched_question": "when was the last time the celtics won the championship",
+      "similarity": 0.8785046728971962,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-331508433182302125",
+      "question": "when was the last time england reached semi-finals in the world cup",
+      "matched_id": "-7610443911696021016",
+      "matched_question": "when was the last time england played semi finals world cup",
+      "similarity": 0.873015873015873,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-6935220564834506547",
+      "question": "when was the last time england reached the semi final of a world cup",
+      "matched_id": "-7610443911696021016",
+      "matched_question": "when was the last time england played semi finals world cup",
+      "similarity": 0.8661417322834646,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-689473886581466040",
+      "question": "who won the medals in womens ice skating",
+      "matched_id": "2134628804733070340",
+      "matched_question": "who won the silver medal in womens figure skating",
+      "similarity": 0.8539325842696629,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "1168611404834933720",
+      "question": "who scored the most goals in real madrid",
+      "matched_id": "-124392269730576588",
+      "matched_question": "who scored the most goals in a year",
+      "similarity": 0.8533333333333334,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "2046477171040739161",
+      "question": "when was the last time france was in the final of the world cup",
+      "matched_id": "1320175841533754901",
+      "matched_question": "when was the last time usa was in the fifa world cup",
+      "similarity": 0.8521739130434782,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-6728121519496822854",
+      "question": "when was the last time brazil won the world cup",
+      "matched_id": "8101049886323594757",
+      "matched_question": "when was the last time croatia played in the world cup",
+      "similarity": 0.8514851485148515,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-4183450617061496162",
+      "question": "who has the most career points in nfl history",
+      "matched_id": "-6747120392723244868",
+      "matched_question": "who has the most super bowls in nfl history",
+      "similarity": 0.8409090909090909,
+      "matched_kind": "excluded_id"
+    },
+    {
+      "source_id": "-6586062546829751138",
+      "question": "when was the last time england came 4th in world cup",
+      "matched_id": "6857606012372158246",
+      "matched_question": "when was the last time scotland was in world cup",
+      "similarity": 0.84,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-7542864634712380256",
+      "question": "when is the last time uga won a sec championship",
+      "matched_id": "4250543960781822078",
+      "matched_question": "when was the last time michigan won the championship",
+      "similarity": 0.84,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "3784227401781265847",
+      "question": "who has the most goals in world cup all time",
+      "matched_id": "1290797315803611996",
+      "matched_question": "who has the most goals this world cup",
+      "similarity": 0.8395061728395061,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "7336593330646568839",
+      "question": "when did england get to the final of world cup",
+      "matched_id": "-1114675337051248175",
+      "matched_question": "when did england reach semi finals of world cup",
+      "similarity": 0.8387096774193549,
+      "matched_kind": "excluded_id"
+    },
+    {
+      "source_id": "-1849863419947649279",
+      "question": "who has scored the most points in college basketball",
+      "matched_id": "6870615657010495551",
+      "matched_question": "who averaged the most points in college basketball history",
+      "similarity": 0.8363636363636363,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "6000036608288522760",
+      "question": "what is the population of pawleys island sc",
+      "matched_id": "2551032459638156719",
+      "matched_question": "what is the population of the magdalen islands",
+      "similarity": 0.8314606741573034,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-7078643388503687659",
+      "question": "who has won the last 10 world cups",
+      "matched_id": "-2905323175491826586",
+      "matched_question": "who has won the men's world cup",
+      "similarity": 0.8307692307692308,
+      "matched_kind": "excluded_id"
+    },
+    {
+      "source_id": "6975968195327799749",
+      "question": "when is the last time the us lost the olympics",
+      "matched_id": "1585316578999504970",
+      "matched_question": "when was the last time the united states hosted the olympics",
+      "similarity": 0.8301886792452831,
+      "matched_kind": "excluded_id"
+    },
+    {
+      "source_id": "8511591955753771180",
+      "question": "when did england last get to the semi finals of a world cup",
+      "matched_id": "-1114675337051248175",
+      "matched_question": "when did england reach semi finals of world cup",
+      "similarity": 0.8301886792452831,
+      "matched_kind": "excluded_id"
+    },
+    {
+      "source_id": "2831153710042163207",
+      "question": "when did england last make the semi finals world cup",
+      "matched_id": "-1114675337051248175",
+      "matched_question": "when did england reach semi finals of world cup",
+      "similarity": 0.8282828282828283,
+      "matched_kind": "excluded_id"
+    },
+    {
+      "source_id": "9101135230293506355",
+      "question": "who has the most 3s in the nba",
+      "matched_id": "-614343174194892985",
+      "matched_question": "who had the most goals in the nhl",
+      "similarity": 0.8253968253968254,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "6271348324466812633",
+      "question": "when did brazil win the last world cup",
+      "matched_id": "-5170058523813720266",
+      "matched_question": "when did team india won the last world cup",
+      "similarity": 0.825,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-5641865295971624637",
+      "question": "who has won the golden boot world cup",
+      "matched_id": "-2905323175491826586",
+      "matched_question": "who has won the men's world cup",
+      "similarity": 0.8235294117647058,
+      "matched_kind": "excluded_id"
+    },
+    {
+      "source_id": "-6439782896564519525",
+      "question": "when was the last time the raiders made the playoffs",
+      "matched_id": "1636706923850401167",
+      "matched_question": "when was the last time lakers were in the playoffs",
+      "similarity": 0.8235294117647058,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-8089535581161463962",
+      "question": "when was the last time scotland qualified for the world cup",
+      "matched_id": "6857606012372158246",
+      "matched_question": "when was the last time scotland was in world cup",
+      "similarity": 0.822429906542056,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-7924170207595297549",
+      "question": "when did england last get to the semi final of a world cup",
+      "matched_id": "-1114675337051248175",
+      "matched_question": "when did england reach semi finals of world cup",
+      "similarity": 0.819047619047619,
+      "matched_kind": "excluded_id"
+    },
+    {
+      "source_id": "-8857865608940278498",
+      "question": "who has scored the most goals in football ever",
+      "matched_id": "-124392269730576588",
+      "matched_question": "who scored the most goals in a year",
+      "similarity": 0.8148148148148148,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "-4813298446775328537",
+      "question": "who has the most passing tds in nfl history",
+      "matched_id": "-6747120392723244868",
+      "matched_question": "who has the most super bowls in nfl history",
+      "similarity": 0.813953488372093,
+      "matched_kind": "excluded_id"
+    },
+    {
+      "source_id": "-5702695746894157483",
+      "question": "when was the last time northern ireland were in the world cup",
+      "matched_id": "6857606012372158246",
+      "matched_question": "when was the last time scotland was in world cup",
+      "similarity": 0.8073394495412844,
+      "matched_kind": "original_63"
+    },
+    {
+      "source_id": "9148602099114352163",
+      "question": "when was the last time university of michigan won a national championship",
+      "matched_id": "4250543960781822078",
+      "matched_question": "when was the last time michigan won the championship",
+      "similarity": 0.8,
+      "matched_kind": "original_63"
+    }
+  ],
+  "note": "This heuristic does not itself exclude or assess semantic equivalence. Dataset remains exact-normalization-disjoint only."
+}

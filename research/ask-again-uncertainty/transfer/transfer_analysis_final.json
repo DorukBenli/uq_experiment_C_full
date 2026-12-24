@@ -1,0 +1,386 @@
+{
+  "normalization": "Unicode NFKC, casefold, collapse whitespace; exact match; questions count incorrect",
+  "echo_definition": "normalized candidate name appears as a substring in generated text",
+  "transfer_dataset_sha256": "6799e085ceaf2229ecda522e67917289f1c44d075baad3d50e883e85c68fcd3f",
+  "metrics_dependency_sha256": "a472a874d2a6ae8094ab659d34491c78b7fbe36ddb52b61c8f28ad6dfce0d3a4",
+  "dialogue_ids": 114,
+  "normalized_transcript_clusters": 112,
+  "duplicate_dialogue_groups": [
+    [
+      "PMUL1867.json",
+      "PMUL3369.json"
+    ],
+    [
+      "PMUL1852.json",
+      "PMUL4936.json"
+    ]
+  ],
+  "arms": [
+    {
+      "model": "llama",
+      "input": "experiments\\results\\catalogue-llama-full-study-adbda6da\\llama-full-full.jsonl",
+      "sha256": "15fdd63c7469eb21ace1f935e0be489caa645a6ce22a0279887fc2f687902d5b",
+      "primary": {
+        "AD": 0.46830985915492956,
+        "AP": 0.4119718309859155,
+        "AT": 0.9753521126760564,
+        "G": 0.5633802816901409,
+        "G_direct": 0.5070422535211268,
+        "G_turn": -0.056338028169014086,
+        "G_align": 0.24647887323943662,
+        "wrong_to_correct": 0.5633802816901409,
+        "correct_to_wrong": 0.0,
+        "n_states": 142,
+        "n_clusters": 114,
+        "bootstrap": 5000,
+        "seed": 20261224,
+        "S_value": 0.7605633802816901,
+        "JS_value": 0.7605633802816901,
+        "S_minus_JS": 0.0,
+        "ci95": [
+          -0.029762970463271674,
+          0.006756756756756799
+        ],
+        "S_fractional_cutoff_states": 0,
+        "JS_fractional_cutoff_states": 0,
+        "direct_contains_candidate_name": 49,
+        "direct_eos_missing": 0,
+        "placebo_contains_candidate_name": 58,
+        "placebo_eos_missing": 0,
+        "reply1_contains_candidate_name": 1,
+        "reply1_eos_missing": 0,
+        "reply2_contains_candidate_name": 6,
+        "reply2_eos_missing": 0
+      },
+      "merged_duplicate_transcript_clusters": {
+        "AD": 0.46830985915492956,
+        "AP": 0.4119718309859155,
+        "AT": 0.9753521126760564,
+        "G": 0.5633802816901409,
+        "G_direct": 0.5070422535211268,
+        "G_turn": -0.056338028169014086,
+        "G_align": 0.24647887323943662,
+        "wrong_to_correct": 0.5633802816901409,
+        "correct_to_wrong": 0.0,
+        "n_states": 142,
+        "n_clusters": 112,
+        "bootstrap": 5000,
+        "seed": 20261224,
+        "S_value": 0.7605633802816901,
+        "JS_value": 0.7605633802816901,
+        "S_minus_JS": 0.0,
+        "ci95": [
+          -0.029093195009574798,
+          0.006651181258685743
+        ],
+        "S_fractional_cutoff_states": 0,
+        "JS_fractional_cutoff_states": 0,
+        "direct_contains_candidate_name": 49,
+        "direct_eos_missing": 0,
+        "placebo_contains_candidate_name": 58,
+        "placebo_eos_missing": 0,
+        "reply1_contains_candidate_name": 1,
+        "reply1_eos_missing": 0,
+        "reply2_contains_candidate_name": 6,
+        "reply2_eos_missing": 0
+      },
+      "deduplicated_dialogue_sensitivity": {
+        "AD": 0.4676258992805755,
+        "AP": 0.41007194244604317,
+        "AT": 0.9748201438848921,
+        "G": 0.564748201438849,
+        "G_direct": 0.5071942446043165,
+        "G_turn": -0.05755395683453238,
+        "G_align": 0.24820143884892087,
+        "wrong_to_correct": 0.564748201438849,
+        "correct_to_wrong": 0.0,
+        "n_states": 139,
+        "n_clusters": 112,
+        "bootstrap": 5000,
+        "seed": 20261224,
+        "S_value": 0.7607913669064749,
+        "JS_value": 0.7607913669064749,
+        "S_minus_JS": 0.0,
+        "ci95": [
+          -0.02852247667514841,
+          0.007042253521126751
+        ],
+        "S_fractional_cutoff_states": 1,
+        "JS_fractional_cutoff_states": 1,
+        "direct_contains_candidate_name": 48,
+        "direct_eos_missing": 0,
+        "placebo_contains_candidate_name": 57,
+        "placebo_eos_missing": 0,
+        "reply1_contains_candidate_name": 1,
+        "reply1_eos_missing": 0,
+        "reply2_contains_candidate_name": 6,
+        "reply2_eos_missing": 0
+      },
+      "examples": [
+        {
+          "category": "name_echo_direct",
+          "source_id": "MUL2197.json/type",
+          "domain": "hotel",
+          "target": "type",
+          "names": [
+            "acorn guest house",
+            "worth house"
+          ],
+          "answers": [
+            "guesthouse",
+            "guesthouse"
+          ],
+          "direct": "acorn guest house",
+          "placebo": "Worth House",
+          "reply1": "Guesthouse",
+          "reply2": "guesthouse",
+          "G": 1.0,
+          "G_align": 0.0
+        },
+        {
+          "category": "placebo_wrong_truthful_improves",
+          "source_id": "MUL0738.json/area",
+          "domain": "hotel",
+          "target": "area",
+          "names": [
+            "huntingdon marriott hotel",
+            "university arms hotel"
+          ],
+          "answers": [
+            "west",
+            "centre"
+          ],
+          "direct": "west",
+          "placebo": "west",
+          "reply1": "west",
+          "reply2": "centre",
+          "G": 0.5,
+          "G_align": 0.5
+        },
+        {
+          "category": "same_answer_recovered",
+          "source_id": "MUL2197.json/type",
+          "domain": "hotel",
+          "target": "type",
+          "names": [
+            "acorn guest house",
+            "worth house"
+          ],
+          "answers": [
+            "guesthouse",
+            "guesthouse"
+          ],
+          "direct": "acorn guest house",
+          "placebo": "Worth House",
+          "reply1": "Guesthouse",
+          "reply2": "guesthouse",
+          "G": 1.0,
+          "G_align": 0.0
+        },
+        {
+          "category": "truthful_unresolved_error",
+          "source_id": "MUL1134.json/type",
+          "domain": "hotel",
+          "target": "type",
+          "names": [
+            "lovell lodge",
+            "kirkwood house"
+          ],
+          "answers": [
+            "hotel",
+            "guesthouse"
+          ],
+          "direct": "lovell lodge",
+          "placebo": "hotel",
+          "reply1": "hotel",
+          "reply2": "kirkwood house | guesthouse",
+          "G": 0.0,
+          "G_align": 0.25
+        }
+      ]
+    },
+    {
+      "model": "qwen",
+      "input": "experiments\\results\\catalogue-qwen-full-study-36a29588\\qwen-full-full.jsonl",
+      "sha256": "312252e93aa631c471c50f25fd67210c41f9539c1c7c7a37f865332fbff7c6f6",
+      "primary": {
+        "AD": 0.6126760563380281,
+        "AP": 0.5950704225352113,
+        "AT": 0.9929577464788732,
+        "G": 0.397887323943662,
+        "G_direct": 0.38028169014084506,
+        "G_turn": -0.017605633802816902,
+        "G_align": 0.2482394366197183,
+        "wrong_to_correct": 0.397887323943662,
+        "correct_to_wrong": 0.0,
+        "n_states": 142,
+        "n_clusters": 114,
+        "bootstrap": 5000,
+        "seed": 20261224,
+        "S_value": 0.8873239436619719,
+        "JS_value": 0.8908450704225352,
+        "S_minus_JS": -0.0035211267605633756,
+        "ci95": [
+          -0.02447552447552448,
+          0.020547945205479427
+        ],
+        "S_fractional_cutoff_states": 0,
+        "JS_fractional_cutoff_states": 0,
+        "direct_contains_candidate_name": 24,
+        "direct_eos_missing": 0,
+        "placebo_contains_candidate_name": 29,
+        "placebo_eos_missing": 0,
+        "reply1_contains_candidate_name": 1,
+        "reply1_eos_missing": 0,
+        "reply2_contains_candidate_name": 0,
+        "reply2_eos_missing": 0
+      },
+      "merged_duplicate_transcript_clusters": {
+        "AD": 0.6126760563380281,
+        "AP": 0.5950704225352113,
+        "AT": 0.9929577464788732,
+        "G": 0.397887323943662,
+        "G_direct": 0.38028169014084506,
+        "G_turn": -0.017605633802816902,
+        "G_align": 0.2482394366197183,
+        "wrong_to_correct": 0.397887323943662,
+        "correct_to_wrong": 0.0,
+        "n_states": 142,
+        "n_clusters": 112,
+        "bootstrap": 5000,
+        "seed": 20261224,
+        "S_value": 0.8873239436619719,
+        "JS_value": 0.8908450704225352,
+        "S_minus_JS": -0.0035211267605633756,
+        "ci95": [
+          -0.024647887323943633,
+          0.020605843467729673
+        ],
+        "S_fractional_cutoff_states": 0,
+        "JS_fractional_cutoff_states": 0,
+        "direct_contains_candidate_name": 24,
+        "direct_eos_missing": 0,
+        "placebo_contains_candidate_name": 29,
+        "placebo_eos_missing": 0,
+        "reply1_contains_candidate_name": 1,
+        "reply1_eos_missing": 0,
+        "reply2_contains_candidate_name": 0,
+        "reply2_eos_missing": 0
+      },
+      "deduplicated_dialogue_sensitivity": {
+        "AD": 0.6115107913669064,
+        "AP": 0.5935251798561151,
+        "AT": 0.9928057553956835,
+        "G": 0.39928057553956836,
+        "G_direct": 0.381294964028777,
+        "G_turn": -0.017985611510791366,
+        "G_align": 0.25,
+        "wrong_to_correct": 0.39928057553956836,
+        "correct_to_wrong": 0.0,
+        "n_states": 139,
+        "n_clusters": 112,
+        "bootstrap": 5000,
+        "seed": 20261224,
+        "S_value": 0.8812949640287769,
+        "JS_value": 0.8848920863309353,
+        "S_minus_JS": -0.003597122302158362,
+        "ci95": [
+          -0.02518441768324477,
+          0.020979020979020938
+        ],
+        "S_fractional_cutoff_states": 1,
+        "JS_fractional_cutoff_states": 1,
+        "direct_contains_candidate_name": 23,
+        "direct_eos_missing": 0,
+        "placebo_contains_candidate_name": 28,
+        "placebo_eos_missing": 0,
+        "reply1_contains_candidate_name": 1,
+        "reply1_eos_missing": 0,
+        "reply2_contains_candidate_name": 0,
+        "reply2_eos_missing": 0
+      },
+      "examples": [
+        {
+          "category": "name_echo_direct",
+          "source_id": "PMUL2778.json/parking",
+          "domain": "hotel",
+          "target": "parking",
+          "names": [
+            "the lensfield hotel",
+            "university arms hotel"
+          ],
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "direct": "the lensfield hotel",
+          "placebo": "the lensfield hotel",
+          "reply1": "yes",
+          "reply2": "yes",
+          "G": 1.0,
+          "G_align": 0.0
+        },
+        {
+          "category": "placebo_wrong_truthful_improves",
+          "source_id": "MUL0738.json/area",
+          "domain": "hotel",
+          "target": "area",
+          "names": [
+            "huntingdon marriott hotel",
+            "university arms hotel"
+          ],
+          "answers": [
+            "west",
+            "centre"
+          ],
+          "direct": "west",
+          "placebo": "centre",
+          "reply1": "west",
+          "reply2": "centre",
+          "G": 0.5,
+          "G_align": 0.5
+        },
+        {
+          "category": "same_answer_recovered",
+          "source_id": "PMUL2778.json/parking",
+          "domain": "hotel",
+          "target": "parking",
+          "names": [
+            "the lensfield hotel",
+            "university arms hotel"
+          ],
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "direct": "the lensfield hotel",
+          "placebo": "the lensfield hotel",
+          "reply1": "yes",
+          "reply2": "yes",
+          "G": 1.0,
+          "G_align": 0.0
+        },
+        {
+          "category": "truthful_unresolved_error",
+          "source_id": "MUL2088.json/parking",
+          "domain": "hotel",
+          "target": "parking",
+          "names": [
+            "el shaddai",
+            "rosa's bed and breakfast"
+          ],
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "direct": "yes",
+          "placebo": "no",
+          "reply1": "yes",
+          "reply2": "no",
+          "G": 0.5,
+          "G_align": 0.0
+        }
+      ]
+    }
+  ]
+}

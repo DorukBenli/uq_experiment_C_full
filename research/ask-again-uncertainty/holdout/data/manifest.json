@@ -1,0 +1,84 @@
+{
+  "source": "https://github.com/mikejqzhang/SituatedQA",
+  "revision": "1ef854512fe0f692ca55f92ff2feedf3d7612eda",
+  "source_lf_sha256": {
+    "test": "4188a381aba574a3c964dfdf9f7a69fad4999c9fc6f9a6534fec6dcc731c66a6",
+    "dev": "d1e5bc51a1e775ed7ea569ff76368c0f54d180b49e81c251a22ff3dc7d57a8b7",
+    "train": "e9d837cb75fd1fa35a1609e6397b20ab0ba2f73bda524e2ed8f5a41cab8c1084"
+  },
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Michael J. Q. Zhang and Eunsol Choi, SituatedQA",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "original_builder_sha256": "48a0fdc62b1f4a2ff6f00684cc06c47b19f959d1c0b2d20e4ed3b6e43e2f2f6c",
+  "original_data_sha256": "826a6aec4c82449121e320690e6b0c7d5af3e834daad417885fc9814f7c82998",
+  "original_exclusion_ids": {
+    "-6747120392723244868": "Team shared between both answer lists; a partial answer can satisfy both.",
+    "-9218281753165725181": "Question asks for all judges but both references give just one.",
+    "4245798066923223457": "Ties make the two named record holders potentially compatible.",
+    "-5937924846845148219": "A price is requested but both responses name paintings.",
+    "-1150422174335426305": "Historical nonexclusive qualifier; more than one horse can satisfy it.",
+    "-6067459562742182223": "Ties and nonexclusive titles make the references ambiguous.",
+    "-4469430458186999994": "Unspecified person or team and references inconsistent with common team interpretation.",
+    "-7952216562744139306": "Asks for three governors, references are incomplete.",
+    "3053726924560462849": "Asks who sold tickets but both responses name tours.",
+    "9181020974373616550": "World Cup wins prompt paired with dates that do not specify the intended result.",
+    "-5220914845031215606": "Annotations appear to name Golden Ball recipients for a Golden Shoe question.",
+    "9168641449888842270": "Asks for multiple teams but supplies only one per context.",
+    "-2905323175491826586": "Multiple historical winners can simultaneously satisfy the phrasing.",
+    "-6962948485363607069": "Suspect reference host year for England.",
+    "7325709023218793779": "Asks for a goal count, one reference names a player.",
+    "-1114675337051248175": "Near-duplicate of the England World Cup semifinal question.",
+    "-272335692408986982": "Near-duplicate of the gold medal in men's ice hockey question.",
+    "1585316578999504970": "Near-duplicate of the last US-hosted Olympic Games question."
+  },
+  "coverage": {
+    "test": {
+      "official_rows": 2795,
+      "official_ids": 876,
+      "sampled_year_ids": 316,
+      "exactly_two_answer_classes": 117,
+      "both_classes_at_least_two_years": 76,
+      "valid_triples": 76,
+      "prior_or_duplicate_id": 12,
+      "excluded_id": 3,
+      "retained_questions": 76,
+      "retained_states": 152
+    },
+    "dev": {
+      "official_rows": 3423,
+      "official_ids": 1178,
+      "sampled_year_ids": 342,
+      "excluded_id": 4,
+      "exactly_two_answer_classes": 135,
+      "both_classes_at_least_two_years": 104,
+      "valid_triples": 104,
+      "prior_or_duplicate_id": 16,
+      "retained_questions": 104,
+      "retained_states": 208
+    },
+    "train": {
+      "official_rows": 6009,
+      "official_ids": 2667,
+      "sampled_year_ids": 757,
+      "exactly_two_answer_classes": 294,
+      "both_classes_at_least_two_years": 222,
+      "valid_triples": 222,
+      "excluded_id": 11,
+      "prior_or_duplicate_id": 35,
+      "retained_questions": 222,
+      "retained_states": 444
+    }
+  },
+  "questions": 402,
+  "states_per_file": 804,
+  "dataset_sha256": {
+    "situated.json": "807451c0bbfbbecc8b3e2db8620df97ca15f6562159418380320947f4b5513a4",
+    "situated_counterfactual.json": "2169e389853cf2da1149cbf993a530e45b92ac28ce8e9d6e23b22e680de60703"
+  },
+  "chronology_rule": {
+    "situated.json": 804,
+    "situated_counterfactual.json": 0
+  },
+  "scope": "correctness is defined by displayed source and counterfactual records, not independent historical verification",
+  "selection": "original algorithm with equal-gap restriction removed; exclude original ids/questions and original EXCLUDE ids; require candidate years distinct from menu strings"
+}

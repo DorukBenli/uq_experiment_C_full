@@ -1,0 +1,38 @@
+addendum_to: ../tasks.yaml
+protocol: plan.md
+phase: fresh_question_holdout
+relative_to: research/ask-again-uncertainty/
+tasks:
+  - task_id: H-1
+    owner: inference
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Build the full balanced SituatedQA holdout after removing the equal-gap requirement."
+    dependencies: []
+    inputs: [holdout/plan.md, "../../pipeline/pretoken-steering/reclarification/followup_situated/"]
+    deliverables: ["Reproducible builder", "Source-grounded and swapped data", "Manifest with source checks and exclusions"]
+    acceptance_criteria: ["No overlap by ID or normalized question with the prior 63 and exclusions", "Two same and two different states per source across versions", "Verified displayed bindings and year alignment"]
+    resource_limits: {compute: local_cpu, network: pinned_public_source_only}
+    artifact_paths: [holdout/data/]
+  - task_id: H-2
+    owner: analysis
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Implement and independently verify paired effects, echo transitions, controls and frozen train-to-holdout predictions."
+    dependencies: []
+    inputs: [holdout/plan.md, analysis/probes.py, analysis/analyze.py]
+    deliverables: ["Tested analysis", "Development versus holdout results kept separate", "Paired effect sizes and bootstrap intervals"]
+    acceptance_criteria: ["Use the source-grounded Llama same-answer primary", "Test B, echo transitions and alignment identities", "Verify no holdout fitting", "Unblind only after H-1 and H-3 outputs"]
+    resource_limits: {compute: local_cpu, bootstrap_draws: 5000, seed: 20261224}
+    artifact_paths: [holdout/measure.py, holdout/predict.py, holdout/independent.py, holdout/predictions/]
+  - task_id: H-3
+    owner: literature
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Implement the holdout runner for parent-mediated Colab execution."
+    dependencies: []
+    inputs: [holdout/plan.md, experiments/uq4_runner.py, experiments/repeat_question_v2.py]
+    deliverables: ["Runner", "Prompt and alignment tests", "Reproducible configuration"]
+    acceptance_criteria: ["U and R in all four contexts plus generic P and named unresolved controls", "Share menu forecasts and collect both direct layer-16 prefixes", "Run on H-1 records only after validation, pilot on old or synthetic records"]
+    resource_limits: {colab: parent_relay_only, gpu: one_existing, paid_services: false}
+    artifact_paths: [holdout/runner.py, holdout/]

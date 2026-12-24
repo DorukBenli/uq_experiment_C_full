@@ -1,0 +1,7 @@
+round: "post-review-1 feasibility and diagnostics"
+protocol: revision-plan.md
+constraints: "Read saved research only. No new inference, UI, Colab or external services. Never change earlier results."
+tasks:
+  - {id: A, owner: analysis, inputs: "holdout scores and rows", output: "reviews/allocation-audit.py and derived tables", acceptance: "paired frozen cross-scoring with strata, intervals, random and oracle, exact identities", issues: [R1-003]}
+  - {id: B, owner: inference, inputs: "existing local clarification evaluation designs and archive schemas", output: "reviews/independence-audit.md", acceptance: "eligibility inventory without evaluating candidate outcomes", issues: [R1-001, R1-005]}
+  - {id: C, owner: literature, inputs: "completed H2, H3, runner and data manifest", output: "reviews/arms-audit.md", acceptance: "joint arm and matched contrasts, decision costs, scope and source checks", issues: [R1-002, R1-004, R1-005]}

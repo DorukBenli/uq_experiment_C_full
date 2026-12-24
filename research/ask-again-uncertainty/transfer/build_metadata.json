@@ -1,0 +1,22 @@
+{
+  "input_sha256": {
+    "hybrid-balanced-cases.json": "a7fa3eaa5247dd5ca8c22ed97afa278a10ce7540d57a19734075602105b0f8b5",
+    "supplement-hybrid.json": "f28b925d87d67d8f1a006146b121ad8a9c3b8129bf38eac5f020485094b995cf"
+  },
+  "output_sha256": "6799e085ceaf2229ecda522e67917289f1c44d075baad3d50e883e85c68fcd3f",
+  "input_count": 156,
+  "retained": 142,
+  "discarded": {
+    "no_balanced_four_row_catalogue": 14
+  },
+  "labels": {
+    "1": 71,
+    "0": 71
+  },
+  "domains": {
+    "hotel": 136,
+    "attraction": 4,
+    "restaurant": 2
+  },
+  "dialogues": 114
+}

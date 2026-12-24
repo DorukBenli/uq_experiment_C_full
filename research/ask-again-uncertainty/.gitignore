@@ -1,0 +1,28 @@
+# Keep the study's source, manifests, and compact result tables opt-in.
+# No downloaded checkpoints, raw conversations, hidden vectors, or run logs.
+!.gitignore
+!*.py
+!*.yaml
+!experiments/registry.jsonl
+!analysis/corrected.json
+!analysis/restatement-*-v2.json
+!analysis/restatement-*-catalogue.json
+!analysis/restatement-transcript-clusters.json
+!analysis/masked-duplicate-sensitivity-corrected.json
+!analysis/check-corrected-*.json
+!transfer/build_metadata.json
+!transfer/transfer_analysis_final.json
+!holdout/data/manifest.json
+!holdout/data/near_duplicate_audit.json
+!holdout/data/sensitivity_clusters.json
+!holdout/H2-*.json
+!holdout/independent-checks.json
+!holdout/audit-*.json
+!analysis/corrected-probe-*.json
+!holdout/predictions/predict-*.json
+!holdout/predictions/contrasts.json
+!notebook/section.ipynb
+!notebook/cells.json
+!figures/*.png
+__pycache__/
+!reviews/*.json

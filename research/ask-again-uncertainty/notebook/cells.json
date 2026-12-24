@@ -1,0 +1,170 @@
+[
+  {
+    "index": 37,
+    "id": "qcC8nCKePSf-",
+    "kind": "markdown",
+    "heading": "## When does learning the year improve an answer?",
+    "sha256": "ba257306a378191cd24a5f0f2ccb07cff7c8732bfd9c6bf252a2b689f2f1edb0"
+  },
+  {
+    "index": 38,
+    "id": "3xVmG9FkPV_y",
+    "kind": "code",
+    "heading": "#@title Check compute and locate prior pilot files without rerunning any earlier cell",
+    "sha256": "b7db54ab97ba723d55a6377496e6fda3e3dbc990ddc6ef5d2529bbcdd214c783"
+  },
+  {
+    "index": 39,
+    "id": "yb7CXKdwPbNL",
+    "kind": "code",
+    "heading": "#@title Cache the two frozen public checkpoints used in the earlier study",
+    "sha256": "ba6263a0c2d907828a3c3ef0690f6d024410868e6520ae146a2fcfde98b5630c"
+  },
+  {
+    "index": 40,
+    "id": "qdtz_jtJPuRf",
+    "kind": "code",
+    "heading": "#@title Load and verify the 252 archived dialogues (embedded, no account or earlier cells required)",
+    "sha256": "f968db68344f354800dd150cd0c53fe23fdbbb9e205c4fbd846b8ba41683389b"
+  },
+  {
+    "index": 41,
+    "id": "jD8INbeIQCrk",
+    "kind": "code",
+    "heading": "#@title Define the frozen scoring and generation protocol",
+    "sha256": "a9ba60ae67e99f967fbd0f88cefe8797d308f1333f5ffadc461dec9ce90a53d8"
+  },
+  {
+    "index": 42,
+    "id": "4e-DOvNiQcLJ",
+    "kind": "markdown",
+    "heading": "### Does a change in the best answer predict a useful question?",
+    "sha256": "d4506dfca776fbe2e0e375a5901780dcd7e4a6869c2fa487ac9a1303a1c886d1"
+  },
+  {
+    "index": 43,
+    "id": "b3l29dlKQdAM",
+    "kind": "code",
+    "heading": "#@title Run the full archive on Llama and Qwen, retaining all generated text and layer 16",
+    "sha256": "15bf80c0e9e4532f02e010567601f82355d7d6df92acdb5529bc02c2c71b6b1c"
+  },
+  {
+    "index": 44,
+    "id": "wBqAToBSQmH5",
+    "kind": "code",
+    "heading": "#@title Verify output files and save the first checkpoint locally",
+    "sha256": "a986d64a4744b9e6c00289ca6309b8795f3d8d1aa631cde7c08253ec20fcb3dd"
+  },
+  {
+    "index": 45,
+    "id": "3Pq72jsKQq2r",
+    "kind": "code",
+    "heading": "#@title Hide all four values to test whether the evidence mattered",
+    "sha256": "c4545a25145baf73901383a093ec4779cdfd7f20c6c23855a3331f9ac358cd0f"
+  },
+  {
+    "index": 46,
+    "id": "K1fUMu6pRKrj",
+    "kind": "markdown",
+    "heading": "### Exploratory transfer to a catalogue",
+    "sha256": "c324b9810d433552463554728097d088eefb3208c41bb32af5e5f21d25ab5721"
+  },
+  {
+    "index": 47,
+    "id": "GiRt68ZERLj0",
+    "kind": "code",
+    "heading": "#@title Check transfer inputs and run both catalogue smoke tests",
+    "sha256": "bd6219ab70e911d5a77111ca02a0e79f604237f75861cdd395742a682edaca99"
+  },
+  {
+    "index": 48,
+    "id": "5YJk2XLURvBu",
+    "kind": "code",
+    "heading": "#@title Evaluate both readers on the 142 held-out catalogue cases",
+    "sha256": "abb4b7bd41bdb3eacbe669eacbb247d485b3e48390a145aace863d45ea55f67c"
+  },
+  {
+    "index": 49,
+    "id": "M9_hfsMqSHmd",
+    "kind": "markdown",
+    "heading": "### What if we repeat the question without asking the user?",
+    "sha256": "00a00f677fed72ec1afa79c116540f036f57b82fbd1ec81ab6e49d81d21a7d90"
+  },
+  {
+    "index": 50,
+    "id": "aTwCjyK9SITJ",
+    "kind": "code",
+    "heading": "#@title Verify the reminder variant and two nonresolving replies",
+    "sha256": "6877cdd5a0213a7d76a7b43877f5c3771f02a92cb447ad79b83e57ee92ea4871"
+  },
+  {
+    "index": 51,
+    "id": "uKXSFpAUSc5i",
+    "kind": "code",
+    "heading": "#@title Compare task restatement with the earlier wording on both frozen readers",
+    "sha256": "9449082a0f7a1a2a7e4e53db83f6f3ec4acd87416701f667cd99b42ef44915d3"
+  },
+  {
+    "index": 52,
+    "id": "GQC35TsGStUA",
+    "kind": "code",
+    "heading": "#@title Pilot the same reminder on the catalogue property questions",
+    "sha256": "94e3658045cd3f4a7db7d31fcc18568041fadf3ced862efe4fcb8e0514410814"
+  },
+  {
+    "index": 53,
+    "id": "xqCCVM6DTIyI",
+    "kind": "code",
+    "heading": "#@title Measure catalogue answers with the original property question repeated",
+    "sha256": "a2ea68dc8fa1335eee621eb351a8ffab3c7bcff20e0de398e1a3302886679a98"
+  },
+  {
+    "index": 54,
+    "id": "c5_9K1bdTZ4b",
+    "kind": "markdown",
+    "heading": "### Independent questions for the restatement test",
+    "sha256": "98ac0438eb250a336cf08027efc116015dd7e07d27ec62ee015f6c3da4ccfea6"
+  },
+  {
+    "index": 55,
+    "id": "Ct1wF-cvTbCz",
+    "kind": "code",
+    "heading": "#@title Verify the held-out archives, question disjointness and all answer bindings",
+    "sha256": "725bb131888f3a696786b8548495e32c02ddae4b5168a9dffcb116caab8727c5"
+  },
+  {
+    "index": 56,
+    "id": "hurZ5BcjT00x",
+    "kind": "code",
+    "heading": "#@title Validate the paired runner on one development question per reader",
+    "sha256": "36a047992c3fb2a48f07a05f78a1da9f25475aeb7e78383b7cacdd308dc203c1"
+  },
+  {
+    "index": 57,
+    "id": "T0naD3hpUA--",
+    "kind": "code",
+    "heading": "#@title Test the two answer instructions on all 402 new questions with Llama",
+    "sha256": "68884fd214a3a531ad260e5a00494f071ee5438e996ac3d553ad283b311c73c3"
+  },
+  {
+    "index": 58,
+    "id": "HVnvo0GLUDfJ",
+    "kind": "code",
+    "heading": "#@title Replicate the same test on Qwen",
+    "sha256": "d1a316a02fdcd610e4a028ee6a31c315420311916d65973a29e3bf7e14895751"
+  },
+  {
+    "index": 59,
+    "id": "JeC3CoMAU2eS",
+    "kind": "markdown",
+    "heading": "### Results from this section",
+    "sha256": "212dd0e692f1c2368c0cee2903356e79fc97ee3b1fbd03f9d430b01af570e61d"
+  },
+  {
+    "index": 60,
+    "id": "zGNpNe9EU3w4",
+    "kind": "code",
+    "heading": "#@title Recompute allocation accuracy, paired changes and 95% intervals",
+    "sha256": "8de4223613fdc16df752c019e3b53148879da4c37ccb25249d4d1cdd242ee517"
+  }
+]

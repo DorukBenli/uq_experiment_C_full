@@ -1,0 +1,5 @@
+# Execution lock
+
+The old development smoke inputs were used for both readers. The 402-question input manifest was fixed and both digests were confirmed in the notebook at index 55 before the full test. The 804 original and 804 swapped records have 402 unequal-gap source pairs. No IDs or normalized question texts matched the 63 earlier items or the original builder's exclusions. Some paraphrases remain. A separately frozen heuristic excludes 34 IDs and clusters the remaining 368 questions into 306 components. See data/sensitivity_clusters.json (SHA-256 613f7354b6cc6f1f269f79f05ae30ef465f7da63739c65076993b57dbbd7114c).
+ 
+Test on U and R with C and N as specified, pinned revisions, seed 20261224, max 32 greedy tokens, bf16, batch 192. One non-holdout question per model, batch 32 for smoke. Normalized program SHA-256 8fc2c2e37a157fd2f2470b3c787ce3fcdfd4d20f33b87206d068bb47a59ce614. The data remain disjoint by exact ID and normalized question string only. Neither natural correctness nor earlier E3 pilot exposure can be inferred. The independently selected secondary lexical sensitivity is deliberately conservative and does not revise the primary sample.

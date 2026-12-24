@@ -1,0 +1,77 @@
+round: 1
+protocol: plan.md
+base_revision: 2b48789bcd040143a2f79ba4ac36a19e3314a4b0
+relative_to: research/ask-again-uncertainty/
+handoff: "Return the structured research-orchestrator worker response, including failures, verification and artifact paths."
+data_contract:
+  key: [model, evidence, source_id, dataset, candidate_years]
+  metadata: [vocabulary, answers, different]
+  forecasts: "p0,p1,p2 are order-averaged probabilities of vocabulary[0] for the direct and two simulated replies. ask is P(ask). Save per-order evidence."
+  outputs: "direct, placebo, reply1, reply2 are raw separately decoded strings. Keep the reply order aligned with candidate_years and answers."
+tasks:
+  - task_id: T-001
+    owner: worker-01
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Use the research skill to establish the closest prior art, baseline needs, limitations and current venue guidance."
+    dependencies: []
+    inputs: [plan.md, "../../tmp/pdfs/dec21-followup-extracted.txt", "../reply-value/code/scores.py"]
+    deliverables: ["Sourced literature comparison and gap analysis", "Notice of material competitors and limits in the review"]
+    acceptance_criteria:
+      - "Verify and locate evidence in primary sources. Distinguish full texts, partial retrieval, unsupported claims and venue preferences."
+      - "Compare accuracy value, MI, uncertainty probes, utility prediction and placebo or permutation controls. Verify the PDF's closest references where possible."
+    resource_limits: {colab: false, network: public_literature_only, paid_services: false}
+    artifact_paths: [literature-review.md]
+    verification: "Checked the literature comparison, estimands and venue links. The full SEA text was retrieved and its Appendix A inspected after the initial search."
+  - task_id: T-002
+    owner: worker-02
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Implement paired menu forecasts and separate greedy outcomes, then validate in a small pilot."
+    dependencies: []
+    inputs: [plan.md, "../../pipeline/pretoken-steering/reclarification/followup_situated/", "../../pipeline/pretoken-steering/reclarification/followup/evaluate.py"]
+    deliverables: ["Reproducible source and config", "Pilot records and sanity checks", "Environment and run registry"]
+    acceptance_criteria:
+      - "Confirm model pin, chat prompts, answer order alignment, token IDs, sorted year handling, finite scores and complete independent greedy outputs."
+      - "Record all attempts. Use the existing notebook only after explicit operator handoff. Add cells in the new section only."
+    resource_limits: {colab: exclusive_after_handoff, gpu: one_existing, pilot: few_examples, paid_services: false}
+    artifact_paths: [experiments/, workers/round-01/worker-02.md]
+  - task_id: T-003
+    owner: worker-03
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Independently validate archive bindings and implement the frozen matched analysis and metric controls."
+    dependencies: []
+    inputs: [plan.md, "../../pipeline/pretoken-steering/reclarification/followup_situated/"]
+    deliverables: ["Data and confound audit", "Analysis code, tests and scoring specification"]
+    acceptance_criteria:
+      - "Verify 63 source clusters, 252 distinct states, equal candidate alignment across swaps, visible archive truth and balanced labels."
+      - "Test S = V + R, exact matching, fractional tie allocation, signed gain decomposition, zero same-answer alignment gain and resampling of whole questions."
+    resource_limits: {colab: false, compute: local_cpu, paid_services: false}
+    artifact_paths: [analysis/, workers/round-01/worker-03.md]
+  - task_id: T-004
+    owner: worker-02
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Run and archive the full Llama intervention, then Qwen replication as feasible."
+    dependencies: [T-002, T-003]
+    inputs: [plan.md, experiments/, "Early baseline findings from T-001", "Coordinator authorization for the full experiment"]
+    deliverables: ["Raw per-state records", "Pinned notebook code and logs", "Completed or failed registry entries", "Structured handoff"]
+    acceptance_criteria:
+      - "Preserve existing notebook cells and output files. Verify durable results and completeness before starting optional runs."
+      - "Each completed full arm must have 252 distinct records traceable to model revision, prompt, input, and decoder."
+    resource_limits: {colab: exclusive_after_handoff, gpu: one_existing, paid_services: false}
+    artifact_paths: [experiments/registry.jsonl, experiments/results/, experiments/logs/, workers/round-01/worker-02.md]
+  - task_id: T-005
+    owner: worker-03
+    model: GPT6.1-Terra
+    status: completed
+    objective: "Reproduce primary and secondary comparisons from the raw records, including negative outcomes."
+    dependencies: [T-003, T-004]
+    inputs: [plan.md, experiments/results/, analysis/]
+    deliverables: ["Machine-readable analysis and uncertainty", "Independent primary verification", "Error examples and limitations", "Structured handoff"]
+    acceptance_criteria:
+      - "Recompute point estimates by a separate path. Give paired cluster intervals for S versus JS, report control and direct endpoints and test sensitivity to matching."
+      - "Document missing arms and failed tests. Do not treat resampled rows, duplicate swaps or multiple models as independent questions."
+    resource_limits: {colab: false, compute: local_cpu, bootstrap_draws: 5000, seed: 20261224, paid_services: false}
+    artifact_paths: [analysis/, workers/round-01/worker-03.md]
