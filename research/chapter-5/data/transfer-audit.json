@@ -1,0 +1,265 @@
+{
+  "inventory": {
+    "rows": 10036,
+    "previous_id_or_text": 45,
+    "shared_alias": 536,
+    "disjoint_aliases": 4589,
+    "both": 376,
+    "disjoint_after_exclusion": 4559,
+    "shared_after_exclusion": 527,
+    "identical_alias_sets_after_exclusion": 420,
+    "source_ids": 10036,
+    "normalized_questions": 10036,
+    "normalized_titles": 7772,
+    "temporal_ids_checked": 4721,
+    "multiple_answer_candidates_after_exclusion": 4718
+  },
+  "selection": {
+    "blocked_family": 664,
+    "blocked_id": 297,
+    "no_clean_pair": 359,
+    "duplicate_family": 405,
+    "eligible_same": 215,
+    "eligible_different": 2778
+  },
+  "source": "Min, Michael, Hajishirzi and Zettlemoyer (2020), AmbigQA",
+  "source_url": "https://huggingface.co/datasets/sewon/ambig_qa/resolve/e969d0132f4dd28c2939d55be34f1788c00ccfe7/full/train-00000-of-00001.parquet",
+  "parquet_sha256": "d95567d551a8a3101b846f184320f0cbeaecf24aca7d2acf29fbb7c54e2951f0",
+  "revision": "e969d0132f4dd28c2939d55be34f1788c00ccfe7",
+  "license": "CC-BY-SA-3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "exclusion_sources": {
+    "archive_sha256_lf": {
+      "pipeline/pretoken-steering/reclarification/followup_situated/situated.json": "743c76f025f9a317b48332fc2a9ae8efb41165d981c38eff1522535153d51f26",
+      "research/ask-again-uncertainty/holdout/data/situated.json": "807451c0bbfbbecc8b3e2db8620df97ca15f6562159418380320947f4b5513a4"
+    },
+    "temporal_revision": "1ef854512fe0f692ca55f92ff2feedf3d7612eda",
+    "temporal_sha256_lf": {
+      "test": "4188a381aba574a3c964dfdf9f7a69fad4999c9fc6f9a6534fec6dcc731c66a6",
+      "dev": "d1e5bc51a1e775ed7ea569ff76368c0f54d180b49e81c251a22ff3dc7d57a8b7",
+      "train": "e9d837cb75fd1fa35a1609e6397b20ab0ba2f73bda524e2ed8f5a41cab8c1084"
+    },
+    "temporal_license": "CC-BY-SA-4.0",
+    "temporal_source": "https://github.com/mikejqzhang/SituatedQA"
+  },
+  "seed": "chapter5/ambigqa/20261226",
+  "blind_review": {
+    "review100": {
+      "n": 100,
+      "first": {
+        "G": 70,
+        "U": 19,
+        "I": 11
+      },
+      "second": {
+        "G": 65,
+        "U": 24,
+        "I": 11
+      },
+      "code_pairs": {
+        "GG": 63,
+        "GU": 7,
+        "IG": 1,
+        "II": 9,
+        "IU": 1,
+        "UG": 1,
+        "UI": 2,
+        "UU": 16
+      },
+      "both_eligible": 63,
+      "four_way_agreement": 0.88,
+      "four_way_kappa": 0.753745,
+      "eligible_disagreements": 9
+    },
+    "shared": {
+      "n": 215,
+      "first": {
+        "U": 43,
+        "G": 124,
+        "P": 4,
+        "I": 44
+      },
+      "second": {
+        "U": 54,
+        "G": 122,
+        "P": 5,
+        "I": 34
+      },
+      "code_pairs": {
+        "GG": 109,
+        "GI": 1,
+        "GP": 1,
+        "GU": 13,
+        "IG": 8,
+        "II": 24,
+        "IU": 12,
+        "PG": 1,
+        "PP": 3,
+        "UG": 4,
+        "UI": 9,
+        "UP": 1,
+        "UU": 29
+      },
+      "both_eligible": 109,
+      "four_way_agreement": 0.767442,
+      "four_way_kappa": 0.605635,
+      "eligible_disagreements": 28,
+      "selection": {
+        "excluded_by_review": 106,
+        "additional_temporal_links": 20,
+        "retained": 82,
+        "additional_audit_links": 4,
+        "repeated_entity": 3
+      }
+    },
+    "distinct": {
+      "n": 450,
+      "first": {
+        "U": 116,
+        "G": 229,
+        "I": 86,
+        "P": 19
+      },
+      "second": {
+        "U": 107,
+        "G": 238,
+        "I": 80,
+        "P": 25
+      },
+      "code_pairs": {
+        "GG": 202,
+        "GI": 8,
+        "GP": 1,
+        "GU": 18,
+        "IG": 18,
+        "II": 44,
+        "IP": 2,
+        "IU": 22,
+        "PG": 1,
+        "PP": 17,
+        "PU": 1,
+        "UG": 17,
+        "UI": 28,
+        "UP": 5,
+        "UU": 66
+      },
+      "both_eligible": 202,
+      "four_way_agreement": 0.731111,
+      "four_way_kappa": 0.575376,
+      "eligible_disagreements": 63,
+      "selection": {
+        "excluded_by_review": 248,
+        "retained": 161,
+        "cross_branch_alias_F1_or_containment": 3,
+        "additional_temporal_links": 34,
+        "repeated_entity": 4
+      }
+    },
+    "distinct-extra": {
+      "n": 250,
+      "first": {
+        "G": 111,
+        "P": 8,
+        "I": 53,
+        "U": 78
+      },
+      "second": {
+        "U": 95,
+        "P": 3,
+        "G": 124,
+        "I": 28
+      },
+      "code_pairs": {
+        "GG": 97,
+        "GU": 14,
+        "IG": 16,
+        "II": 20,
+        "IU": 17,
+        "PG": 3,
+        "PP": 3,
+        "PU": 2,
+        "UG": 8,
+        "UI": 8,
+        "UU": 62
+      },
+      "both_eligible": 97,
+      "four_way_agreement": 0.728,
+      "four_way_kappa": 0.573057,
+      "eligible_disagreements": 41,
+      "selection": {
+        "excluded_by_review": 153,
+        "retained": 73,
+        "repeated_entity": 5,
+        "additional_temporal_links": 14,
+        "additional_audit_links": 2,
+        "cross_branch_alias_F1_or_containment": 3
+      }
+    },
+    "combined_test_candidates": {
+      "n": 915,
+      "first": {
+        "U": 237,
+        "G": 464,
+        "P": 31,
+        "I": 183
+      },
+      "second": {
+        "U": 256,
+        "G": 484,
+        "P": 33,
+        "I": 142
+      },
+      "code_pairs": {
+        "GG": 408,
+        "GI": 9,
+        "GP": 2,
+        "GU": 45,
+        "IG": 42,
+        "II": 88,
+        "IP": 2,
+        "IU": 51,
+        "PG": 5,
+        "PP": 23,
+        "PU": 3,
+        "UG": 29,
+        "UI": 45,
+        "UP": 6,
+        "UU": 157
+      },
+      "both_eligible": 408,
+      "four_way_agreement": 0.738798,
+      "four_way_kappa": 0.583432,
+      "eligible_disagreements": 132
+    }
+  },
+  "unreviewed_disjoint_reserve": 2078,
+  "transfer_lock_sha256": "7bc6beab98d792ce2de27bd0ce9b21c079a8d9ec608fe53485af7e1cb123eb6b",
+  "result_sha256": "35e37df4a5c445f72cad5630fd0175b248a7d08707eaa047f30b66b9606c4dab",
+  "test": {
+    "families": 316,
+    "same": 82,
+    "different": 234,
+    "unresolved_questions": 316,
+    "disambiguated_questions": 632,
+    "unique_answer_sets": 542,
+    "distinct_titles": 316,
+    "visible_evidence": 0,
+    "observed_user_replies": 0
+  },
+  "notes": [
+    "Sample the first 100 by seeded SHA-256 order among the 420 historical candidates.",
+    "Reserve their linked families and all public temporal IDs, including unselected ones.",
+    "The article and text graph covers exact requests, all rewrites and token overlap.",
+    "Additional entity links are conservative AI judgements with an example source ID.",
+    "Within-test entity links collapse named answers, teams and franchises across articles.",
+    "Keep one per linked group, preferring shared answers then seeded order.",
+    "Two AI passes inspect the same public annotations independently of reader outcomes.",
+    "G is plausible under source keys, P paraphrase, I incompatible, U uncertain.",
+    "Both G required for the fixed 215 shared and 450 + 250 disjoint candidate panels.",
+    "Drop disjoint keys with cross-credit under token containment or token F1 >= 0.6.",
+    "These are full rewritten questions, not observed replies or verified user preferences.",
+    "Answer keys may be stale or incomplete. No independent factual adjudication was done.",
+    "Topic overlap and missed paraphrases remain possible. Original pilot IDs unavailable.",
+    "No claims about pretraining exposure or the number of positive gains before inference."
+  ]
+}

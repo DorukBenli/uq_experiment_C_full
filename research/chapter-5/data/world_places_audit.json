@@ -1,0 +1,108 @@
+{
+  "snapshot": "geonamescache-3.0.2",
+  "sha256": "b830e8942f2d58c7e68782dcf4dff2ffe8c4104a35ee881ed1ad4023cefcdba4",
+  "origin": "https://www.geonames.org/",
+  "license": "GeoNames CC BY 4.0",
+  "url": "https://files.pythonhosted.org/packages/48/c2/52f1b29de8839b4b55cd2641dfd722a6a94953d74fa82514e26084a92318/geonamescache-3.0.2-py3-none-any.whl",
+  "question": "Which IANA time zone ID is listed for {name}?",
+  "primary_rows": 234908,
+  "other_tables_verified_exact_subsets": {
+    "1000": 170391,
+    "5000": 69472,
+    "15000": 34006
+  },
+  "us_rows": 21783,
+  "unique_normalized_us_primary_names": 14830,
+  "counts_by_minimum_recorded_population": {
+    "0": {
+      "nominal": 281,
+      "exclude_us_primary": 214,
+      "also_exclude_us_alternates": 194
+    },
+    "1": {
+      "nominal": 219,
+      "exclude_us_primary": 158,
+      "also_exclude_us_alternates": 142
+    },
+    "100": {
+      "nominal": 214,
+      "exclude_us_primary": 154,
+      "also_exclude_us_alternates": 138
+    },
+    "250": {
+      "nominal": 208,
+      "exclude_us_primary": 149,
+      "also_exclude_us_alternates": 135
+    },
+    "500": {
+      "nominal": 203,
+      "exclude_us_primary": 144,
+      "also_exclude_us_alternates": 130
+    },
+    "1000": {
+      "nominal": 121,
+      "exclude_us_primary": 75,
+      "also_exclude_us_alternates": 63
+    },
+    "2000": {
+      "nominal": 75,
+      "exclude_us_primary": 42,
+      "also_exclude_us_alternates": 34
+    }
+  },
+  "upper_bound_families": 214,
+  "minimum_requested_families": 250,
+  "reaches_minimum": false,
+  "unit": "One normalized primary name. Four record combinations per square do not add families.",
+  "additional_word_span_screen": {
+    "inputs": {
+      "temporal/requests-for-review.jsonl": {
+        "rows": 465,
+        "sha256_lf": "570fa3d44456f7ea761ebd8010beecd98689257fc9650f82ec30883445719551"
+      },
+      "catalogue/cases.jsonl": {
+        "rows": 750,
+        "sha256_lf": "7507d377ea6efbfabd6cad364eb412cffae1f2cee85cd474b3c15bfa00b9f89f"
+      },
+      "transfer/review100.json": {
+        "rows": 100,
+        "sha256_lf": "f6a55247fb8738be01e840d2c03993b5faa1a7c4a134fddb0610f732d63ba55a"
+      },
+      "transfer/shared.json": {
+        "rows": 215,
+        "sha256_lf": "1e2f1002d6dc0f6477052da90a7feb298404df6ab04720ae9bd66b45b801b8ad"
+      },
+      "transfer/distinct.json": {
+        "rows": 450,
+        "sha256_lf": "6c59e903831549492a274c12c0ec6e434e420f60c9f402c3c76633902fa95d6f"
+      },
+      "transfer/distinct-extra.json": {
+        "rows": 250,
+        "sha256_lf": "0d597dad5e7f93d5c5ad0ece3682dbb657a0ef96902629bc74433ce74f879e72"
+      }
+    },
+    "names_removed": 3
+  },
+  "cumulative_screens_at_500": {
+    "after_us_names_and_optional_word_span_exclusions": 127,
+    "exact_primary_spelling_and_distinct_coordinates": 118,
+    "different_country_admin1_keys": 90,
+    "no_other_local_entry_with_same_primary_or_alternate": 65,
+    "also_no_alternate_in_common_with_any_us_record": 37,
+    "last_screen_with_pairwise_distance_above_km": {
+      "1": 37,
+      "5": 37,
+      "20": 37,
+      "50": 35,
+      "100": 33
+    }
+  },
+  "limitations": [
+    "The ceiling includes missing or zero population and allows spelling and proximity collisions.",
+    "Normalized matches ignore case, punctuation, combining marks and spaces. No translations are used.",
+    "One town per country and first-level administrative code is a sensitivity restriction.",
+    "Alternate-name and word-span matches can reject unrelated meanings. They do not prove exposure.",
+    "Unique IDs and geographical separation cannot establish statistical independence or model errors.",
+    "No non-US groups were added. No reader output or observed positive count enters this audit."
+  ]
+}

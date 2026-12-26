@@ -1,0 +1,414 @@
+{
+  "source": "Michael J. Q. Zhang and Eunsol Choi, SituatedQA",
+  "source_url": "https://raw.githubusercontent.com/mikejqzhang/SituatedQA/1ef854512fe0f692ca55f92ff2feedf3d7612eda/data/qa_data",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_lf_sha256": {
+    "test": "4188a381aba574a3c964dfdf9f7a69fad4999c9fc6f9a6534fec6dcc731c66a6",
+    "dev": "d1e5bc51a1e775ed7ea569ff76368c0f54d180b49e81c251a22ff3dc7d57a8b7",
+    "train": "e9d837cb75fd1fa35a1609e6397b20ab0ba2f73bda524e2ed8f5a41cab8c1084"
+  },
+  "archived_revision": "ef84f08",
+  "archive_projection_sha256": {
+    "original_63/source": "7a77dbf87aabafc9f8fd0d2c9a865043d1a347fde58ac9c3db949062c08ea5e7",
+    "original_63/swap": "f2973bd1d2630a7c6d2870443e739b9dbbc6bdf5a378efe8792241a93eca7bdc",
+    "later_402/source": "b093a7d6e6f481846f2d0aeee8d38993d32760c6fa0a7eeb704230840d58e952",
+    "later_402/swap": "de5f37b23b553852f8e43daade940b3751bec47b4bc70e989c5eaef77b3bfe25"
+  },
+  "source_counts": {
+    "test": {
+      "official_ids": 876,
+      "official_rows": 2795,
+      "sampled_year_ids": 331,
+      "two_or_more_sampled_years": 291,
+      "two_or_more_univocal_years": 261,
+      "admits_both_pairs": 123,
+      "lacks_second_example_of_one_value": 32,
+      "balanced_four_years": 88,
+      "additional_alias_set_candidates_unverified": 6,
+      "content_exclusion": 3
+    },
+    "dev": {
+      "official_ids": 1178,
+      "official_rows": 3423,
+      "sampled_year_ids": 362,
+      "two_or_more_sampled_years": 307,
+      "two_or_more_univocal_years": 271,
+      "admits_both_pairs": 149,
+      "content_exclusion": 4,
+      "balanced_four_years": 120,
+      "additional_alias_set_candidates_unverified": 16,
+      "lacks_second_example_of_one_value": 25
+    },
+    "train": {
+      "official_ids": 2667,
+      "official_rows": 6009,
+      "sampled_year_ids": 803,
+      "two_or_more_sampled_years": 671,
+      "two_or_more_univocal_years": 667,
+      "admits_both_pairs": 329,
+      "balanced_four_years": 257,
+      "content_exclusion": 11,
+      "lacks_second_example_of_one_value": 61,
+      "additional_alias_set_candidates_unverified": 2
+    }
+  },
+  "total_source_counts": {
+    "official_ids": 4721,
+    "official_rows": 12227,
+    "sampled_year_ids": 1496,
+    "two_or_more_sampled_years": 1269,
+    "two_or_more_univocal_years": 1199,
+    "admits_both_pairs": 601,
+    "lacks_second_example_of_one_value": 118,
+    "balanced_four_years": 465,
+    "additional_alias_set_candidates_unverified": 24,
+    "content_exclusion": 18
+  },
+  "cohort_counts": {
+    "original_63": 63,
+    "later_402": 402
+  },
+  "base_cases": 1860,
+  "optional_complements": 1860,
+  "unique_source_questions": 465,
+  "additional_balanced_unexposed": 0,
+  "families": {
+    "lexical_components": 347,
+    "after_identical_vocabulary": 290,
+    "final_components": 254,
+    "largest_component": 58,
+    "size_distribution": {
+      "1": 211,
+      "2": 17,
+      "3": 11,
+      "4": 4,
+      "5": 1,
+      "6": 3,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "20": 1,
+      "22": 1,
+      "24": 1,
+      "58": 1
+    }
+  },
+  "cross_cohort_families": 18,
+  "bindings": {
+    "pairs": 930,
+    "date_rule_correct": {
+      "source": 930,
+      "swap": 0,
+      "complement_source": 930,
+      "complement_swap": 0
+    },
+    "balanced_prompt_groups": {
+      "left": 1860,
+      "right": 1860,
+      "hidden": 930
+    }
+  },
+  "review": {
+    "flag_counts": {
+      "candidate_date_token_in_answer": 2,
+      "collection_request_with_single_item": 10,
+      "answer_type_mismatch": 10,
+      "scope_inconsistent": 2,
+      "gold_token_f1_at_least_0.6": 19,
+      "gold_substring_overlap": 5,
+      "apparent_same_referent": 3
+    },
+    "eligible_before_adjudication": 440,
+    "eligible_families": 238,
+    "validity_flag_types": [
+      "answer_type_mismatch",
+      "apparent_same_referent",
+      "collection_request_with_single_item",
+      "scope_inconsistent"
+    ],
+    "flagged": {
+      "601063550691400285": {
+        "i": 55,
+        "flags": [
+          "candidate_date_token_in_answer"
+        ]
+      },
+      "-1568904492861961559": {
+        "i": 63,
+        "flags": [
+          "collection_request_with_single_item"
+        ]
+      },
+      "1147228422002387046": {
+        "i": 99,
+        "flags": [
+          "collection_request_with_single_item"
+        ]
+      },
+      "6419419776853227880": {
+        "i": 119,
+        "flags": [
+          "answer_type_mismatch"
+        ]
+      },
+      "817472909573557784": {
+        "i": 132,
+        "flags": [
+          "scope_inconsistent"
+        ]
+      },
+      "-1191886032185107586": {
+        "i": 139,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "-1208459263841076551": {
+        "i": 140,
+        "flags": [
+          "gold_substring_overlap"
+        ]
+      },
+      "-4318440374887863937": {
+        "i": 163,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "-7078643388503687659": {
+        "i": 180,
+        "flags": [
+          "collection_request_with_single_item"
+        ]
+      },
+      "-7757189852370426684": {
+        "i": 182,
+        "flags": [
+          "apparent_same_referent",
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "-8149718044500852542": {
+        "i": 187,
+        "flags": [
+          "collection_request_with_single_item"
+        ]
+      },
+      "-9197071789614930348": {
+        "i": 201,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "1080894929298070162": {
+        "i": 204,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "1374883957371810691": {
+        "i": 206,
+        "flags": [
+          "gold_token_f1_at_least_0.6",
+          "gold_substring_overlap"
+        ]
+      },
+      "373104127868528520": {
+        "i": 223,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "7468226843155499532": {
+        "i": 235,
+        "flags": [
+          "gold_token_f1_at_least_0.6",
+          "gold_substring_overlap"
+        ]
+      },
+      "8294745348012464398": {
+        "i": 238,
+        "flags": [
+          "answer_type_mismatch"
+        ]
+      },
+      "-1731191574009551168": {
+        "i": 255,
+        "flags": [
+          "answer_type_mismatch"
+        ]
+      },
+      "-2615221360356874693": {
+        "i": 265,
+        "flags": [
+          "answer_type_mismatch",
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "-2717299504703212583": {
+        "i": 266,
+        "flags": [
+          "answer_type_mismatch"
+        ]
+      },
+      "-2792777910263458048": {
+        "i": 267,
+        "flags": [
+          "scope_inconsistent",
+          "gold_substring_overlap"
+        ]
+      },
+      "-331508433182302125": {
+        "i": 275,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "-5779516655981972767": {
+        "i": 311,
+        "flags": [
+          "apparent_same_referent"
+        ]
+      },
+      "-6566897017281529860": {
+        "i": 320,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "-6858908867445843488": {
+        "i": 323,
+        "flags": [
+          "collection_request_with_single_item"
+        ]
+      },
+      "-689473886581466040": {
+        "i": 325,
+        "flags": [
+          "collection_request_with_single_item"
+        ]
+      },
+      "-7403575036973160293": {
+        "i": 332,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "-8803970784247708599": {
+        "i": 352,
+        "flags": [
+          "collection_request_with_single_item"
+        ]
+      },
+      "-9205230428798359635": {
+        "i": 362,
+        "flags": [
+          "collection_request_with_single_item"
+        ]
+      },
+      "2036430558820470899": {
+        "i": 374,
+        "flags": [
+          "answer_type_mismatch",
+          "candidate_date_token_in_answer"
+        ]
+      },
+      "2046477171040739161": {
+        "i": 375,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "2461650092411091220": {
+        "i": 382,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "3123369282351972170": {
+        "i": 387,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "3174336083384972192": {
+        "i": 388,
+        "flags": [
+          "answer_type_mismatch"
+        ]
+      },
+      "3963264849514515495": {
+        "i": 404,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "456203454744190722": {
+        "i": 410,
+        "flags": [
+          "answer_type_mismatch"
+        ]
+      },
+      "4779836328426505242": {
+        "i": 414,
+        "flags": [
+          "collection_request_with_single_item"
+        ]
+      },
+      "4978971724294843820": {
+        "i": 416,
+        "flags": [
+          "gold_token_f1_at_least_0.6",
+          "gold_substring_overlap"
+        ]
+      },
+      "6677335276706646204": {
+        "i": 434,
+        "flags": [
+          "collection_request_with_single_item"
+        ]
+      },
+      "6831452923168450712": {
+        "i": 437,
+        "flags": [
+          "answer_type_mismatch"
+        ]
+      },
+      "7086267843996408983": {
+        "i": 439,
+        "flags": [
+          "answer_type_mismatch"
+        ]
+      },
+      "8187028156168278320": {
+        "i": 454,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      },
+      "8565359204251319445": {
+        "i": 456,
+        "flags": [
+          "apparent_same_referent"
+        ]
+      },
+      "9208361749717055197": {
+        "i": 464,
+        "flags": [
+          "gold_token_f1_at_least_0.6"
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "The 465 source questions were previously examined. No official split is a fresh test.",
+    "Official answer strings can be wrong or nonexclusive. Review concerns archive semantics only.",
+    "One automated reviewer flagged clear answer-type, collection, scope or same-referent issues.",
+    "Substring, token F1 and year warnings are diagnostics separate from semantic exclusions.",
+    "Family grouping is conservative and may overmerge common answer pairs or miss paraphrases.",
+    "Partial mask equality requires hiding all noncandidate values and omitting the answer menu.",
+    "Each four-way binding set contains one historical archive and three artificial tables.",
+    "Exposure to the Dec 21 closed-book pilot cannot be excluded without its IDs."
+  ]
+}

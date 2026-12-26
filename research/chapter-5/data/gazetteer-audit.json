@@ -1,0 +1,21 @@
+{
+  "snapshot": "geonamescache-3.0.2",
+  "sha256": "b830e8942f2d58c7e68782dcf4dff2ffe8c4104a35ee881ed1ad4023cefcdba4",
+  "url": "https://files.pythonhosted.org/packages/48/c2/52f1b29de8839b4b55cd2641dfd722a6a94953d74fa82514e26084a92318/geonamescache-3.0.2-py3-none-any.whl",
+  "license": "GeoNames CC BY 4.0",
+  "origin": "https://www.geonames.org/",
+  "scope": "Pre-overlap inventory. Exact recorded IDs. Derived questions and replies.",
+  "families": 970,
+  "unique_locations": 3280,
+  "pairs": 2680,
+  "families_per_design": {
+    "square": 370,
+    "triad": 600
+  },
+  "same": 1340,
+  "different": 1340,
+  "state_only_zone_accuracy": 0.971455223880597,
+  "state_only_equality_accuracy": 0.9555970149253732,
+  "opaque_partial_equality_by_construction": 0.5,
+  "note": "The state-free view is a separate diagnostic on the same families. Count each name once."
+}

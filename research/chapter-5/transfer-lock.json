@@ -1,0 +1,242 @@
+{
+  "base_revision": "ef84f08462422025275be3d44fb746ab9b681e1c",
+  "bootstrap_seed": 20261226,
+  "bootstrap_unit": "family or ClariQ topic",
+  "date_utc": "2026-12-26",
+  "development_already_observed": true,
+  "files_lf_sha256": {
+    "analysis/evaluation.py": "aa37fb904ce36a27ef77e7706e62ec9760e097ae5b51677bf987a10c38d4ebe8",
+    "analysis/observe.py": "97d1feea765c52c9242b94cb487a34f2c6e5908e401224bfd0f51ee2d890e169",
+    "analysis/panel_fit.py": "e949cb2621850a5ef58ccfece207428817ed6c78f9ac210f4104ae91c47a2182",
+    "analysis/primary.py": "039e92b6f5292900c15f54e18cbee0756ea73f0999a88615023e577d23637c66",
+    "analysis/probes.py": "df9ceb8fde0077d6b047e0d1439b289c021968ee2d163fc73bc40c1a1b6717b9",
+    "analysis/replay_results.py": "c0183667af0aa8c0aff312429861419945d3e0f73dda7edc3550f1f2eabb0d5c",
+    "analysis/sea.py": "9781e5db33a84b5fc61e8df44ae5556763f32f4e5c58e0a14dea74cae9e7f81e",
+    "analysis/sensitivity.py": "23f7668a069297b04f5ccb279fc99a72dc47bf8d86886d5ff43218ff201bc40e",
+    "data/dialogues.py": "c3279d611984cfe3c3ac2e19ca2364fdc0a1a5dd225448747520e74ae0c8df43",
+    "data/manifest.json": "43b084f2348d3e8cccdb94dc91f011d24a52eb4a6cea6e005461acd361508188",
+    "data/matching.py": "d967c7f12ce9a3d0c9775bfdaa78efe6ed036fab3b488db111c280aacc4ddc1f",
+    "data/omission.py": "147f36a19df353718fd8b6d4d594de9f4eefb8dc9c9f07f3675f844448bed1ba",
+    "data/prepare.py": "65fb824d80f5be36401efef6fdfecde98152db209ca7161b9040011e739d6b84",
+    "data/replay.py": "759d9c15adb04bedea5b7436048ad287b851dc076f47072187c01e0f9c34525d",
+    "decisions.md": "e6e40357a82d3fdbcba49900a272f58c0092480e13072d5b561c54d7ba4a56ff",
+    "experiments/clarification.py": "11dac96b330074460381279c70fe2615bccd53518d0925bd21c6b392671006da",
+    "experiments/cross.py": "ca6b4c70479dd752f276994506faefaa3f62c4053ac3444c0301918758ac477c",
+    "experiments/draw.py": "8c648f48acffa4c4380b26361f64441462cef202397549730a5cdadbc1d4a791",
+    "experiments/greedy.py": "c8693309ea1ca180dbaf948a93021ef5276d5f64e8eea7db87fc5ea35fb3479a",
+    "experiments/panels.py": "6bf15ce51fb81cf0212dc65dffe87403856b55cb42114305b043cdd9f6612e72",
+    "experiments/queues.py": "344c4b32be1f23f6f89ec26ec27f747077362aa14f817fe953ca3d525a45a2b2",
+    "experiments/reader.py": "8fcfb25208a10e8f502b2521aa491a2abdcd6c0a35bb2c4fcf02b680905357e1",
+    "experiments/replay_reader.py": "abf408e0c81327140b5dc6b2952a4cbc78079d47f8d5123b6facdda9b83de584",
+    "experiments/sampling.py": "6654f8ad84bd8ae04cd967973e312b0bec3ba2ec806c6785be8bce7a6d9662aa",
+    "experiments/semantic.py": "703475d606b1247a75a2ac25661cfd0e4f38540188088e2f6d9ea8503efbd1a2",
+    "transfer-protocol.md": "cdf457a7b8b3c69465b1c9e7514a6bd28b16506594c2ed1c404664692bba14ba"
+  },
+  "generator": "qwen",
+  "nli_revision": "7296194b9009373def4f7c5dad292651e4b5cf4e",
+  "omission": {
+    "controls": true,
+    "families": 184,
+    "input_signature": "029c4f878592bdcb4c62144d1c67a7641533233d1474b815b7a286c98cafdec1",
+    "levels_sha256": "fa3c20efd5dcb69d1eb156f21dad5083173232f7f3efb4b0419805ad4fa00eb2",
+    "name": "omit_dev",
+    "prompt_counts": {
+      "direct": 3290,
+      "greedy": 13160,
+      "single": 5593
+    },
+    "seed": 20261226,
+    "trials": 7896,
+    "trials_sha256": "ea052c70b87db0bd3380a9de02bedf47788f3c3716d316b5f83fc4e663f41018",
+    "view": "temporal"
+  },
+  "panels": {
+    "external": {
+      "code": "15cab9fbeead6adc0441eda9047bc0f944084daf2c63ad080c8a92deee6cd4e7",
+      "direct": 4946,
+      "direct_by_section": {
+        "ambigqa": 316,
+        "place_square_opaque": 962,
+        "place_triad_opaque": 956,
+        "sgd_named": 2712
+      },
+      "families": 1621,
+      "given": "776347a867f83d6f55c41e9528766a972af8997ad4a078e3804f52510c4c7f19",
+      "panel": "external",
+      "source": "b8c07f66198248a53af69c2066badfc5915023025ca514fd5a693166b36aefaa",
+      "specification": {
+        "ambigqa": [
+          "complete",
+          null
+        ],
+        "place_square_opaque": [
+          "mixed",
+          null
+        ],
+        "place_triad_opaque": [
+          "mixed",
+          null
+        ],
+        "sgd_named": [
+          "complete",
+          null
+        ]
+      },
+      "states_by_section": {
+        "ambigqa": 316,
+        "place_square_opaque": 1480,
+        "place_triad_opaque": 1192,
+        "sgd_named": 2712
+      },
+      "trial_ids": "9e57aaa1b6926cbfd91831ac8a5e0ec8c549560f7c8668ed329d10afe93a34d2",
+      "trials": 5700,
+      "visible": "96ba7d54edf3b1858be5c5c7be466688ea0ff609523c3926527a126b82b1a2e5"
+    },
+    "main": {
+      "code": "3e5b93c88546cc30a16cfb5a2a0f5a4a98e3fc812deabfbd579a34e4ce3aceb6",
+      "direct": 1656,
+      "direct_by_section": {
+        "temporal": 1656
+      },
+      "families": 184,
+      "given": "91ffc380855a822bf3df8916d0645705d37cdbaf0ab9d26665261608ae50cc3c",
+      "panel": "main",
+      "source": "b8c07f66198248a53af69c2066badfc5915023025ca514fd5a693166b36aefaa",
+      "specification": {
+        "temporal": [
+          "complete",
+          null
+        ]
+      },
+      "states_by_section": {
+        "temporal": 2944
+      },
+      "trial_ids": "9825d6c54a7ff686f57719aa9e74f884b5b7cd58bb612db836bffedd0a0f0b59",
+      "trials": 2944,
+      "visible": "4764d4f44d6ebbe901fb4bcfb5a7b081620af15e3b3300a155523c403ab2ace0"
+    }
+  },
+  "queues": {
+    "development": {
+      "families": 184,
+      "input_signature": "b8c07f66198248a53af69c2066badfc5915023025ca514fd5a693166b36aefaa",
+      "levels_sha256": "86453c78a927107fbe788c1cde459552ace8afc4911fdd8ad9026cca8ba1979d",
+      "name": "development",
+      "prompt_counts": {
+        "direct": 5922,
+        "greedy": 23688,
+        "single": 9541
+      },
+      "seed": 20261226,
+      "trials": 10528,
+      "trials_sha256": "1253531983316d8454c75bb35ce06fe82a1b43def1399d9f5d9b0d92d0e4ab86"
+    },
+    "diagnostic": {
+      "families": 36,
+      "input_signature": "b8c07f66198248a53af69c2066badfc5915023025ca514fd5a693166b36aefaa",
+      "levels_sha256": "dab707e928edfd0ad5a7e8499e7ec25d4994a3b5e6260988d1a2e4a6bd084f72",
+      "name": "diagnostic",
+      "prompt_counts": {
+        "direct": 504,
+        "greedy": 2016,
+        "single": 1008
+      },
+      "seed": 20261226,
+      "trials": 576,
+      "trials_sha256": "d54c645d41669032a9ef7353ea8495dad1888ab70c4ccda04b8e9f1420639a8a"
+    },
+    "flagged": {
+      "families": 93,
+      "input_signature": "b8c07f66198248a53af69c2066badfc5915023025ca514fd5a693166b36aefaa",
+      "levels_sha256": "f64a5d8c95608686473a99007b92f7c729626979c2eb7b650292de6ae52564ce",
+      "name": "flagged",
+      "prompt_counts": {
+        "direct": 2448,
+        "single": 3944
+      },
+      "seed": 20261226,
+      "trials": 4352,
+      "trials_sha256": "45e5ec158a4862a6a5e27af30edc253a620793ef097305cc5f6f90c761f8eece"
+    },
+    "transfer": {
+      "families": 1621,
+      "input_signature": "b8c07f66198248a53af69c2066badfc5915023025ca514fd5a693166b36aefaa",
+      "levels_sha256": "ea86ec9c171612614ce8ce736358256bb1fe497284c07e10ed5690a3454080da",
+      "name": "transfer",
+      "prompt_counts": {
+        "direct": 22656,
+        "greedy": 90624,
+        "single": 45312
+      },
+      "seed": 20261226,
+      "trials": 27116,
+      "trials_sha256": "31847cb2faa90be2220a237a20e4fed49130a0f797b2743d6763e8dc5a6dfc7b"
+    }
+  },
+  "readers": {
+    "llama": {
+      "groups": 184,
+      "input_columns": [
+        "entropy",
+        "greedy_surprisal",
+        "negative_gap",
+        "p_ask",
+        "free_question"
+      ],
+      "models": {
+        "E3": "9b427b3a9508d5c901eb0e4dc524a0bdfaab17236a8b99c8d3d7177fc1e3281c",
+        "E3_L24": "1cd818601f2de6b325307eb9cfdff963d5b7ea467ee253fb3caa772e6e9edf1c",
+        "E3_L8": "8099c816afa4afd5816f8e3bb36e158023c34d99e872a690a68a3e7fb5c97ecc",
+        "E3_last": "cec989cb14d745a057ce7ffa6107fb634558989b53728de7d855ab47b08c2b51",
+        "ambiguity": "e28e8daf666bce24f19bed90af9794a5490236d00393f69fcd4b4ef4cc33517c",
+        "combined": "10561c557872512192f85e9d12905fd591884125f03241a0c18bca37d379c0f5",
+        "difference": "d039e4e4d4da58a060785788f71ada2749255fa91c4a3782b8051d5c0274dc88",
+        "outputs": "be748e9833739710b67bf4c4e86090907090b46f66a688ed81fe2e60a968d6cd"
+      },
+      "revision": "a2856192dd7c25b842431f39c179a6c2c2f627d1",
+      "target": "strict substitution gain > 0",
+      "training_examples": 10528,
+      "training_ids": "1253531983316d8454c75bb35ce06fe82a1b43def1399d9f5d9b0d92d0e4ab86"
+    },
+    "qwen": {
+      "groups": 184,
+      "input_columns": [
+        "entropy",
+        "greedy_surprisal",
+        "negative_gap",
+        "p_ask",
+        "free_question"
+      ],
+      "models": {
+        "E3": "d76de72df666531a8ddccdd38911c8454d186dcdd49c49a233f94350e0314c95",
+        "E3_L24": "39e251225f3613ca35dd637b403366f6a4c056f087af1e4cabf2df3354bf35b9",
+        "E3_L8": "25f41057baf7701f1e8584a5cc4f161198942ef766b67fb0b298bb743ab3b509",
+        "E3_last": "c70ae315113ca1038582d8150404fd3c98358e89ab90985aeddb0b699438f95d",
+        "ambiguity": "16c227097b561d2af15d6795c01ebbb0080020a1e98bcd29c5d1c9874f7224e4",
+        "combined": "fc8de85131eb47a0bf77e2180f1adad979513d0acc64ce82299b2021c9ad72c1",
+        "difference": "60c25d53ae48b279f8471ce3c65b53a5598fc401655dcd477b82860b8fd4ada8",
+        "outputs": "36cc655e78211fff111c160db17044c1aa8c4905cab96664b8c270a862130fb9"
+      },
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "target": "strict substitution gain > 0",
+      "training_examples": 10528,
+      "training_ids": "1253531983316d8454c75bb35ce06fe82a1b43def1399d9f5d9b0d92d0e4ab86"
+    }
+  },
+  "research_readings": [
+    "* [Vashurin et al., SEA v1](https://arxiv.org/abs/2611.02956v1), especially Appendices D–F and I. Use one shared clarification set, a pool of unique decoded answers, and each member's own tokenization for every candidate under every clarification. Score answer tokens only. Mixtures average probabilities using log-sum-exp. Cluster the pool once by mutual entailment with the first member of an existing class using DeBERTa-large-MNLI. Cap the complete NLI pair at 100 tokens as in the heterogeneous run. For each distribution, sum scores within each class before the empirical average of negative log class mass over its own draws, counting repetitions. Do not renormalize over the finite pool, divide by length, clip negative estimates or replace cross-scores with generation-time scores. A single-member comparison may use only that member's pool. The paper includes checkpoint training but no amortized hidden-state SEA estimator. Our two pinned readers, local generator, scripts and realized gain endpoint differ from the paper. The epistemic term describes these two models only.",
+    "[Kamiński et al., known unknowns](https://arxiv.org/html/2610.08413). Wording predicts some labels extremely well. Within-benchmark evidence survived their controls (SelfAware AUROC 0.81–0.92), but the like-for-like transfer criterion held for four of six readers. We therefore reserve separate sources, link related topics and test anonymized prompts with identical text and different latent answers. There is no claim of removing all wording or genre effects.",
+    "[Dey et al., workshop paper](https://arxiv.org/html/2607.07380). They propose separate regressions for fact frequency and conflicting answers. The reported 5.9% and 4.7% improvements are preliminary adaptive retrieval results with existing measures. They do not validate the proposed hidden features or the value of a user reply.",
+    "[Zhang and Choi, INTENT-SIM](https://aclanthology.org/2025.findings-naacl.306/). Greedily generate one clarifying question and sample ten user responses at temperature 0.5. Connect two responses under entailment in either direction. Take the frequency entropy of connected components. This differs from mutual entailment against representatives.",
+    "[Nahum et al., CO-SemEnt](https://arxiv.org/html/2609.04543). Group the interpretations expressed by generated clarifications using deterministic generation. Preserve repetition counts. Do not cluster candidate answers for this baseline.",
+    "[Kossen et al., semantic entropy probes](https://arxiv.org/html/2406.15927). Use a before-generation hidden position, a 10-sample teacher and a binary split minimizing two-group within-class squared error fitted only on training examples. Validate SEP against its own held-out entropy target separately from clarification gain.",
+    "[Hou et al., clarification ensembling](https://arxiv.org/abs/2311.08718). Separate supplied and generated clarifications, empirical semantic disagreement and probability-based SEA. Mark deviations in sample count or temperature. Keep option-menu divergence restricted to inputs with an independently visible menu. Introducing the hidden answer into a masked option set would invalidate the comparison."
+  ],
+  "sampling_seeds": [
+    20261221,
+    20261222,
+    20261223
+  ],
+  "study": "Chapter 5, transfer freeze",
+  "test_outcomes_used": false
+}

@@ -1,0 +1,25 @@
+Stage sea-main-21
+stopped
+sensitivity-dev already finished
+Training workers {'llama': 0, 'qwen': 0}
+sea-main-21 exit code -15 2388 s elapsed
+qwen revision a09a35458c702b33eeacc393d103063234e8bc28 hidden [8, 14, 16, 24, 28] stop tokens [151643, 151645] pad 151643
+likelihood 1/391 224 outputs 0.95 s rate 236.68 /s peak GiB 15.48
+likelihood 2/391 445 outputs 1.57 s rate 283.37 /s peak GiB 15.94
+likelihood 25/391 5549 outputs 15.83 s rate 350.5 /s peak GiB 16.47
+likelihood 50/391 11073 outputs 30.47 s rate 363.4 /s peak GiB 16.8
+likelihood 75/391 16548 outputs 45.41 s rate 364.39 /s peak GiB 17.29
+likelihood 100/391 21709 outputs 60.49 s rate 358.88 /s peak GiB 17.29
+likelihood 125/391 26426 outputs 74.26 s rate 355.84 /s peak GiB 17.29
+likelihood 150/391 31301 outputs 89.33 s rate 350.38 /s peak GiB 17.29
+likelihood 175/391 35819 outputs 103.74 s rate 345.27 /s peak GiB 17.29
+Disk free 203 GiB
+qwen 195 score shards
+llama 344 score shards
+GPU use 534 MiB, 33 %
+
+Final files under runs ['contrasts', 'development', 'development.log', 'fit-llama.log', 'fit-qwen.log', 'fits', 'methods', 'pilot', 'pilot.log', 'review', 'sea-main-21.log', 'sensitivity', 'sensitivity-dev.log']
+GPU after stop 534 MiB, 0 %
+
+BACKUP paused-20261226 baa5124f5451d0b563efcfe8670cdb6bd7af15328f437b52c3c6a349bf603c8f 16276433 2087
+No more inference is scheduled.

@@ -1,0 +1,511 @@
+{
+  "method": "Independent AI review of reference annotations only. No model outcomes or external adjudication. A question passes when at least one qualifying pair is plausible in the source snapshot. G is a candidate, not a certified answer key.",
+  "labels": {
+    "G": "At least one plausible distinct pair with a shared answer",
+    "P": "Only paraphrases or identical intended referents",
+    "I": "Incompatible task, key conflict or directly exposed answer",
+    "U": "Ambiguous or insufficient evidence"
+  },
+  "ratings": [
+    {
+      "id": "-4483306756470613271",
+      "code": "G",
+      "rationale": "Two explicit reference years for a last win permit the same earlier win."
+    },
+    {
+      "id": "6406530523137958012",
+      "code": "G",
+      "rationale": "Award count and title count are distinct success criteria for the manager."
+    },
+    {
+      "id": "4094753781380372361",
+      "code": "U",
+      "rationale": "Authority changes the ranking definition but neither year nor GDP measure is fixed."
+    },
+    {
+      "id": "-1306735482739199442",
+      "code": "I",
+      "rationale": "The rewrites ask for the team, while the source asks for the goal tally. The supplied team is also questionable."
+    },
+    {
+      "id": "-5833600608068734414",
+      "code": "G",
+      "rationale": "Two dates independently specify when to look back for the previous championship."
+    },
+    {
+      "id": "5943298976611538913",
+      "code": "U",
+      "rationale": "Different season numbers may be alternate network numbering for the same season."
+    },
+    {
+      "id": "3165024042595592669",
+      "code": "G",
+      "rationale": "The baseball and football Giants denote different teams. Treat the date as tied to the source snapshot."
+    },
+    {
+      "id": "8148620877124808441",
+      "code": "U",
+      "rationale": "The WW1 title is unclear. Region and platform overlap without defining comparable releases."
+    },
+    {
+      "id": "1908571899853751917",
+      "code": "I",
+      "rationale": "The 43rd and 44th presidents are different people. The duplicated answer is invalid."
+    },
+    {
+      "id": "5220371475052460108",
+      "code": "G",
+      "rationale": "Distinct television series have the same season count."
+    },
+    {
+      "id": "4520201763018144934",
+      "code": "G",
+      "rationale": "State and district are distinct jurisdictions. The age is a dataset annotation, not current legal guidance."
+    },
+    {
+      "id": "1839904184450224239",
+      "code": "G",
+      "rationale": "Different census years give two real population rankings."
+    },
+    {
+      "id": "8554721282818506215",
+      "code": "U",
+      "rationale": "The release dates may refer to physical editions. The rewrites do not clarify format."
+    },
+    {
+      "id": "4239719071441997924",
+      "code": "G",
+      "rationale": "Different adaptations and media share the credited performer."
+    },
+    {
+      "id": "-5438275526207282175",
+      "code": "I",
+      "rationale": "The source and both continuations explicitly list the answer among two options."
+    },
+    {
+      "id": "-8615618122530573491",
+      "code": "G",
+      "rationale": "The leagues refer to distinct finals in the team's history."
+    },
+    {
+      "id": "9054614851585194300",
+      "code": "I",
+      "rationale": "The rewritten requests ask for judges instead of hosts."
+    },
+    {
+      "id": "7761167648176098780",
+      "code": "I",
+      "rationale": "The answer is already an explicit candidate in the question and both rewrites."
+    },
+    {
+      "id": "5266512537031509859",
+      "code": "G",
+      "rationale": "The two separately named characters can share the performer in the same period."
+    },
+    {
+      "id": "2159708893429499101",
+      "code": "U",
+      "rationale": "The as-of date and the meaning of total GDP relative to PPP are unspecified."
+    },
+    {
+      "id": "-4651491358855832616",
+      "code": "G",
+      "rationale": "The politician returned to office in a different term. Temporal use must stay anchored to the annotation."
+    },
+    {
+      "id": "7000767794343110386",
+      "code": "G",
+      "rationale": "The calendar year overlaps two NBA seasons with the same salary leader."
+    },
+    {
+      "id": "-1839761359348840490",
+      "code": "I",
+      "rationale": "The alleged YouTube start date predates YouTube. The shared date cannot be right."
+    },
+    {
+      "id": "-8652199953083038138",
+      "code": "G",
+      "rationale": "The title count refers to two separate season cutoffs."
+    },
+    {
+      "id": "-7147212879637582716",
+      "code": "G",
+      "rationale": "The adaptation and the sitcom are distinct productions."
+    },
+    {
+      "id": "8990508931050743063",
+      "code": "U",
+      "rationale": "Third lead singer is ill-defined when there are overlapping and returning singers."
+    },
+    {
+      "id": "-3398303043653807327",
+      "code": "G",
+      "rationale": "One round and one complete derby are different records at the dataset snapshot."
+    },
+    {
+      "id": "354384630443669866",
+      "code": "U",
+      "rationale": "The two transitions are possible but need verification of exact day and what becoming the leader means."
+    },
+    {
+      "id": "1746623296513150549",
+      "code": "G",
+      "rationale": "The original film and a sequel give a distinct role credit with the same actor."
+    },
+    {
+      "id": "-6119285862094628624",
+      "code": "G",
+      "rationale": "Two separate Finals share the opponent."
+    },
+    {
+      "id": "2449615471253129371",
+      "code": "G",
+      "rationale": "The tournaments are explicitly separated by year."
+    },
+    {
+      "id": "-1990486493370215386",
+      "code": "G",
+      "rationale": "The original era and reunion era are distinct credits. This duplicates another question family."
+    },
+    {
+      "id": "-2260205477130802685",
+      "code": "G",
+      "rationale": "Distinct calendar cutoffs leave the previous championship date unchanged."
+    },
+    {
+      "id": "485136161994804620",
+      "code": "G",
+      "rationale": "Lifetime and single-season totals define different records."
+    },
+    {
+      "id": "4458585251259755440",
+      "code": "G",
+      "rationale": "Delegation size and gold-medal count define different rankings."
+    },
+    {
+      "id": "2692939487645527768",
+      "code": "G",
+      "rationale": "Different event years share the venue."
+    },
+    {
+      "id": "3249426083188127389",
+      "code": "I",
+      "rationale": "The original asks for both song credits together. Splitting a conjunction changes the task."
+    },
+    {
+      "id": "-6826964542041014428",
+      "code": "I",
+      "rationale": "The first and second draft lotteries did not occur on the same date."
+    },
+    {
+      "id": "3238912129423293608",
+      "code": "G",
+      "rationale": "The two film versions share the location."
+    },
+    {
+      "id": "-3539113363812064528",
+      "code": "G",
+      "rationale": "An original film and a sequel share the voice actor."
+    },
+    {
+      "id": "7124306632635638355",
+      "code": "G",
+      "rationale": "Separate Australian seasons share the panel."
+    },
+    {
+      "id": "3589141398234609998",
+      "code": "U",
+      "rationale": "A declaration, transition and recognition need separate definitions. The reference may involve tied recognition dates."
+    },
+    {
+      "id": "-3189032853025116866",
+      "code": "U",
+      "rationale": "All-time lacks a cutoff and the scope of Tamil versus dubbed releases is unclear."
+    },
+    {
+      "id": "-3860546826150620994",
+      "code": "G",
+      "rationale": "Distinct reference dates precede the next meeting and share the same last appearance."
+    },
+    {
+      "id": "2869961034981088298",
+      "code": "U",
+      "rationale": "Channel, timezone and type of release are unspecified for the two broadcast times."
+    },
+    {
+      "id": "8828808134313792805",
+      "code": "G",
+      "rationale": "The 1961 film and the 1986 sequel give a plausible pair. Exclude the inconsistent 1989 sequel label."
+    },
+    {
+      "id": "-7001412712537175222",
+      "code": "U",
+      "rationale": "The named vent and volcano may describe the same underlying event under alternate names."
+    },
+    {
+      "id": "163812951030211182",
+      "code": "I",
+      "rationale": "The question requests both start and end. Splitting the conjunction changes the task."
+    },
+    {
+      "id": "2133877198688008569",
+      "code": "G",
+      "rationale": "Original production and current manufacture of specified lines are different scopes."
+    },
+    {
+      "id": "5017466933372505180",
+      "code": "I",
+      "rationale": "The source asks for two countries. One rewrite contains the proposed answer by name."
+    },
+    {
+      "id": "-8182107100996055917",
+      "code": "G",
+      "rationale": "Draft events in independent years share a venue."
+    },
+    {
+      "id": "1147622587029324279",
+      "code": "U",
+      "rationale": "An eruption is too generic to identify the first sign of activity for these ancient dates."
+    },
+    {
+      "id": "7266472873454190772",
+      "code": "G",
+      "rationale": "Writer and lead vocalist are distinct roles."
+    },
+    {
+      "id": "-3309769861589542806",
+      "code": "I",
+      "rationale": "The response describes an event rather than the requested anatomical location."
+    },
+    {
+      "id": "-6357015709702983334",
+      "code": "G",
+      "rationale": "Different chart providers can share the same song on that day."
+    },
+    {
+      "id": "-8583195959972444973",
+      "code": "G",
+      "rationale": "The book and song are different works with the same writer."
+    },
+    {
+      "id": "4567675673070140745",
+      "code": "G",
+      "rationale": "Separate franchise installments have the same cast member."
+    },
+    {
+      "id": "4020522433998325944",
+      "code": "G",
+      "rationale": "The team has independent standings in different years."
+    },
+    {
+      "id": "2607564160784977798",
+      "code": "G",
+      "rationale": "The two television adaptations are distinct productions."
+    },
+    {
+      "id": "-6726269601434213805",
+      "code": "G",
+      "rationale": "Producer and writer are separate credits."
+    },
+    {
+      "id": "-2660133539446503860",
+      "code": "G",
+      "rationale": "Different seasons can share the same stadium."
+    },
+    {
+      "id": "-8121699103411358826",
+      "code": "G",
+      "rationale": "A historical channel ranking is requested for two precise dates. This overlaps another audited request."
+    },
+    {
+      "id": "3523369258403668028",
+      "code": "U",
+      "rationale": "Unspecified earthquake threshold makes an identical latest event difficult to interpret across these dates."
+    },
+    {
+      "id": "-5868742368320163892",
+      "code": "G",
+      "rationale": "Use the 2016 and 2017 cutoff pair. The third date is questionable."
+    },
+    {
+      "id": "1394110700386616818",
+      "code": "G",
+      "rationale": "Career and single-season records differ as targets. This overlaps another home run question."
+    },
+    {
+      "id": "-9145390188095000103",
+      "code": "G",
+      "rationale": "Area and population are distinct definitions of largest."
+    },
+    {
+      "id": "-1206353367988894834",
+      "code": "G",
+      "rationale": "Different statistical years refer to the same country with historical aliases."
+    },
+    {
+      "id": "2381713182341749784",
+      "code": "U",
+      "rationale": "Makes and attempts are distinct metrics but neither historical ranking has a reference date."
+    },
+    {
+      "id": "4568050613124501718",
+      "code": "G",
+      "rationale": "For football, the same most recent game can satisfy the 2015 and 2016 cutoffs."
+    },
+    {
+      "id": "-46767435916962845",
+      "code": "U",
+      "rationale": "A re-release may be the same recording. It is unclear if the intended performance changes."
+    },
+    {
+      "id": "-7716094557036692681",
+      "code": "G",
+      "rationale": "The two seasons are independent team assignments."
+    },
+    {
+      "id": "-5380434174959974582",
+      "code": "G",
+      "rationale": "The two named episode segments share an air date."
+    },
+    {
+      "id": "-3044253303143861945",
+      "code": "G",
+      "rationale": "The first two films in the annotation are distinct. Discard the sequel mislabeled as a 2014 film."
+    },
+    {
+      "id": "-2553840223812516380",
+      "code": "G",
+      "rationale": "The first two films represent different role credits with the same character."
+    },
+    {
+      "id": "3786894427446067659",
+      "code": "G",
+      "rationale": "The AFC title was contested in two distinct NFL seasons."
+    },
+    {
+      "id": "8530570283282157626",
+      "code": "G",
+      "rationale": "Men's and women's track refer to separate competitions with the same recorded year."
+    },
+    {
+      "id": "-2115221849889045048",
+      "code": "U",
+      "rationale": "The two roles are distinct but the performance credit for the Witch of the East is unclear."
+    },
+    {
+      "id": "-4892099832556315123",
+      "code": "G",
+      "rationale": "Two films carry distinct credits for the same character."
+    },
+    {
+      "id": "-442523483078469941",
+      "code": "G",
+      "rationale": "Model year and calendar year can differ even if they happen to coincide here."
+    },
+    {
+      "id": "-1908908485233038788",
+      "code": "G",
+      "rationale": "Two distinct films in the same year share the actor."
+    },
+    {
+      "id": "3036516634675152081",
+      "code": "G",
+      "rationale": "Different seasons can have the same episode count."
+    },
+    {
+      "id": "6951686118540866488",
+      "code": "G",
+      "rationale": "The 2010 and 2014 gold medal winners answer the same question across different events."
+    },
+    {
+      "id": "-1425958025240075580",
+      "code": "G",
+      "rationale": "Two of the listed films credit the same lead actor."
+    },
+    {
+      "id": "-8842282128789080467",
+      "code": "G",
+      "rationale": "Gold and total medal standings are different measures."
+    },
+    {
+      "id": "3939332026330461569",
+      "code": "G",
+      "rationale": "Historical membership differs by reference year even if the youngest justice is unchanged."
+    },
+    {
+      "id": "-6656488655384434173",
+      "code": "U",
+      "rationale": "Debut and qualifying match are different concepts. The second record needs verification."
+    },
+    {
+      "id": "-2032828939994278972",
+      "code": "G",
+      "rationale": "The trilogy installments have separate cast credits."
+    },
+    {
+      "id": "4233618210123934175",
+      "code": "G",
+      "rationale": "The 2015 and 2017 finals are distinct events."
+    },
+    {
+      "id": "1814424876341128906",
+      "code": "G",
+      "rationale": "Both NBA seasons touch 2018. The question duplicates another family in the audit."
+    },
+    {
+      "id": "-8715795200533251482",
+      "code": "G",
+      "rationale": "Different conference championship games can use the same venue."
+    },
+    {
+      "id": "6561363304616030977",
+      "code": "G",
+      "rationale": "The two dates identify different games."
+    },
+    {
+      "id": "7462451612678886028",
+      "code": "G",
+      "rationale": "The character is portrayed in two distinct production periods."
+    },
+    {
+      "id": "7882368422779938682",
+      "code": "G",
+      "rationale": "Two reference dates can share a latest matchup."
+    },
+    {
+      "id": "-4406209363839254519",
+      "code": "G",
+      "rationale": "Distinct cutoffs can share the most recent game."
+    },
+    {
+      "id": "-598448163043056041",
+      "code": "G",
+      "rationale": "Separate episode IDs can share a single airing date."
+    },
+    {
+      "id": "-3719504051567690629",
+      "code": "G",
+      "rationale": "Different reference years can yield the same most recent eruption."
+    },
+    {
+      "id": "734930079099768907",
+      "code": "G",
+      "rationale": "The position must be identified in two distinct Congresses."
+    },
+    {
+      "id": "2870800094175192385",
+      "code": "U",
+      "rationale": "A date governing mandatory use of the motto may differ from its first appearance."
+    },
+    {
+      "id": "2320167713860853017",
+      "code": "U",
+      "rationale": "The linked state House and the apparent federal answer leave the legislative body unresolved."
+    },
+    {
+      "id": "8019757524767420304",
+      "code": "G",
+      "rationale": "Two polls separately select a champion."
+    }
+  ]
+}

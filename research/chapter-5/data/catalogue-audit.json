@@ -1,0 +1,116 @@
+{
+  "cases_sha256": "16b4b7c55e5b0b3164d0e7bd8db5f1c40ce3da06fae27f33d7a3ba99d6a46d9c",
+  "multiwoz_inventory": {
+    "candidate_dialogues": 135,
+    "candidate_properties": 232,
+    "candidate_triples": 146581,
+    "dialogues": 10437,
+    "different_answer": 36,
+    "distinct_constraint_queries": 36,
+    "distinct_venues": 108,
+    "excluded_ids": 144,
+    "excluded_transcript_duplicates": 6,
+    "families_by_domain": {
+      "hotel": 10,
+      "restaurant": 26
+    },
+    "families_by_original_split": {
+      "dev": 3,
+      "test": 6,
+      "train": 27
+    },
+    "families_by_property": {
+      "area": 16,
+      "food": 7,
+      "parking": 2,
+      "pricerange": 8,
+      "stars": 3
+    },
+    "feasible_venue_name_keys": 141,
+    "natural_private_replies": 0,
+    "previously_displayed_venues": 143,
+    "same_answer": 36,
+    "scripted_private_requests": 36,
+    "selected_families": 36,
+    "shared_binary_answers": {
+      "no": 1,
+      "yes": 1
+    },
+    "states": 72,
+    "strictly_unseen_venues": 0,
+    "unused_dialogues_with_three_or_more_matches": 265
+  },
+  "sgd_inventory": {
+    "calls_with_three_or_more_records": 5847,
+    "candidate_dialogues": 1013,
+    "candidate_properties": 1371,
+    "candidate_triples": 62124,
+    "clean_openings": 1407,
+    "conflicting_venue_property_triples_excluded": 557,
+    "dialogues": 22825,
+    "different_answer": 339,
+    "distinct_constraint_queries": 339,
+    "distinct_venues": 1017,
+    "families_by_domain": {
+      "hotel": 100,
+      "restaurant": 239
+    },
+    "families_by_original_split": {
+      "dev": 65,
+      "test": 69,
+      "train": 205
+    },
+    "families_by_property": {
+      "average_rating": 22,
+      "has_live_music": 10,
+      "has_seating_outdoors": 10,
+      "has_vegetarian_options": 26,
+      "pets_welcome": 12,
+      "price_range": 26,
+      "rating": 33,
+      "serves_alcohol": 134,
+      "smoking_allowed": 54,
+      "star_rating": 12
+    },
+    "feasible_venue_name_keys": 1632,
+    "name_keys_also_in_multiwoz": 3,
+    "natural_private_replies": 0,
+    "same_answer": 339,
+    "scripted_private_requests": 339,
+    "search_calls": 7100,
+    "selected_families": 339,
+    "shared_binary_answers": {
+      "no": 123,
+      "yes": 123
+    },
+    "similar_to_multiwoz_excluded": 5,
+    "states": 678,
+    "unique_name_keys": 3009
+  },
+  "source_audit": {
+    "historical_exclusions_fingerprint": "8437f9c6d3a7d815461f083c850754022c625e657e6257dda548555e49ae8959",
+    "previous_dialogue_ids_excluded": 144,
+    "previously_scored_hybrid_dialogues": 120,
+    "primary_label_source": "property in the pinned records, not present-day external truth",
+    "prior_shown_venues": {
+      "hotel": 33,
+      "restaurant": 110
+    },
+    "sgd_fingerprint": "f00563af07931b3db33d34d89932d9a15e43c17a74c9065986e69002c6dd63a8"
+  },
+  "sources": {
+    "multiwoz": {
+      "credit": "Budzianowski et al. (2018), Zang et al. (2020), MultiWOZ 2.2",
+      "license": "MIT",
+      "repository": "budzianowski/multiwoz",
+      "revision": "fe0c8e65cfcd8462bd33c86e35f21addc84ca82b"
+    },
+    "sgd": {
+      "credit": "Rastogi et al. (2020), Google, The Schema-Guided Dialogue Dataset",
+      "license": "CC-BY-SA-4.0",
+      "repository": "google-research-datasets/dstc8-schema-guided-dialogue",
+      "revision": "e852981ae34990f4358979625854259302feaa78"
+    }
+  },
+  "validated_families": 375
+}

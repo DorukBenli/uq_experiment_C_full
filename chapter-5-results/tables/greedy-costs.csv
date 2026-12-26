@@ -1,0 +1,3 @@
+cohort,reader,count,greedy_seconds,seconds,prefill,completion,capped,empty,policy_prefill,policy_completion,max_allocated_gib,shards,direct_prompts,greedy_prompts,single_prompts
+development,llama,39151,852.559091,1125.74549,6433993,200023,572,0,2611158,176472,19.4239755,409,5922,23688,9541
+development,qwen,39151,649.75367,888.479952,6150860,205880,136,0,2470116,182469,17.776844,409,5922,23688,9541

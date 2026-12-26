@@ -1,0 +1,16 @@
+[
+  {
+    "id": "B1",
+    "task_id": "H1",
+    "status": "historical_files_unavailable",
+    "evidence": "historical-audit.md",
+    "action": "Owner asked to continue without the original files. No claim about the original causes."
+  },
+  {
+    "id": "B2",
+    "task_id": "D4",
+    "status": "structural_shortfall",
+    "evidence": "data-audit.md",
+    "action": "Retain smaller source slices. No duplication to inflate family counts. Report conditional denominators and structural zeros."
+  }
+]

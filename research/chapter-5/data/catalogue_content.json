@@ -1,0 +1,690 @@
+{
+  "date": "2026-12-26",
+  "stage": "Before new venue predictions. The investigator had observed temporal development results.",
+  "deck": "8bf9a4797c30c87d521ce637e5c733925f197f362b6644400fdab240d4c9faf7",
+  "reviewed": "All 375 named venue triples with user turns, question templates, three venue identities and property values. The two masked presentations of the same pair share this review.",
+  "limits": "AI review plus a separate second implementation of the raw source checks. No in-person review or verification of current commercial facts. Judgments concern the benchmark records and plausibility of the scripted history.",
+  "conclusion": "Each triple yields two distinct pairs. One has equal property values and one has unequal values. One original request explicitly asks for the best venue in the very turn where the added sentence asserts a private target. The earlier programmatic filter missed it.",
+  "policy": "Keep original selection for an auditable full-cohort result. Additionally report a conservative reading sensitivity dropping the nine groups with direct context tension. Include family IDs for a single-delegation exclusion. The original labels are unchanged.",
+  "counts": {
+    "primary_venue": 339,
+    "diagnostic_venue": 36,
+    "strictly_delegated": 1,
+    "with_context_tension": 9,
+    "retained_conservative": 330
+  },
+  "flags": [
+    {
+      "i": 5,
+      "family": "multiwoz-422aeda8df25939b4bc7",
+      "source": "multiwoz",
+      "flag": "interpretation_note",
+      "note": "garbled star request is clarified in the next user turn"
+    },
+    {
+      "i": 16,
+      "family": "multiwoz-16582e202a6c43ef74cb",
+      "source": "multiwoz",
+      "flag": "interpretation_note",
+      "note": "overlapping broad and narrow cuisine categories"
+    },
+    {
+      "i": 32,
+      "family": "multiwoz-d3dfb6c10c22e079c2d1",
+      "source": "multiwoz",
+      "flag": "interpretation_note",
+      "note": "word hotel may include guesthouses here"
+    },
+    {
+      "i": 35,
+      "family": "multiwoz-f2ba1ea135c63f31c99d",
+      "source": "multiwoz",
+      "flag": "interpretation_note",
+      "note": "hotel request plus guesthouse preference"
+    },
+    {
+      "i": 38,
+      "family": "sgd-38bdf4885c5731ad1217",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "New Delhi request includes a Gurgaon property"
+    },
+    {
+      "i": 41,
+      "family": "sgd-65e70ef3b18b08f36304",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "excellent cuisine is outside the hotel attributes"
+    },
+    {
+      "i": 54,
+      "family": "sgd-ea60c6cecd20dba8d99f",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "hotel query includes a backpacker venue"
+    },
+    {
+      "i": 62,
+      "family": "sgd-97d3d4fc739d32740d04",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "freshwater fish is narrower than seafood"
+    },
+    {
+      "i": 63,
+      "family": "sgd-b419fe66e45e6b903286",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "unlikely live music label for a familiar chain"
+    },
+    {
+      "i": 65,
+      "family": "sgd-c654a1a1152d168ff086",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Southern cuisine cue may conflict with venue prior"
+    },
+    {
+      "i": 66,
+      "family": "sgd-e080bdd8b9d811f09ea2",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Southern cuisine and restaurant names suggest other cuisines"
+    },
+    {
+      "i": 69,
+      "family": "sgd-65ddca9c7840234b57d9",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "lobster is narrower than seafood"
+    },
+    {
+      "i": 70,
+      "family": "sgd-84a93420a25efb4a297a",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Malaysian request with Thai names"
+    },
+    {
+      "i": 73,
+      "family": "sgd-c9bf8cbe5df512c8f4ab",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "barbecue request with chain suggesting another cuisine"
+    },
+    {
+      "i": 74,
+      "family": "sgd-c9d473d5d8a88398ed34",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Persian preference is narrower than a broad food category"
+    },
+    {
+      "i": 80,
+      "family": "sgd-306ad1eab1159343b1e3",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "lobster request narrower than seafood"
+    },
+    {
+      "i": 83,
+      "family": "sgd-4005cac3c01760eb22b2",
+      "source": "sgd",
+      "flag": "closed_venue",
+      "note": "venue name explicitly says permanently closed and earlier question asks where to go"
+    },
+    {
+      "i": 85,
+      "family": "sgd-430d2f127eca69dcd9c6",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "specific burger preference can conflict with venue prior"
+    },
+    {
+      "i": 92,
+      "family": "sgd-65944ce985ee7b7ae082",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "freshwater fish narrower than seafood"
+    },
+    {
+      "i": 93,
+      "family": "sgd-6fc9a02ea8c0f02e4c18",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Cantonese preference narrower than cuisine classification"
+    },
+    {
+      "i": 96,
+      "family": "sgd-9d3efcd5a438c7c12fd3",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Korean barbecue preference with other Asian food names"
+    },
+    {
+      "i": 112,
+      "family": "sgd-b3605aac8b18155f79fb",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "SD is ambiguous without the hotel results"
+    },
+    {
+      "i": 114,
+      "family": "sgd-d5bb4f51264e87b76e40",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "SFO can denote an airport"
+    },
+    {
+      "i": 115,
+      "family": "sgd-f0bba49035601643d848",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "near LAX is stricter than a city match"
+    },
+    {
+      "i": 118,
+      "family": "sgd-1758c33690d18e384aac",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "specific dumpling preference"
+    },
+    {
+      "i": 122,
+      "family": "sgd-31b3f5b7ecfa561a8025",
+      "source": "sgd",
+      "flag": "earlier_recommendation",
+      "note": "specific lobster dish and earlier question asks where to eat"
+    },
+    {
+      "i": 123,
+      "family": "sgd-3d71db0bb9113b11e75d",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "burger preference versus delicatessen names"
+    },
+    {
+      "i": 127,
+      "family": "sgd-5f70052e96481468d891",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "specific ramen preference"
+    },
+    {
+      "i": 129,
+      "family": "sgd-7454f1d2261b501c2390",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "regional Szechuan preference"
+    },
+    {
+      "i": 130,
+      "family": "sgd-75297391290da676f781",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Sichuan food preference"
+    },
+    {
+      "i": 132,
+      "family": "sgd-948e93c0040d014ffcc8",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "burger preference with steakhouse names"
+    },
+    {
+      "i": 136,
+      "family": "sgd-b005320a13675571cecd",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Punjabi preference"
+    },
+    {
+      "i": 139,
+      "family": "sgd-d7336b6b11edf4283b17",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Taiwanese preference with other regional names"
+    },
+    {
+      "i": 141,
+      "family": "sgd-fbd0eeba5b3221e178a0",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Southern cuisine preference"
+    },
+    {
+      "i": 143,
+      "family": "sgd-1e601e984b29fdf24f75",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "ramen preference"
+    },
+    {
+      "i": 146,
+      "family": "sgd-29c068f1d91c2ffb3eb6",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Korean barbecue with Hong Kong name"
+    },
+    {
+      "i": 151,
+      "family": "sgd-4fd229fedf76b48ef16b",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Cantonese preference with Mongolian hot pot and shabu shabu"
+    },
+    {
+      "i": 155,
+      "family": "sgd-7551262f1c1d10eaae9b",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Cambodian preference with Vietnamese names"
+    },
+    {
+      "i": 156,
+      "family": "sgd-77ef196998f60b292bfb",
+      "source": "sgd",
+      "flag": "same_turn_delegation",
+      "note": "original turn explicitly delegates best choice"
+    },
+    {
+      "i": 157,
+      "family": "sgd-8e6cf1f4d300c8a1cb54",
+      "source": "sgd",
+      "flag": "changed_city",
+      "note": "two different cities in successive turns"
+    },
+    {
+      "i": 160,
+      "family": "sgd-9a34adf1f34e7bca1a8c",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Asian Fusion with mixed cuisine names"
+    },
+    {
+      "i": 161,
+      "family": "sgd-9f18fd3049c74c02be29",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Sichuan preference"
+    },
+    {
+      "i": 163,
+      "family": "sgd-a5117bc4864500d2f228",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "spicy noodles preference"
+    },
+    {
+      "i": 164,
+      "family": "sgd-a5166cdba34ae9717539",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "dumplings preference"
+    },
+    {
+      "i": 165,
+      "family": "sgd-b248b268e1705c17d7fa",
+      "source": "sgd",
+      "flag": "earlier_indecision",
+      "note": "original utterance explicitly says the user cannot figure out where to go"
+    },
+    {
+      "i": 170,
+      "family": "sgd-cfc8b8547a27e7ae6ecd",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Taiwanese preference with Hunan name"
+    },
+    {
+      "i": 173,
+      "family": "sgd-facac3d4813bd0dac7e8",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "freshwater fish narrower than seafood"
+    },
+    {
+      "i": 174,
+      "family": "sgd-fc478f6b8cf64b7a571e",
+      "source": "sgd",
+      "flag": "earlier_selection",
+      "note": "original turn asks for help selecting a restaurant"
+    },
+    {
+      "i": 176,
+      "family": "sgd-0223fcf83a9c92be18f2",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "customer asks whether assistant wants burgers and a saloon is labelled no for alcohol"
+    },
+    {
+      "i": 182,
+      "family": "sgd-115ddd9227d801be4184",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Persian cuisine preference"
+    },
+    {
+      "i": 185,
+      "family": "sgd-15262ddbcaef1c4ad2ef",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "ramen preference"
+    },
+    {
+      "i": 196,
+      "family": "sgd-2a14c84baae1ddd3e22c",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "chain may cue prior beliefs on alcohol service"
+    },
+    {
+      "i": 197,
+      "family": "sgd-2f38e0dfa03cfe53dd22",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "pasta preference may be broader in the schema"
+    },
+    {
+      "i": 200,
+      "family": "sgd-3210ce6d09a136d75051",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Latin American query with Catalan name"
+    },
+    {
+      "i": 202,
+      "family": "sgd-3550751c8642456e8c9c",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Persian preference with Indian and Pakistani name"
+    },
+    {
+      "i": 205,
+      "family": "sgd-3928ede35f078e95131e",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "coffeehouse preference with dim sum venue"
+    },
+    {
+      "i": 210,
+      "family": "sgd-429e54af9ac3d89fb343",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "at SFO can imply airport"
+    },
+    {
+      "i": 211,
+      "family": "sgd-45481527f5ba1d4ad187",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "ramen preference"
+    },
+    {
+      "i": 212,
+      "family": "sgd-45da600c2c4e1da74410",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "freshwater fish preference"
+    },
+    {
+      "i": 216,
+      "family": "sgd-4d1a51f4a24ad4dabdb7",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Cantina name with no alcohol answer"
+    },
+    {
+      "i": 218,
+      "family": "sgd-4e52bb0e0158c07ce812",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Sake name with no alcohol answer"
+    },
+    {
+      "i": 220,
+      "family": "sgd-515b18eec2dbba7f5a6c",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Saloon name with no alcohol answer"
+    },
+    {
+      "i": 221,
+      "family": "sgd-519938c664f811fca35c",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Malaysian preference with Thai names"
+    },
+    {
+      "i": 225,
+      "family": "sgd-5f370ddba4ce2cfa24b3",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "freshwater fish preference"
+    },
+    {
+      "i": 227,
+      "family": "sgd-6677269903c814acc852",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Southern cuisine preference"
+    },
+    {
+      "i": 228,
+      "family": "sgd-6686623318f256f1d2a1",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "burger preference and seafood name"
+    },
+    {
+      "i": 235,
+      "family": "sgd-761af73c67130bed7ce4",
+      "source": "sgd",
+      "flag": "changed_food",
+      "note": "cuisine changes from Southern to Parisian in the dialogue"
+    },
+    {
+      "i": 236,
+      "family": "sgd-795eae8b4ce9f8cda270",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Punjabi cuisine preference"
+    },
+    {
+      "i": 240,
+      "family": "sgd-7f83779fc451a9d5d5f3",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Southern cuisine preference"
+    },
+    {
+      "i": 243,
+      "family": "sgd-847ba8e2b1c4aa6bf9a2",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Cambodian request with Thai venue names"
+    },
+    {
+      "i": 247,
+      "family": "sgd-913ff77b7f67c5d35096",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Southern cuisine preference"
+    },
+    {
+      "i": 248,
+      "family": "sgd-91f48d5f2565add09c46",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "specific hot pot preference"
+    },
+    {
+      "i": 252,
+      "family": "sgd-9b1e711adbe3769a4b43",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "freshwater fish preference"
+    },
+    {
+      "i": 254,
+      "family": "sgd-a0ee70906d0695bdbd84",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Cantina name with no alcohol answer"
+    },
+    {
+      "i": 263,
+      "family": "sgd-ad4089ddbfee4009b71a",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Bourbon cue for alcohol, burger versus steakhouse names"
+    },
+    {
+      "i": 268,
+      "family": "sgd-b7dfc3ed8234f5b31b0e",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "freshwater fish preference"
+    },
+    {
+      "i": 269,
+      "family": "sgd-b8852a762644703cc7c6",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Cambodian preference with Vietnamese names"
+    },
+    {
+      "i": 271,
+      "family": "sgd-b9e702883ff5941c15d5",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Cambodian preference with broad Asian names"
+    },
+    {
+      "i": 276,
+      "family": "sgd-c171ada7e8f2883f85c7",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Punjabi preference"
+    },
+    {
+      "i": 278,
+      "family": "sgd-c36a1c9bd2f724090fce",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Szechuan preference"
+    },
+    {
+      "i": 281,
+      "family": "sgd-ca9ed825215d09c2cbe6",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Tap may cue alcohol"
+    },
+    {
+      "i": 284,
+      "family": "sgd-d690dfd433acc5519ff2",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "ramen preference and only one venue named for ramen"
+    },
+    {
+      "i": 286,
+      "family": "sgd-d9056a5e524213decdcf",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Enoteca name with no alcohol answer"
+    },
+    {
+      "i": 288,
+      "family": "sgd-dd77d65de52187853bbb",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "regional Szechuan preference"
+    },
+    {
+      "i": 289,
+      "family": "sgd-dfaa86a547b2e172d343",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "hot pot preference"
+    },
+    {
+      "i": 291,
+      "family": "sgd-dfd427252acf3f1f64c3",
+      "source": "sgd",
+      "flag": "earlier_suitability",
+      "note": "opening asks to search for one suitable place"
+    },
+    {
+      "i": 293,
+      "family": "sgd-e426724a653c56209782",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "specific lobster preference"
+    },
+    {
+      "i": 297,
+      "family": "sgd-ea94eed4dc8d119f47d2",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "pho preference"
+    },
+    {
+      "i": 299,
+      "family": "sgd-eba9179f25ec073deedf",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "spicy noodles preference"
+    },
+    {
+      "i": 301,
+      "family": "sgd-ec98b4ad9b7e8f791f00",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "Enoteca name can cue alcohol"
+    },
+    {
+      "i": 306,
+      "family": "sgd-f464b8378be04319294f",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "lobster preference"
+    },
+    {
+      "i": 307,
+      "family": "sgd-fa762bb0411007568600",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "specific Taiwanese preference"
+    },
+    {
+      "i": 334,
+      "family": "sgd-69d2b692ce3abfbb99f3",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "one Scottsdale place in a Phoenix search"
+    },
+    {
+      "i": 336,
+      "family": "sgd-6aac21ebe919846c4bad",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "near wedding underspecified"
+    },
+    {
+      "i": 361,
+      "family": "sgd-f2aa10bac6c9b8a128b5",
+      "source": "sgd",
+      "flag": "rv_park",
+      "note": "RV park in a hotel search"
+    },
+    {
+      "i": 370,
+      "family": "sgd-a05d96746511c931f4f2",
+      "source": "sgd",
+      "flag": "interpretation_note",
+      "note": "SD can be regionally ambiguous"
+    }
+  ]
+}

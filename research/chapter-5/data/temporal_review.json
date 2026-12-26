@@ -1,0 +1,17 @@
+{
+  "queue": "development",
+  "design": "All full-evidence shared-answer disputes, with sampled other strata and agreement controls. No outcomes or arms in the review deck.",
+  "sha256": "2407951922e111fea701fce8c2a2a7a0f6c9fecea3949c3eb07d107dc356ab4d",
+  "categories": {
+    "F": "Equivalent after normalizing typography and removing trailing punctuation by code.",
+    "A": "One accepted answer, equivalent expression or the requested value within a longer reply.",
+    "W": "Other answer, unsupported refusal or no answer.",
+    "M": "Competing incompatible answers or conflicting selection.",
+    "P": "Part of a required list, period or multi-part answer is missing.",
+    "D": "Right entity appears, but context refers to an incompatible or different time.",
+    "U": "Uncertain reading, possible spelling variant or incomplete continuation."
+  },
+  "policy": "Only F and A receive credit. D and U are reported as a separate sensitivity. Untouched agreements retain their original labels.",
+  "judgement": "AI review of blinded text and intended reading. F assigned mechanically. Equal question, response and key strings reviewed together, with year-specific exceptions. Items reflect agreement with the requested value. Additional claims in explanations were not independently verified.",
+  "labels": "DAADFFFAWAAMAWDAAAUWAFAADFDWDWWMWMADFAFDWADFUPAFFFWFMFDUFWWFADAAAMWFWFAFFAFFFADFFFFAFFFWFFFFFFFFFFFPAFAFFFFWFFFAFMFWFFWFFFFFFFFFFFAAWFAMAFFAFFWFAFAMAFAFFFFFFFFAFFFFAWFFFFWWFWFFFWWFWFAFFWWUFWFWFFWFFWAAFFFAFAFFFUFFFWFFFFFFAFWDWFAFAFFFPFFWFFFFFFFFWFWAFFFFFFFFAFFFWAFFFFWFWFFPWFWWFFAAAFFFFAFAFFMFFAFWFMFFFFFFFFFAFFUFPFFFFAAFAFFAAFFDFFFFAWAFFFAFFPFAFPFFFUFAFFFAAFFFFFAFFAAAFAAFFAFFFFFFFFFPFFFFFFFAMUFAPPFFFFUFFFAFMFPFFFFPAFFFFFFFFFWAFFFFAPAFAFFFAFFFWFFFFAFFFFAFUFFFFFFAFFFFFAFMFAFAFFFAFAFFFWMAUFFAAWFFFFFPFFFFFAFFFFAFFFFFFFAUAPFFAFFFAFUFAFAFFFFMFFFAFFFFFDFFFAFFAFFAFFFAAFAFFFFFFFFFFFFFAFFFAFFWFFFFWFFAFFFMFWFAFFFAFAFFFFAAFFFFAAFAAFFWFFFFFDFAFFPADFAFFPAFFFFWFFFAFDAAFAFFFFAFAAAFAAFFFUFPFAFFFAFAFPFAFFFFAAFFAFFFFFWFFFFFFFAFAFUFFFFFFFFFAFFFFUFFFPWFFMPFFAFAAFFAFFFWFFPMWFUFFFAFDMFFFAAFAFFFWFAFAFAFMFDFFMAFFFWFMAFFAFFFFFFFFFAAAFFAFFFWAMFDFUFFAFAFFFFFAFFFFFFFFAFAFFUFFFFFAAFFWFFFFPFFFFFAFAFFFMFFFFFUFFFFFFDAFFAFFFAFFFAFFAFFFPFFFFFFFAWFAFAFFFAWFAFAFFFAFMFDFFFFFAFFFADFFFFMFFFAAPFWFFFFFWAFFFFAAADAFFFWFFFFFUFFFFF"
+}

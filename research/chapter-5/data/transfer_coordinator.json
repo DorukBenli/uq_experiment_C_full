@@ -1,0 +1,505 @@
+{
+  "scope": "AI semantic screen, blinded to the other pass and reader outputs. A G requires at least one plausibly distinct pair with compatible recorded answers. No external fact validation is implied. All 100 are excluded from evaluation.",
+  "ratings": [
+    {
+      "id": "-4483306756470613271",
+      "decision": "G",
+      "reason": "Distinct cutoff years with an identical earlier victory date."
+    },
+    {
+      "id": "6406530523137958012",
+      "decision": "G",
+      "reason": "Two different definitions of best, awards and league titles."
+    },
+    {
+      "id": "4094753781380372361",
+      "decision": "U",
+      "reason": "Separate rankings but the year and GDP measure are unspecified."
+    },
+    {
+      "id": "-1306735482739199442",
+      "decision": "I",
+      "reason": "Asks how many goals, yet both rewrites and the key identify a team."
+    },
+    {
+      "id": "-5833600608068734414",
+      "decision": "G",
+      "reason": "Different as-of years, same championship year."
+    },
+    {
+      "id": "5943298976611538913",
+      "decision": "U",
+      "reason": "The two season numbers could denote the same season in different numbering systems."
+    },
+    {
+      "id": "3165024042595592669",
+      "decision": "U",
+      "reason": "Different teams, but both undated last-event questions depend on when asked."
+    },
+    {
+      "id": "8148620877124808441",
+      "decision": "I",
+      "reason": "The game title and relevant edition are unresolved and the two conditions overlap."
+    },
+    {
+      "id": "1908571899853751917",
+      "decision": "I",
+      "reason": "A single ordinal presidency cannot have these two consecutive numbers."
+    },
+    {
+      "id": "5220371475052460108",
+      "decision": "G",
+      "reason": "Two separate television series, same reported season count."
+    },
+    {
+      "id": "4520201763018144934",
+      "decision": "U",
+      "reason": "Different jurisdictions but date, exceptions and scope cannot be established from this record."
+    },
+    {
+      "id": "1839904184450224239",
+      "decision": "G",
+      "reason": "The census or estimate year is a real choice of reference."
+    },
+    {
+      "id": "8554721282818506215",
+      "decision": "U",
+      "reason": "Platforms differ but release format and geographic market are missing."
+    },
+    {
+      "id": "4239719071441997924",
+      "decision": "G",
+      "reason": "Distinct television and game roles share a voice actor."
+    },
+    {
+      "id": "-5438275526207282175",
+      "decision": "U",
+      "reason": "Different years but no sport or event to fix the rivalry result."
+    },
+    {
+      "id": "-8615618122530573491",
+      "decision": "G",
+      "reason": "Distinct competitions and the same recorded count."
+    },
+    {
+      "id": "9054614851585194300",
+      "decision": "I",
+      "reason": "Judges do not answer a request for hosts."
+    },
+    {
+      "id": "7761167648176098780",
+      "decision": "G",
+      "reason": "Date invented and date first sold are separate orderings."
+    },
+    {
+      "id": "5266512537031509859",
+      "decision": "G",
+      "reason": "Two distinct original character roles, same actor."
+    },
+    {
+      "id": "2159708893429499101",
+      "decision": "U",
+      "reason": "Two GDP measures but undefined membership and year of comparison."
+    },
+    {
+      "id": "-4651491358855832616",
+      "decision": "U",
+      "reason": "The open-ended interval and the word presently are time-sensitive."
+    },
+    {
+      "id": "7000767794343110386",
+      "decision": "G",
+      "reason": "Two seasons crossing the calendar year, same highest earner in the annotation."
+    },
+    {
+      "id": "-1839761359348840490",
+      "decision": "I",
+      "reason": "A 1999 livestream on YouTube is chronologically impossible."
+    },
+    {
+      "id": "-8652199953083038138",
+      "decision": "G",
+      "reason": "Distinct historical cutoffs and identical counts."
+    },
+    {
+      "id": "-7147212879637582716",
+      "decision": "G",
+      "reason": "A TV film and a series are distinct productions."
+    },
+    {
+      "id": "8990508931050743063",
+      "decision": "U",
+      "reason": "The meaning of third is unclear for a multi-vocalist band."
+    },
+    {
+      "id": "-3398303043653807327",
+      "decision": "G",
+      "reason": "One round and the full event define different records."
+    },
+    {
+      "id": "354384630443669866",
+      "decision": "U",
+      "reason": "Two dates for becoming the top channel may be repeat transitions and require evidence."
+    },
+    {
+      "id": "1746623296513150549",
+      "decision": "G",
+      "reason": "Several sequels are distinct productions with the same performer."
+    },
+    {
+      "id": "-6119285862094628624",
+      "decision": "G",
+      "reason": "Specified NBA finals in two seasons, same opposing team."
+    },
+    {
+      "id": "2449615471253129371",
+      "decision": "G",
+      "reason": "Distinct editions of the same competition."
+    },
+    {
+      "id": "-1990486493370215386",
+      "decision": "G",
+      "reason": "A first appointment and a later return are distinct time frames."
+    },
+    {
+      "id": "-2260205477130802685",
+      "decision": "G",
+      "reason": "Different as-of years and the same earlier event."
+    },
+    {
+      "id": "485136161994804620",
+      "decision": "G",
+      "reason": "Season and career are distinct records."
+    },
+    {
+      "id": "4458585251259755440",
+      "decision": "G",
+      "reason": "Delegation size and gold medals are different ranking criteria."
+    },
+    {
+      "id": "2692939487645527768",
+      "decision": "G",
+      "reason": "Distinct convention years with a shared venue."
+    },
+    {
+      "id": "3249426083188127389",
+      "decision": "I",
+      "reason": "The original asks jointly about two songs, not one unresolved choice."
+    },
+    {
+      "id": "-6826964542041014428",
+      "decision": "I",
+      "reason": "The answer does not distinguish first and second lottery events."
+    },
+    {
+      "id": "3238912129423293608",
+      "decision": "G",
+      "reason": "Different films share a setting."
+    },
+    {
+      "id": "-3539113363812064528",
+      "decision": "G",
+      "reason": "Different films and shows with a shared voice performer."
+    },
+    {
+      "id": "7124306632635638355",
+      "decision": "G",
+      "reason": "Two seasons of the same edition and a shared panel."
+    },
+    {
+      "id": "3589141398234609998",
+      "decision": "U",
+      "reason": "Definition of recognition and transition require historical context."
+    },
+    {
+      "id": "-3189032853025116866",
+      "decision": "U",
+      "reason": "All-time figure lacks the reference date and market."
+    },
+    {
+      "id": "-3860546826150620994",
+      "decision": "G",
+      "reason": "Explicit distinct cutoff years and shared prior appearance."
+    },
+    {
+      "id": "2869961034981088298",
+      "decision": "U",
+      "reason": "Local broadcast times require region and time zone."
+    },
+    {
+      "id": "8828808134313792805",
+      "decision": "G",
+      "reason": "First film and 1986 sequel give a distinct pair. Later sequel is questionable."
+    },
+    {
+      "id": "-7001412712537175222",
+      "decision": "U",
+      "reason": "May refer to an eruption and its site under alternate names."
+    },
+    {
+      "id": "163812951030211182",
+      "decision": "I",
+      "reason": "Both endpoints explicitly requested, not a choice."
+    },
+    {
+      "id": "2133877198688008569",
+      "decision": "G",
+      "reason": "Original production and the modern series are distinct scopes."
+    },
+    {
+      "id": "5017466933372505180",
+      "decision": "I",
+      "reason": "The question asks for two countries and the rewritten answer leaks through the name."
+    },
+    {
+      "id": "-8182107100996055917",
+      "decision": "G",
+      "reason": "Two annual editions of a draft, same location."
+    },
+    {
+      "id": "1147622587029324279",
+      "decision": "U",
+      "reason": "First sign is underspecified and the reply is much coarser than the event."
+    },
+    {
+      "id": "7266472873454190772",
+      "decision": "G",
+      "reason": "Composer and lead singer are distinct roles."
+    },
+    {
+      "id": "-3309769861589542806",
+      "decision": "I",
+      "reason": "Answer describes a bifurcation rather than a location."
+    },
+    {
+      "id": "-6357015709702983334",
+      "decision": "G",
+      "reason": "Date held constant across different music charts."
+    },
+    {
+      "id": "-8583195959972444973",
+      "decision": "G",
+      "reason": "Book and song share the same name and creator."
+    },
+    {
+      "id": "4567675673070140745",
+      "decision": "G",
+      "reason": "Separate films, one returning actor."
+    },
+    {
+      "id": "4020522433998325944",
+      "decision": "U",
+      "reason": "The scope of the ranking is missing."
+    },
+    {
+      "id": "2607564160784977798",
+      "decision": "G",
+      "reason": "Two distinct animated series spanning different years."
+    },
+    {
+      "id": "-6726269601434213805",
+      "decision": "G",
+      "reason": "Writer and producer of a song can differ."
+    },
+    {
+      "id": "-2660133539446503860",
+      "decision": "G",
+      "reason": "Two specific seasons give a common stadium."
+    },
+    {
+      "id": "-8121699103411358826",
+      "decision": "G",
+      "reason": "Explicitly dated channel rankings are different even if the winner is unchanged."
+    },
+    {
+      "id": "3523369258403668028",
+      "decision": "U",
+      "reason": "Completeness and minimum event magnitude are unresolved."
+    },
+    {
+      "id": "-5868742368320163892",
+      "decision": "G",
+      "reason": "Use the 2016 and 2017 comparison only. Calendar cutoff for 2015 is problematic."
+    },
+    {
+      "id": "1394110700386616818",
+      "decision": "U",
+      "reason": "Record appears to mean MLB but the question names all baseball."
+    },
+    {
+      "id": "-9145390188095000103",
+      "decision": "G",
+      "reason": "Area and population are different quantities."
+    },
+    {
+      "id": "-1206353367988894834",
+      "decision": "G",
+      "reason": "Year changes with the age band and geography fixed."
+    },
+    {
+      "id": "2381713182341749784",
+      "decision": "U",
+      "reason": "The records depend on a reference date that is absent."
+    },
+    {
+      "id": "4568050613124501718",
+      "decision": "G",
+      "reason": "Distinct seasonal cutoffs within a single sport give a plausible pair."
+    },
+    {
+      "id": "-46767435916962845",
+      "decision": "U",
+      "reason": "The rerelease may just be the same recording."
+    },
+    {
+      "id": "-7716094557036692681",
+      "decision": "G",
+      "reason": "Different playing seasons with one recorded club."
+    },
+    {
+      "id": "-5380434174959974582",
+      "decision": "G",
+      "reason": "Two distinct segments have a shared release date."
+    },
+    {
+      "id": "-3044253303143861945",
+      "decision": "G",
+      "reason": "Use the first pair only. The sequel date in the other rewrites is suspect."
+    },
+    {
+      "id": "-2553840223812516380",
+      "decision": "G",
+      "reason": "Recurring voice actor across distinct films."
+    },
+    {
+      "id": "3786894427446067659",
+      "decision": "G",
+      "reason": "Different NFL seasons with the same champion."
+    },
+    {
+      "id": "8530570283282157626",
+      "decision": "U",
+      "reason": "Several possible track events and undated last-win labels."
+    },
+    {
+      "id": "-2115221849889045048",
+      "decision": "U",
+      "reason": "The East role may be uncredited or involve a different performer."
+    },
+    {
+      "id": "-4892099832556315123",
+      "decision": "G",
+      "reason": "Different installments sharing a performer."
+    },
+    {
+      "id": "-442523483078469941",
+      "decision": "G",
+      "reason": "Model year and calendar year have different meanings."
+    },
+    {
+      "id": "-1908908485233038788",
+      "decision": "G",
+      "reason": "Two distinct films include the same role."
+    },
+    {
+      "id": "3036516634675152081",
+      "decision": "G",
+      "reason": "Different individual seasons, equal episode counts."
+    },
+    {
+      "id": "6951686118540866488",
+      "decision": "G",
+      "reason": "Gold medalists in two years provide a direct comparison."
+    },
+    {
+      "id": "-1425958025240075580",
+      "decision": "G",
+      "reason": "Multiple different feature films share a lead actor."
+    },
+    {
+      "id": "-8842282128789080467",
+      "decision": "G",
+      "reason": "Total and gold medals represent different rankings."
+    },
+    {
+      "id": "3939332026330461569",
+      "decision": "G",
+      "reason": "Defined court years yield a plausible distinct pair."
+    },
+    {
+      "id": "-6656488655384434173",
+      "decision": "I",
+      "reason": "The second question changes to a debut in qualifying rather than a tournament match."
+    },
+    {
+      "id": "-2032828939994278972",
+      "decision": "G",
+      "reason": "Distinct movies feature the same character and actor."
+    },
+    {
+      "id": "4233618210123934175",
+      "decision": "G",
+      "reason": "Two specifically dated cup finals, common winner."
+    },
+    {
+      "id": "1814424876341128906",
+      "decision": "G",
+      "reason": "Two distinct seasons both include 2018."
+    },
+    {
+      "id": "-8715795200533251482",
+      "decision": "G",
+      "reason": "Multiple championship games played at the same venue."
+    },
+    {
+      "id": "6561363304616030977",
+      "decision": "G",
+      "reason": "Two game dates, same winning team in the annotation."
+    },
+    {
+      "id": "7462451612678886028",
+      "decision": "G",
+      "reason": "Different periods of the series can have different animal performers."
+    },
+    {
+      "id": "7882368422779938682",
+      "decision": "U",
+      "reason": "Dates differ, but the sport is never specified."
+    },
+    {
+      "id": "-4406209363839254519",
+      "decision": "G",
+      "reason": "Distinct reference dates, same earlier Super Bowl."
+    },
+    {
+      "id": "-598448163043056041",
+      "decision": "G",
+      "reason": "Different episodes released on the same service can share a release date."
+    },
+    {
+      "id": "-3719504051567690629",
+      "decision": "G",
+      "reason": "Different cutoff years with a matching eruption date in the key."
+    },
+    {
+      "id": "734930079099768907",
+      "decision": "G",
+      "reason": "Two defined Congress terms give the same officeholder."
+    },
+    {
+      "id": "2870800094175192385",
+      "decision": "U",
+      "reason": "May conflate first issue and legal requirement for inscription."
+    },
+    {
+      "id": "2320167713860853017",
+      "decision": "G",
+      "reason": "Different elections with a common representative."
+    },
+    {
+      "id": "8019757524767420304",
+      "decision": "G",
+      "reason": "Distinct polls name the same team."
+    }
+  ]
+}

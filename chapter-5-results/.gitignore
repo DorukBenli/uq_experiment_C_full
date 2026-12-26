@@ -1,0 +1,11 @@
+!.gitignore
+!*.md
+!*.py
+!*.csv
+!*.png
+!*.json
+!*.txt
+!.gitattributes
+!chapter-5-2026-12-26.zip
+*.partial
+**/__pycache__/

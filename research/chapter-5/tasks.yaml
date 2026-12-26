@@ -1,0 +1,279 @@
+[
+  {
+    "task_id": "D1",
+    "plan_reference": "Priority",
+    "objective": "Rebuild the temporal development set and test year mappings, groups and shortcuts",
+    "owner": "temporal",
+    "dependencies": [],
+    "inputs": [
+      "465 prior IDs"
+    ],
+    "deliverables": [
+      "data/temporal.py",
+      "data/temporal-audit.json"
+    ],
+    "acceptance_criteria": [
+      "Reproduce the 63 and 402 question inputs, test every label and swap, quantify group overlap"
+    ],
+    "verification_commands": [
+      "python -B -m unittest discover -s research/chapter-5/tests"
+    ],
+    "resource_limits": {
+      "device": "CPU"
+    },
+    "status": "complete"
+  },
+  {
+    "task_id": "D2",
+    "plan_reference": "Priority",
+    "objective": "Identify defensible new catalogue families, private referents and matched same/different pairs",
+    "owner": "catalogue",
+    "dependencies": [],
+    "inputs": [
+      "MultiWOZ 2.2",
+      "prior hybrid inventory"
+    ],
+    "deliverables": [
+      "data/c5_catalogue.py",
+      "data/catalogue-audit.json"
+    ],
+    "acceptance_criteria": [
+      "Audit split leakage, verify keys, separate scripted and human data, count coverage after exclusions"
+    ],
+    "verification_commands": [
+      "python -B -m unittest discover -s research/chapter-5/tests"
+    ],
+    "resource_limits": {
+      "device": "CPU"
+    },
+    "status": "complete"
+  },
+  {
+    "task_id": "D3",
+    "plan_reference": "Priority",
+    "objective": "Build independent natural AmbigQA transfer and review pools",
+    "owner": "transfer",
+    "dependencies": [],
+    "inputs": [
+      "AmbigQA",
+      "prior source exclusions"
+    ],
+    "deliverables": [
+      "data/transfer.py",
+      "data/transfer-audit.json"
+    ],
+    "acceptance_criteria": [
+      "Reproduce counts, remove overlap, identify true shared answers, keep 100 reviewed cases separate"
+    ],
+    "verification_commands": [
+      "python -B -m unittest discover -s research/chapter-5/tests"
+    ],
+    "resource_limits": {
+      "device": "CPU"
+    },
+    "status": "complete"
+  },
+  {
+    "task_id": "D4",
+    "plan_reference": "Priority",
+    "objective": "Build cross-source inventory, group splits, controls and notebook dataset",
+    "owner": "coordinator",
+    "dependencies": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "inputs": [
+      "source builders"
+    ],
+    "deliverables": [
+      "data/prepare.py",
+      "data-audit.md"
+    ],
+    "acceptance_criteria": [
+      "All visible claims checked, no key access, family-disjoint, explicit labels and condition counts"
+    ],
+    "verification_commands": [
+      "python -B -m unittest discover -s research/chapter-5/tests"
+    ],
+    "resource_limits": {
+      "device": "CPU"
+    },
+    "status": "complete"
+  },
+  {
+    "task_id": "H1",
+    "plan_reference": "1",
+    "objective": "Inspect original 116 pilot cases if available",
+    "owner": "coordinator",
+    "dependencies": [],
+    "inputs": [
+      "gen-llama.json"
+    ],
+    "deliverables": [
+      "historical-audit.md"
+    ],
+    "acceptance_criteria": [
+      "Recover verified original outputs and reproduce denominator or record remaining blocker"
+    ],
+    "verification_commands": [
+      "python -B -m unittest discover -s research/chapter-5/tests"
+    ],
+    "resource_limits": {
+      "device": "CPU"
+    },
+    "status": "blocked"
+  },
+  {
+    "task_id": "R1",
+    "plan_reference": "5",
+    "objective": "Review and pin SEA, known unknowns and retrieval methods",
+    "owner": "coordinator",
+    "dependencies": [],
+    "inputs": [
+      "papers"
+    ],
+    "deliverables": [
+      "decisions.md"
+    ],
+    "acceptance_criteria": [
+      "Document equations and implementation deviations"
+    ],
+    "verification_commands": [
+      "python -B -m unittest discover -s research/chapter-5/tests"
+    ],
+    "resource_limits": {
+      "device": "CPU"
+    },
+    "status": "complete"
+  },
+  {
+    "task_id": "G1",
+    "plan_reference": "2 and 3",
+    "objective": "Implement end-to-end development pilot",
+    "owner": "coordinator",
+    "dependencies": [
+      "D4",
+      "R1"
+    ],
+    "inputs": [
+      "CPU-verified data"
+    ],
+    "deliverables": [
+      "experiments/registry.jsonl"
+    ],
+    "acceptance_criteria": [
+      "16 development groups, two readers, pre-reply states, labels, semantic checks and costs"
+    ],
+    "verification_commands": [
+      "python -B -m unittest discover -s research/chapter-5/tests"
+    ],
+    "resource_limits": {
+      "device": "one A100, 40 GB"
+    },
+    "status": "complete"
+  },
+  {
+    "task_id": "G2",
+    "plan_reference": "2 and 3",
+    "objective": "Run generation, full SEA, tiered comparisons and seeds",
+    "owner": "coordinator",
+    "dependencies": [
+      "G1"
+    ],
+    "inputs": [
+      "frozen settings"
+    ],
+    "deliverables": [
+      "experiments/registry.jsonl"
+    ],
+    "acceptance_criteria": [
+      "Both models, sampling seeds, free-text cross-scoring, tested classifiers and equal access controls"
+    ],
+    "verification_commands": [
+      "python -B -m unittest discover -s research/chapter-5/tests"
+    ],
+    "resource_limits": {
+      "device": "one A100, 40 GB"
+    },
+    "status": "paused",
+    "checkpoint": "../../chapter-5-results/README.md"
+  },
+  {
+    "task_id": "V1",
+    "plan_reference": "Priority and 2",
+    "objective": "Lock probe and run disjoint evaluation",
+    "owner": "coordinator",
+    "dependencies": [
+      "G2"
+    ],
+    "inputs": [
+      "frozen probes and evaluation cases"
+    ],
+    "deliverables": [
+      "evaluation.md"
+    ],
+    "acceptance_criteria": [
+      "Report external and internal estimates separately with group CIs"
+    ],
+    "verification_commands": [
+      "python -B -m unittest discover -s research/chapter-5/tests"
+    ],
+    "resource_limits": {
+      "device": "one A100, 40 GB"
+    },
+    "status": "pending"
+  },
+  {
+    "task_id": "V2",
+    "plan_reference": "4",
+    "objective": "Replay ClariQ using frozen E3",
+    "owner": "coordinator",
+    "dependencies": [
+      "G2"
+    ],
+    "inputs": [
+      "ClariQ 450"
+    ],
+    "deliverables": [
+      "replay.md"
+    ],
+    "acceptance_criteria": [
+      "Verify 81 initial errors per reader, compare policy and corrected vs persistent mistakes"
+    ],
+    "verification_commands": [
+      "python -B -m unittest discover -s research/chapter-5/tests"
+    ],
+    "resource_limits": {
+      "device": "one A100, 40 GB"
+    },
+    "status": "pending"
+  },
+  {
+    "task_id": "F1",
+    "plan_reference": "All",
+    "objective": "Verify artifacts and report implementation",
+    "owner": "coordinator",
+    "dependencies": [
+      "V1",
+      "V2"
+    ],
+    "inputs": [
+      "run manifests"
+    ],
+    "deliverables": [
+      "implementation-report.md",
+      "evidence-ledger.md"
+    ],
+    "acceptance_criteria": [
+      "Link observations to evidence, report limitations and runnable reproduction commands"
+    ],
+    "verification_commands": [
+      "python -B -m unittest discover -s research/chapter-5/tests"
+    ],
+    "resource_limits": {
+      "device": "CPU"
+    },
+    "status": "pending"
+  }
+]

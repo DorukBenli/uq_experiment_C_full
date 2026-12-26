@@ -1,0 +1,2001 @@
+{
+ "scope": "Independent annotation-level AI screen. Conservative flag for scope, answer type, mixed precision, subjectivity, nonexclusive answers, likely misspellings or internal inconsistencies. Judged source questions and two answer strings without looking at generations or the other annotations. Three issue examples (NYC, stadium, Rome) were discussed in advance. No external historical verification. Retain all rows for literal record analysis.",
+ "ratings": [
+  {
+   "id": "-180549795106449014",
+   "flagged": false
+  },
+  {
+   "id": "-2945927163209585149",
+   "flagged": false
+  },
+  {
+   "id": "-4185978578765420889",
+   "flagged": false
+  },
+  {
+   "id": "-4726363016166772094",
+   "flagged": false
+  },
+  {
+   "id": "-6174332306005850659",
+   "flagged": false
+  },
+  {
+   "id": "-6797239474199900801",
+   "flagged": false
+  },
+  {
+   "id": "-7897846385260632865",
+   "flagged": true,
+   "reason": "Start time requested but only the year provided."
+  },
+  {
+   "id": "2134628804733070340",
+   "flagged": false
+  },
+  {
+   "id": "3028343500075334931",
+   "flagged": false
+  },
+  {
+   "id": "4250543960781822078",
+   "flagged": true,
+   "reason": "Sport and championship unspecified."
+  },
+  {
+   "id": "7353022013511638872",
+   "flagged": false
+  },
+  {
+   "id": "8938104563522346543",
+   "flagged": false
+  },
+  {
+   "id": "-1210946677908817161",
+   "flagged": false
+  },
+  {
+   "id": "-3072269585965400670",
+   "flagged": false
+  },
+  {
+   "id": "-4098769736331557704",
+   "flagged": false
+  },
+  {
+   "id": "-4509118558072041562",
+   "flagged": true,
+   "reason": "Malformed event string or spelling in one label."
+  },
+  {
+   "id": "-5069533667821983214",
+   "flagged": true,
+   "reason": "Possible truncation of a person's surname."
+  },
+  {
+   "id": "-5304836598515860619",
+   "flagged": false
+  },
+  {
+   "id": "-5484905092631515040",
+   "flagged": true,
+   "reason": "Multiple snowboarding events per Games."
+  },
+  {
+   "id": "-5779610085405596217",
+   "flagged": false
+  },
+  {
+   "id": "-752565222558725502",
+   "flagged": false
+  },
+  {
+   "id": "-7915194818348295526",
+   "flagged": false
+  },
+  {
+   "id": "-8940474524958441442",
+   "flagged": true,
+   "reason": "Medal aggregation and competition unspecified."
+  },
+  {
+   "id": "1325556942782624176",
+   "flagged": false
+  },
+  {
+   "id": "3078482795804735765",
+   "flagged": false
+  },
+  {
+   "id": "6870615657010495551",
+   "flagged": false
+  },
+  {
+   "id": "6979384824093855823",
+   "flagged": true,
+   "reason": "Multiple host years accepted by the literal question."
+  },
+  {
+   "id": "785888869425441524",
+   "flagged": false
+  },
+  {
+   "id": "-124392269730576588",
+   "flagged": false
+  },
+  {
+   "id": "-2897294436492264617",
+   "flagged": true,
+   "reason": "Measure of poverty missing."
+  },
+  {
+   "id": "-3843415372056034449",
+   "flagged": true,
+   "reason": "Unclear whether asking about a specific edition or historical maximum."
+  },
+  {
+   "id": "-4416600828683164615",
+   "flagged": false
+  },
+  {
+   "id": "-4667103995686109744",
+   "flagged": false
+  },
+  {
+   "id": "-4706280673787911936",
+   "flagged": false
+  },
+  {
+   "id": "-4961319983743864887",
+   "flagged": false
+  },
+  {
+   "id": "-5027877953586573120",
+   "flagged": false
+  },
+  {
+   "id": "-5170058523813720266",
+   "flagged": false
+  },
+  {
+   "id": "-614343174194892985",
+   "flagged": false
+  },
+  {
+   "id": "-6347175717720372460",
+   "flagged": false
+  },
+  {
+   "id": "-6410997302164753477",
+   "flagged": false
+  },
+  {
+   "id": "-7610443911696021016",
+   "flagged": false
+  },
+  {
+   "id": "-8122202533337967469",
+   "flagged": false
+  },
+  {
+   "id": "-8329743888768869377",
+   "flagged": true,
+   "reason": "Different competition formats included."
+  },
+  {
+   "id": "-9041509413210520868",
+   "flagged": false
+  },
+  {
+   "id": "-9141149438582194391",
+   "flagged": false
+  },
+  {
+   "id": "-984674860296728159",
+   "flagged": false
+  },
+  {
+   "id": "1200238752910801389",
+   "flagged": false
+  },
+  {
+   "id": "1290797315803611996",
+   "flagged": false
+  },
+  {
+   "id": "1320175841533754901",
+   "flagged": false
+  },
+  {
+   "id": "1485752534773006057",
+   "flagged": true,
+   "reason": "Tournament and institution are ambiguous."
+  },
+  {
+   "id": "1636706923850401167",
+   "flagged": false
+  },
+  {
+   "id": "2523684379532085353",
+   "flagged": false
+  },
+  {
+   "id": "2551032459638156719",
+   "flagged": false
+  },
+  {
+   "id": "4548702227891205597",
+   "flagged": false
+  },
+  {
+   "id": "4876816157967429715",
+   "flagged": false
+  },
+  {
+   "id": "601063550691400285",
+   "flagged": false
+  },
+  {
+   "id": "61922444073392789",
+   "flagged": false
+  },
+  {
+   "id": "6857606012372158246",
+   "flagged": false
+  },
+  {
+   "id": "6998803685289972081",
+   "flagged": false
+  },
+  {
+   "id": "741155200099012504",
+   "flagged": false
+  },
+  {
+   "id": "7431400439018916629",
+   "flagged": false
+  },
+  {
+   "id": "8101049886323594757",
+   "flagged": false
+  },
+  {
+   "id": "957815482588836299",
+   "flagged": false
+  },
+  {
+   "id": "-1568904492861961559",
+   "flagged": true,
+   "reason": "Asks for multiple players but labels contain single players."
+  },
+  {
+   "id": "-1570872939061821343",
+   "flagged": false
+  },
+  {
+   "id": "-1706439311294242589",
+   "flagged": false
+  },
+  {
+   "id": "-1886758056229796497",
+   "flagged": false
+  },
+  {
+   "id": "-2040293408787954805",
+   "flagged": false
+  },
+  {
+   "id": "-2126374007719970792",
+   "flagged": false
+  },
+  {
+   "id": "-2162391145049066060",
+   "flagged": false
+  },
+  {
+   "id": "-2709461925297014430",
+   "flagged": false
+  },
+  {
+   "id": "-2953491529624297458",
+   "flagged": true,
+   "reason": "NCAA event unspecified."
+  },
+  {
+   "id": "-3089533754017582743",
+   "flagged": true,
+   "reason": "Sport unspecified."
+  },
+  {
+   "id": "-3458065024725416911",
+   "flagged": true,
+   "reason": "Size criterion and requested entity type unclear."
+  },
+  {
+   "id": "-3473763058161537814",
+   "flagged": false
+  },
+  {
+   "id": "-3609099329397965026",
+   "flagged": false
+  },
+  {
+   "id": "-361372457924056022",
+   "flagged": true,
+   "reason": "Race category unspecified."
+  },
+  {
+   "id": "-3884651026012756707",
+   "flagged": false
+  },
+  {
+   "id": "-4206190509773458361",
+   "flagged": true,
+   "reason": "Circulation versus issued denomination unspecified."
+  },
+  {
+   "id": "-4272238140703789131",
+   "flagged": false
+  },
+  {
+   "id": "-4352771238918801643",
+   "flagged": false
+  },
+  {
+   "id": "-4628267852301989966",
+   "flagged": true,
+   "reason": "Sport unspecified."
+  },
+  {
+   "id": "-4910305402988079742",
+   "flagged": false
+  },
+  {
+   "id": "-5269403993925950076",
+   "flagged": false
+  },
+  {
+   "id": "-5605795694935460499",
+   "flagged": true,
+   "reason": "Multiple wins are consistent without a latest qualifier."
+  },
+  {
+   "id": "-5810701062330334403",
+   "flagged": false
+  },
+  {
+   "id": "-5962986518182066490",
+   "flagged": false
+  },
+  {
+   "id": "-6162933554898709661",
+   "flagged": false
+  },
+  {
+   "id": "-6209397953683103736",
+   "flagged": false
+  },
+  {
+   "id": "-6216202368088666946",
+   "flagged": false
+  },
+  {
+   "id": "-7392625672743795716",
+   "flagged": true,
+   "reason": "Unclear whether both listed titles are anime by the requested creators."
+  },
+  {
+   "id": "-7984751231760514910",
+   "flagged": false
+  },
+  {
+   "id": "-8049695851713697163",
+   "flagged": true,
+   "reason": "Performer versus writer categories unspecified."
+  },
+  {
+   "id": "-845091588828084337",
+   "flagged": false
+  },
+  {
+   "id": "-8458006812258546025",
+   "flagged": false
+  },
+  {
+   "id": "-8594889199400051",
+   "flagged": false
+  },
+  {
+   "id": "-8773010039077552394",
+   "flagged": false
+  },
+  {
+   "id": "-9044027905927172037",
+   "flagged": true,
+   "reason": "Scope of series unclear."
+  },
+  {
+   "id": "-9203958203595622889",
+   "flagged": false
+  },
+  {
+   "id": "1147228422002387046",
+   "flagged": true,
+   "reason": "Asks for three movies, each response names only one title."
+  },
+  {
+   "id": "1733376160582221624",
+   "flagged": true,
+   "reason": "Year requested but full dates given, including an apparent playoff date."
+  },
+  {
+   "id": "1948497636799850105",
+   "flagged": false
+  },
+  {
+   "id": "199561851133275930",
+   "flagged": true,
+   "reason": "Multiple historical victories possible."
+  },
+  {
+   "id": "2083919204265709212",
+   "flagged": false
+  },
+  {
+   "id": "2190194517181431024",
+   "flagged": false
+  },
+  {
+   "id": "2378366897349791390",
+   "flagged": false
+  },
+  {
+   "id": "2401915830495655749",
+   "flagged": false
+  },
+  {
+   "id": "2516731105847401467",
+   "flagged": true,
+   "reason": "Sport and competitive category unspecified."
+  },
+  {
+   "id": "2713615566308412318",
+   "flagged": false
+  },
+  {
+   "id": "3085261203124604454",
+   "flagged": false
+  },
+  {
+   "id": "3227997019205769806",
+   "flagged": false
+  },
+  {
+   "id": "3562729819386821776",
+   "flagged": false
+  },
+  {
+   "id": "3587717836446003640",
+   "flagged": false
+  },
+  {
+   "id": "405265048112486945",
+   "flagged": false
+  },
+  {
+   "id": "5277662244732096245",
+   "flagged": false
+  },
+  {
+   "id": "5407317268609436979",
+   "flagged": true,
+   "reason": "Tournament sport unspecified."
+  },
+  {
+   "id": "591945965305115151",
+   "flagged": false
+  },
+  {
+   "id": "5958945853226691114",
+   "flagged": false
+  },
+  {
+   "id": "628656392077079713",
+   "flagged": false
+  },
+  {
+   "id": "6419419776853227880",
+   "flagged": true,
+   "reason": "Duration requested but dates provided."
+  },
+  {
+   "id": "6576823379169312814",
+   "flagged": false
+  },
+  {
+   "id": "6624575797224082824",
+   "flagged": false
+  },
+  {
+   "id": "664126784032076855",
+   "flagged": false
+  },
+  {
+   "id": "683273374760471638",
+   "flagged": true,
+   "reason": "Several games satisfy without a date modifier."
+  },
+  {
+   "id": "6895844426501199841",
+   "flagged": false
+  },
+  {
+   "id": "6941993254369956277",
+   "flagged": false
+  },
+  {
+   "id": "6975968195327799749",
+   "flagged": true,
+   "reason": "Losing the Olympics lacks an event or criterion."
+  },
+  {
+   "id": "7110705857253017304",
+   "flagged": false
+  },
+  {
+   "id": "7383354502292277568",
+   "flagged": false
+  },
+  {
+   "id": "7543221882873643810",
+   "flagged": true,
+   "reason": "Tournament versus full-career record uncertain."
+  },
+  {
+   "id": "7811042716922165429",
+   "flagged": true,
+   "reason": "City park versus state park."
+  },
+  {
+   "id": "7894730886324432751",
+   "flagged": false
+  },
+  {
+   "id": "817472909573557784",
+   "flagged": true,
+   "reason": "The 2002 Games were winter, not summer."
+  },
+  {
+   "id": "8865736331308174082",
+   "flagged": false
+  },
+  {
+   "id": "8956198408513730227",
+   "flagged": true,
+   "reason": "Team and competition unspecified."
+  },
+  {
+   "id": "9062886943819260445",
+   "flagged": false
+  },
+  {
+   "id": "9148602099114352163",
+   "flagged": true,
+   "reason": "Sport unspecified."
+  },
+  {
+   "id": "9179702110514757818",
+   "flagged": false
+  },
+  {
+   "id": "95636137517606056",
+   "flagged": false
+  },
+  {
+   "id": "-1191886032185107586",
+   "flagged": false
+  },
+  {
+   "id": "-1208459263841076551",
+   "flagged": false
+  },
+  {
+   "id": "-1244473100428477311",
+   "flagged": false
+  },
+  {
+   "id": "-1257060324616739704",
+   "flagged": false
+  },
+  {
+   "id": "-1398295163350416804",
+   "flagged": false
+  },
+  {
+   "id": "-1413725843955627404",
+   "flagged": false
+  },
+  {
+   "id": "-1894419621034219015",
+   "flagged": true,
+   "reason": "Sport and league unspecified."
+  },
+  {
+   "id": "-1963096907650092531",
+   "flagged": false
+  },
+  {
+   "id": "-2017278020944823335",
+   "flagged": false
+  },
+  {
+   "id": "-2144494088056801936",
+   "flagged": false
+  },
+  {
+   "id": "-2241479832634390772",
+   "flagged": false
+  },
+  {
+   "id": "-2363058028151034925",
+   "flagged": false
+  },
+  {
+   "id": "-2523870216310262566",
+   "flagged": false
+  },
+  {
+   "id": "-2565806416467002527",
+   "flagged": false
+  },
+  {
+   "id": "-2648761658503161137",
+   "flagged": false
+  },
+  {
+   "id": "-2701252139240695820",
+   "flagged": true,
+   "reason": "Competition and scoring scope unspecified."
+  },
+  {
+   "id": "-2838536628037117856",
+   "flagged": false
+  },
+  {
+   "id": "-3329776572944946724",
+   "flagged": false
+  },
+  {
+   "id": "-3353195754409672997",
+   "flagged": true,
+   "reason": "Oil fires may not qualify as a spill."
+  },
+  {
+   "id": "-3548226797294802248",
+   "flagged": false
+  },
+  {
+   "id": "-3670866671527666176",
+   "flagged": true,
+   "reason": "Championship and sport unspecified."
+  },
+  {
+   "id": "-3967631942552769174",
+   "flagged": false
+  },
+  {
+   "id": "-398803748934882827",
+   "flagged": true,
+   "reason": "Touchdown count versus player name ambiguous."
+  },
+  {
+   "id": "-4044520314843875303",
+   "flagged": false
+  },
+  {
+   "id": "-4318440374887863937",
+   "flagged": false
+  },
+  {
+   "id": "-4633591421944677260",
+   "flagged": false
+  },
+  {
+   "id": "-4813298446775328537",
+   "flagged": false
+  },
+  {
+   "id": "-4818553646448449443",
+   "flagged": true,
+   "reason": "No growth measure or scale given."
+  },
+  {
+   "id": "-5029154498989756057",
+   "flagged": false
+  },
+  {
+   "id": "-509156027916429327",
+   "flagged": true,
+   "reason": "Historical franchise versus city conflict."
+  },
+  {
+   "id": "-5497941721373096468",
+   "flagged": false
+  },
+  {
+   "id": "-5651213904652219619",
+   "flagged": false
+  },
+  {
+   "id": "-5718159264009065914",
+   "flagged": false
+  },
+  {
+   "id": "-6047997140375916807",
+   "flagged": false
+  },
+  {
+   "id": "-6118508180338451872",
+   "flagged": false
+  },
+  {
+   "id": "-6118878938511397050",
+   "flagged": true,
+   "reason": "No sport given."
+  },
+  {
+   "id": "-6182387595921678420",
+   "flagged": true,
+   "reason": "No event stated."
+  },
+  {
+   "id": "-6212088044860361966",
+   "flagged": true,
+   "reason": "No sport stated."
+  },
+  {
+   "id": "-6439782896564519525",
+   "flagged": false
+  },
+  {
+   "id": "-6863457157087500529",
+   "flagged": false
+  },
+  {
+   "id": "-6978614139865069123",
+   "flagged": true,
+   "reason": "Competition missing."
+  },
+  {
+   "id": "-7078643388503687659",
+   "flagged": true,
+   "reason": "Asks for ten winners, gives one."
+  },
+  {
+   "id": "-7099484188696500728",
+   "flagged": false
+  },
+  {
+   "id": "-7757189852370426684",
+   "flagged": true,
+   "reason": "Same city with two misspellings."
+  },
+  {
+   "id": "-7924170207595297549",
+   "flagged": false
+  },
+  {
+   "id": "-7927272239407785171",
+   "flagged": false
+  },
+  {
+   "id": "-8019311571340961322",
+   "flagged": false
+  },
+  {
+   "id": "-8084811193718111951",
+   "flagged": true,
+   "reason": "Multiple finals fit this question."
+  },
+  {
+   "id": "-8149718044500852542",
+   "flagged": true,
+   "reason": "Plural list and unspecified type of streak."
+  },
+  {
+   "id": "-8169452530266946403",
+   "flagged": false
+  },
+  {
+   "id": "-8173815784167138228",
+   "flagged": false
+  },
+  {
+   "id": "-8236587859923457961",
+   "flagged": false
+  },
+  {
+   "id": "-8381584584451512081",
+   "flagged": true,
+   "reason": "GDP definition missing."
+  },
+  {
+   "id": "-8528065227243426139",
+   "flagged": true,
+   "reason": "Multiple eliminations possible."
+  },
+  {
+   "id": "-8697680618933519343",
+   "flagged": false
+  },
+  {
+   "id": "-8790556237427954268",
+   "flagged": false
+  },
+  {
+   "id": "-8825197905506235270",
+   "flagged": true,
+   "reason": "All-star game unspecified."
+  },
+  {
+   "id": "-8859355608594663991",
+   "flagged": false
+  },
+  {
+   "id": "-8876216443354683949",
+   "flagged": false
+  },
+  {
+   "id": "-8889148455071232506",
+   "flagged": false
+  },
+  {
+   "id": "-9013448130521531086",
+   "flagged": true,
+   "reason": "Multiple victories possible."
+  },
+  {
+   "id": "-9160538222830319507",
+   "flagged": true,
+   "reason": "No tournament stated."
+  },
+  {
+   "id": "-9197071789614930348",
+   "flagged": false
+  },
+  {
+   "id": "-950272764593449019",
+   "flagged": false
+  },
+  {
+   "id": "1027465133571566224",
+   "flagged": false
+  },
+  {
+   "id": "1080894929298070162",
+   "flagged": false
+  },
+  {
+   "id": "1090884415192643246",
+   "flagged": true,
+   "reason": "Potentially simultaneous tie."
+  },
+  {
+   "id": "1374883957371810691",
+   "flagged": true,
+   "reason": "Nested multi-team lists with shared answers."
+  },
+  {
+   "id": "1476880874889847091",
+   "flagged": false
+  },
+  {
+   "id": "1544458574731106981",
+   "flagged": false
+  },
+  {
+   "id": "1642865244458790899",
+   "flagged": false
+  },
+  {
+   "id": "1741891580746615900",
+   "flagged": false
+  },
+  {
+   "id": "1822757797933106468",
+   "flagged": true,
+   "reason": "NSW event unspecified."
+  },
+  {
+   "id": "1840391807433104839",
+   "flagged": false
+  },
+  {
+   "id": "2239969966497173525",
+   "flagged": false
+  },
+  {
+   "id": "2380437240337440901",
+   "flagged": false
+  },
+  {
+   "id": "2832313249594923959",
+   "flagged": false
+  },
+  {
+   "id": "286840387987789860",
+   "flagged": true,
+   "reason": "Several competing definitions of recognized goals."
+  },
+  {
+   "id": "3069102563259277016",
+   "flagged": false
+  },
+  {
+   "id": "3186864190612204527",
+   "flagged": true,
+   "reason": "Subjective superlative has no fixed criterion."
+  },
+  {
+   "id": "3289508448332117757",
+   "flagged": false
+  },
+  {
+   "id": "3318771953357260873",
+   "flagged": false
+  },
+  {
+   "id": "3404328272429114478",
+   "flagged": true,
+   "reason": "Sport and title not uniquely determined."
+  },
+  {
+   "id": "3604949687947044518",
+   "flagged": true,
+   "reason": "Asks for location but named stadium responses."
+  },
+  {
+   "id": "373104127868528520",
+   "flagged": false
+  },
+  {
+   "id": "3800091241223246741",
+   "flagged": false
+  },
+  {
+   "id": "3801543338104483901",
+   "flagged": false
+  },
+  {
+   "id": "408606783188469337",
+   "flagged": false
+  },
+  {
+   "id": "4151136672125226011",
+   "flagged": false
+  },
+  {
+   "id": "4426606128408476924",
+   "flagged": false
+  },
+  {
+   "id": "4439638100685305249",
+   "flagged": false
+  },
+  {
+   "id": "4791710805272232823",
+   "flagged": false
+  },
+  {
+   "id": "4868967845820211768",
+   "flagged": false
+  },
+  {
+   "id": "5705904677041566633",
+   "flagged": true,
+   "reason": "All-star game unspecified."
+  },
+  {
+   "id": "583779332322123931",
+   "flagged": true,
+   "reason": "Plural candidates yet one name."
+  },
+  {
+   "id": "6903338100238538167",
+   "flagged": false
+  },
+  {
+   "id": "7468226843155499532",
+   "flagged": true,
+   "reason": "Multi-item lists overlap."
+  },
+  {
+   "id": "7951030065148304924",
+   "flagged": false
+  },
+  {
+   "id": "8164039669287981543",
+   "flagged": false
+  },
+  {
+   "id": "8294745348012464398",
+   "flagged": true,
+   "reason": "Record number or holder unresolved."
+  },
+  {
+   "id": "8536744423728909055",
+   "flagged": false
+  },
+  {
+   "id": "8795345964015779403",
+   "flagged": false
+  },
+  {
+   "id": "8799194996341417721",
+   "flagged": false
+  },
+  {
+   "id": "960688323182360375",
+   "flagged": false
+  },
+  {
+   "id": "-1050475138109974036",
+   "flagged": false
+  },
+  {
+   "id": "-1190382034053241916",
+   "flagged": false
+  },
+  {
+   "id": "-1224259795309358260",
+   "flagged": false
+  },
+  {
+   "id": "-1339256092983448476",
+   "flagged": false
+  },
+  {
+   "id": "-1339945660484261473",
+   "flagged": false
+  },
+  {
+   "id": "-1351565242637796501",
+   "flagged": true,
+   "reason": "Longest service and most games may differ."
+  },
+  {
+   "id": "-1563502525798581842",
+   "flagged": false
+  },
+  {
+   "id": "-1564773422580123227",
+   "flagged": false
+  },
+  {
+   "id": "-15689258017591855",
+   "flagged": false
+  },
+  {
+   "id": "-157589509221431661",
+   "flagged": true,
+   "reason": "Historical context unclear for playoff opponent."
+  },
+  {
+   "id": "-1671753368343269049",
+   "flagged": false
+  },
+  {
+   "id": "-170500835841793778",
+   "flagged": false
+  },
+  {
+   "id": "-1731191574009551168",
+   "flagged": true,
+   "reason": "Asks when but answers locations."
+  },
+  {
+   "id": "-1823848472590357927",
+   "flagged": false
+  },
+  {
+   "id": "-1849863419947649279",
+   "flagged": false
+  },
+  {
+   "id": "-1947912211836882650",
+   "flagged": false
+  },
+  {
+   "id": "-2314029496883985902",
+   "flagged": false
+  },
+  {
+   "id": "-2375700398754014897",
+   "flagged": true,
+   "reason": "Singles category unspecified."
+  },
+  {
+   "id": "-2412556268078648581",
+   "flagged": false
+  },
+  {
+   "id": "-2453753078737973938",
+   "flagged": false
+  },
+  {
+   "id": "-2462157475610528016",
+   "flagged": true,
+   "reason": "Court identity at sampled dates unclear."
+  },
+  {
+   "id": "-2468553952201293348",
+   "flagged": false
+  },
+  {
+   "id": "-2615221360356874693",
+   "flagged": true,
+   "reason": "Asks where, but answers name the edition."
+  },
+  {
+   "id": "-2717299504703212583",
+   "flagged": true,
+   "reason": "Asks for date and gives countries."
+  },
+  {
+   "id": "-2792777910263458048",
+   "flagged": true,
+   "reason": "Historical designation and interval potentially incompatible with kings."
+  },
+  {
+   "id": "-2842468656704916631",
+   "flagged": true,
+   "reason": "Sport unspecified."
+  },
+  {
+   "id": "-2854569475380312046",
+   "flagged": false
+  },
+  {
+   "id": "-2867033580243639125",
+   "flagged": false
+  },
+  {
+   "id": "-2931838262997512872",
+   "flagged": false
+  },
+  {
+   "id": "-2995120870376495175",
+   "flagged": false
+  },
+  {
+   "id": "-309797831041225687",
+   "flagged": true,
+   "reason": "Version number versus code name mismatch."
+  },
+  {
+   "id": "-316679721397270253",
+   "flagged": true,
+   "reason": "Pollution measure unspecified."
+  },
+  {
+   "id": "-331508433182302125",
+   "flagged": false
+  },
+  {
+   "id": "-3334481477894483934",
+   "flagged": false
+  },
+  {
+   "id": "-3569092658456144175",
+   "flagged": true,
+   "reason": "Multiple years satisfy literal question."
+  },
+  {
+   "id": "-3814808164496896890",
+   "flagged": false
+  },
+  {
+   "id": "-3849304180921446340",
+   "flagged": false
+  },
+  {
+   "id": "-3853558465357026264",
+   "flagged": false
+  },
+  {
+   "id": "-399074712610095028",
+   "flagged": false
+  },
+  {
+   "id": "-4137028902892404722",
+   "flagged": false
+  },
+  {
+   "id": "-4168327619103396650",
+   "flagged": true,
+   "reason": "Asks for multiple channels but lists a single network."
+  },
+  {
+   "id": "-4183450617061496162",
+   "flagged": false
+  },
+  {
+   "id": "-4381822079249063600",
+   "flagged": false
+  },
+  {
+   "id": "-4393432744035945245",
+   "flagged": false
+  },
+  {
+   "id": "-4457269597342377008",
+   "flagged": false
+  },
+  {
+   "id": "-4496164922693215521",
+   "flagged": false
+  },
+  {
+   "id": "-4557763374561752540",
+   "flagged": false
+  },
+  {
+   "id": "-4573843706438460701",
+   "flagged": false
+  },
+  {
+   "id": "-4767786471135006230",
+   "flagged": true,
+   "reason": "Nomination withdrawal or failure to proceed differs from formal rejection."
+  },
+  {
+   "id": "-4924260518839355995",
+   "flagged": false
+  },
+  {
+   "id": "-4945085933095182491",
+   "flagged": true,
+   "reason": "Numbers appear to reflect a different cricket format."
+  },
+  {
+   "id": "-4951809330979541975",
+   "flagged": false
+  },
+  {
+   "id": "-5086865199142729318",
+   "flagged": false
+  },
+  {
+   "id": "-5136638282671154295",
+   "flagged": false
+  },
+  {
+   "id": "-5153475241217412373",
+   "flagged": false
+  },
+  {
+   "id": "-5198448876477312033",
+   "flagged": false
+  },
+  {
+   "id": "-5220093807701949184",
+   "flagged": false
+  },
+  {
+   "id": "-5255401163599754744",
+   "flagged": false
+  },
+  {
+   "id": "-5285034596636230066",
+   "flagged": false
+  },
+  {
+   "id": "-5366434897737547863",
+   "flagged": false
+  },
+  {
+   "id": "-5416716520378605756",
+   "flagged": false
+  },
+  {
+   "id": "-5597454571668723328",
+   "flagged": false
+  },
+  {
+   "id": "-5641865295971624637",
+   "flagged": false
+  },
+  {
+   "id": "-5646954749611871039",
+   "flagged": true,
+   "reason": "Count versus player ambiguity."
+  },
+  {
+   "id": "-5701495405917057501",
+   "flagged": false
+  },
+  {
+   "id": "-5702695746894157483",
+   "flagged": false
+  },
+  {
+   "id": "-5733480609581227511",
+   "flagged": false
+  },
+  {
+   "id": "-5747192338428587830",
+   "flagged": true,
+   "reason": "Multiple events and inconsistent precision."
+  },
+  {
+   "id": "-5779516655981972767",
+   "flagged": true,
+   "reason": "Different names for the same stadium in a location question."
+  },
+  {
+   "id": "-5799926480582511352",
+   "flagged": true,
+   "reason": "Salary measure and period unspecified."
+  },
+  {
+   "id": "-5900256457012403269",
+   "flagged": false
+  },
+  {
+   "id": "-5939437843245440640",
+   "flagged": true,
+   "reason": "Requests a record, returns a team and year."
+  },
+  {
+   "id": "-5991887290662240853",
+   "flagged": true,
+   "reason": "Season versus career distinction unresolved."
+  },
+  {
+   "id": "-6060236709747598932",
+   "flagged": false
+  },
+  {
+   "id": "-6181572190033005360",
+   "flagged": false
+  },
+  {
+   "id": "-6265513790802983765",
+   "flagged": false
+  },
+  {
+   "id": "-652215055945164644",
+   "flagged": true,
+   "reason": "Competition and goal definition unspecified."
+  },
+  {
+   "id": "-6566897017281529860",
+   "flagged": false
+  },
+  {
+   "id": "-6586062546829751138",
+   "flagged": false
+  },
+  {
+   "id": "-6728121519496822854",
+   "flagged": false
+  },
+  {
+   "id": "-6858908867445843488",
+   "flagged": true,
+   "reason": "Requests countries yet receives only one."
+  },
+  {
+   "id": "-6877282156685709041",
+   "flagged": false
+  },
+  {
+   "id": "-689473886581466040",
+   "flagged": true,
+   "reason": "Requests multiple medalists but gets one."
+  },
+  {
+   "id": "-6935220564834506547",
+   "flagged": true,
+   "reason": "Apparent inconsistent World Cup year label."
+  },
+  {
+   "id": "-6946678195892261018",
+   "flagged": false
+  },
+  {
+   "id": "-698713127842079537",
+   "flagged": false
+  },
+  {
+   "id": "-7193335753082880040",
+   "flagged": false
+  },
+  {
+   "id": "-7285203327466836552",
+   "flagged": false
+  },
+  {
+   "id": "-7396881827222503919",
+   "flagged": false
+  },
+  {
+   "id": "-7403575036973160293",
+   "flagged": false
+  },
+  {
+   "id": "-7542864634712380256",
+   "flagged": false
+  },
+  {
+   "id": "-7657977075320044879",
+   "flagged": false
+  },
+  {
+   "id": "-780901962571738690",
+   "flagged": false
+  },
+  {
+   "id": "-7971423331904318053",
+   "flagged": false
+  },
+  {
+   "id": "-8002091402789741676",
+   "flagged": true,
+   "reason": "Size criterion and company vs owner unresolved."
+  },
+  {
+   "id": "-8004862778717031020",
+   "flagged": false
+  },
+  {
+   "id": "-8022190066330823697",
+   "flagged": false
+  },
+  {
+   "id": "-8089535581161463962",
+   "flagged": false
+  },
+  {
+   "id": "-8132908822162855287",
+   "flagged": false
+  },
+  {
+   "id": "-8141549891411597928",
+   "flagged": false
+  },
+  {
+   "id": "-8151570687250552316",
+   "flagged": false
+  },
+  {
+   "id": "-815815826230297119",
+   "flagged": false
+  },
+  {
+   "id": "-8224455698083814762",
+   "flagged": true,
+   "reason": "More than one club could qualify."
+  },
+  {
+   "id": "-8238466579337263905",
+   "flagged": false
+  },
+  {
+   "id": "-833390295300933075",
+   "flagged": false
+  },
+  {
+   "id": "-8540721047988438914",
+   "flagged": false
+  },
+  {
+   "id": "-8633629777135983588",
+   "flagged": true,
+   "reason": "Asks for multiple semifinal appearances."
+  },
+  {
+   "id": "-8735716130537381137",
+   "flagged": false
+  },
+  {
+   "id": "-8765658120834178461",
+   "flagged": false
+  },
+  {
+   "id": "-8803970784247708599",
+   "flagged": true,
+   "reason": "Asks for teams yet receives one team."
+  },
+  {
+   "id": "-8812624731493947029",
+   "flagged": false
+  },
+  {
+   "id": "-8856451863330993561",
+   "flagged": true,
+   "reason": "Payment period unspecified."
+  },
+  {
+   "id": "-8857865608940278498",
+   "flagged": true,
+   "reason": "Football category and counting rules unclear."
+  },
+  {
+   "id": "-8943515175077090063",
+   "flagged": true,
+   "reason": "Different media and languages could yield concurrent voice performers."
+  },
+  {
+   "id": "-9038435604402095368",
+   "flagged": false
+  },
+  {
+   "id": "-9047080099246922136",
+   "flagged": false
+  },
+  {
+   "id": "-9077531202315370019",
+   "flagged": false
+  },
+  {
+   "id": "-9116263099559596513",
+   "flagged": false
+  },
+  {
+   "id": "-913144277284837551",
+   "flagged": true,
+   "reason": "Malformed label with unmatched bracket."
+  },
+  {
+   "id": "-9205230428798359635",
+   "flagged": true,
+   "reason": "Requests song list but gives album titles."
+  },
+  {
+   "id": "-975358904819856339",
+   "flagged": false
+  },
+  {
+   "id": "-984054840688564466",
+   "flagged": false
+  },
+  {
+   "id": "1031269957054547192",
+   "flagged": false
+  },
+  {
+   "id": "1168611404834933720",
+   "flagged": false
+  },
+  {
+   "id": "1189725798635244569",
+   "flagged": true,
+   "reason": "Multiple host cities possible."
+  },
+  {
+   "id": "1344788280879036824",
+   "flagged": true,
+   "reason": "Sport unspecified and multiple consecutive winners possible."
+  },
+  {
+   "id": "1590090859191960105",
+   "flagged": false
+  },
+  {
+   "id": "1637009605115951604",
+   "flagged": true,
+   "reason": "Competition missing."
+  },
+  {
+   "id": "1858642786804276526",
+   "flagged": false
+  },
+  {
+   "id": "1922567092251879685",
+   "flagged": false
+  },
+  {
+   "id": "1977786792594566212",
+   "flagged": true,
+   "reason": "Ambiguous abbreviations and no sport specified."
+  },
+  {
+   "id": "2036430558820470899",
+   "flagged": true,
+   "reason": "Count requested, seasons given."
+  },
+  {
+   "id": "2046477171040739161",
+   "flagged": false
+  },
+  {
+   "id": "2054682835224885541",
+   "flagged": false
+  },
+  {
+   "id": "2073372636137126170",
+   "flagged": false
+  },
+  {
+   "id": "2133016068307615793",
+   "flagged": false
+  },
+  {
+   "id": "2242129897690916622",
+   "flagged": true,
+   "reason": "Potential tie."
+  },
+  {
+   "id": "2257843737924812436",
+   "flagged": true,
+   "reason": "Multiple past presidents meet condition."
+  },
+  {
+   "id": "2450066249047898493",
+   "flagged": false
+  },
+  {
+   "id": "2461650092411091220",
+   "flagged": true,
+   "reason": "Competition missing."
+  },
+  {
+   "id": "2524327002970633176",
+   "flagged": false
+  },
+  {
+   "id": "2831153710042163207",
+   "flagged": false
+  },
+  {
+   "id": "3095388646952624255",
+   "flagged": false
+  },
+  {
+   "id": "3106570002018994078",
+   "flagged": false
+  },
+  {
+   "id": "3123369282351972170",
+   "flagged": false
+  },
+  {
+   "id": "3174336083384972192",
+   "flagged": true,
+   "reason": "Asks for rank, answers countries."
+  },
+  {
+   "id": "3223078186396671473",
+   "flagged": false
+  },
+  {
+   "id": "3225786180029621768",
+   "flagged": true,
+   "reason": "Type of event and number of titles unspecified."
+  },
+  {
+   "id": "3265544195062278752",
+   "flagged": false
+  },
+  {
+   "id": "3266482288575470496",
+   "flagged": false
+  },
+  {
+   "id": "3283703860386588103",
+   "flagged": false
+  },
+  {
+   "id": "3305040026749371107",
+   "flagged": true,
+   "reason": "Governing body and division unspecified."
+  },
+  {
+   "id": "3370123176042005380",
+   "flagged": false
+  },
+  {
+   "id": "3539941079129261555",
+   "flagged": false
+  },
+  {
+   "id": "3615871734488243184",
+   "flagged": false
+  },
+  {
+   "id": "3633271167425225514",
+   "flagged": true,
+   "reason": "Native versus all English speakers unspecified."
+  },
+  {
+   "id": "3777139286529199882",
+   "flagged": false
+  },
+  {
+   "id": "3784227401781265847",
+   "flagged": false
+  },
+  {
+   "id": "3917982048971101785",
+   "flagged": false
+  },
+  {
+   "id": "3937130437908018262",
+   "flagged": true,
+   "reason": "Several years could be correct."
+  },
+  {
+   "id": "3962621386318786340",
+   "flagged": false
+  },
+  {
+   "id": "3963264849514515495",
+   "flagged": true,
+   "reason": "Multiple years could be correct."
+  },
+  {
+   "id": "424689443798050894",
+   "flagged": false
+  },
+  {
+   "id": "4256420094032519493",
+   "flagged": true,
+   "reason": "Edition and record interpretation unclear."
+  },
+  {
+   "id": "4258271806751281708",
+   "flagged": false
+  },
+  {
+   "id": "4288798153560531374",
+   "flagged": true,
+   "reason": "League unspecified."
+  },
+  {
+   "id": "4346113281513449883",
+   "flagged": false
+  },
+  {
+   "id": "456203454744190722",
+   "flagged": true,
+   "reason": "Asks for a time but receives teams."
+  },
+  {
+   "id": "4617631458298630030",
+   "flagged": false
+  },
+  {
+   "id": "4629920288882936121",
+   "flagged": false
+  },
+  {
+   "id": "4725845399232398734",
+   "flagged": false
+  },
+  {
+   "id": "4779836328426505242",
+   "flagged": true,
+   "reason": "Plural list but receives one player."
+  },
+  {
+   "id": "4822751189347994335",
+   "flagged": true,
+   "reason": "Which country's president is unspecified."
+  },
+  {
+   "id": "4978971724294843820",
+   "flagged": false
+  },
+  {
+   "id": "5131776325123831695",
+   "flagged": true,
+   "reason": "Year insufficient for exact elapsed days."
+  },
+  {
+   "id": "5162866072133636188",
+   "flagged": false
+  },
+  {
+   "id": "5497426960433885420",
+   "flagged": false
+  },
+  {
+   "id": "589920303894553110",
+   "flagged": false
+  },
+  {
+   "id": "5989353811268800286",
+   "flagged": false
+  },
+  {
+   "id": "6000036608288522760",
+   "flagged": false
+  },
+  {
+   "id": "6068780420678571789",
+   "flagged": true,
+   "reason": "Football competition and recognized goals unclear."
+  },
+  {
+   "id": "6107811068253620269",
+   "flagged": false
+  },
+  {
+   "id": "6116319690634922724",
+   "flagged": false
+  },
+  {
+   "id": "619933303476878718",
+   "flagged": false
+  },
+  {
+   "id": "6260792132837226445",
+   "flagged": false
+  },
+  {
+   "id": "6271348324466812633",
+   "flagged": false
+  },
+  {
+   "id": "640155833647220414",
+   "flagged": false
+  },
+  {
+   "id": "6491823095708054516",
+   "flagged": false
+  },
+  {
+   "id": "6520790481995264631",
+   "flagged": false
+  },
+  {
+   "id": "6583414494934925813",
+   "flagged": true,
+   "reason": "Multiple valid years."
+  },
+  {
+   "id": "6585711866280682204",
+   "flagged": false
+  },
+  {
+   "id": "6677335276706646204",
+   "flagged": true,
+   "reason": "Multiple countries requested with one answer."
+  },
+  {
+   "id": "6762682807764803372",
+   "flagged": true,
+   "reason": "Asks for holder rather than bridge."
+  },
+  {
+   "id": "6817669499305304667",
+   "flagged": true,
+   "reason": "Asks for location rather than centre."
+  },
+  {
+   "id": "6831452923168450712",
+   "flagged": true,
+   "reason": "Asks for a date but returns bowl names."
+  },
+  {
+   "id": "6869577152425027404",
+   "flagged": false
+  },
+  {
+   "id": "7086267843996408983",
+   "flagged": true,
+   "reason": "Asks for time and returns locations."
+  },
+  {
+   "id": "7336593330646568839",
+   "flagged": true,
+   "reason": "Unclear sport, appears inconsistent with the FIFA final."
+  },
+  {
+   "id": "7613106769077057130",
+   "flagged": false
+  },
+  {
+   "id": "7667135009800535672",
+   "flagged": false
+  },
+  {
+   "id": "776516245718992102",
+   "flagged": false
+  },
+  {
+   "id": "7864302129708774724",
+   "flagged": false
+  },
+  {
+   "id": "7881974977278624555",
+   "flagged": false
+  },
+  {
+   "id": "7912522447294730596",
+   "flagged": false
+  },
+  {
+   "id": "7932588616172546049",
+   "flagged": false
+  },
+  {
+   "id": "7986093057091943768",
+   "flagged": false
+  },
+  {
+   "id": "806337555667215134",
+   "flagged": false
+  },
+  {
+   "id": "8078504481398353414",
+   "flagged": false
+  },
+  {
+   "id": "8100948528347920063",
+   "flagged": true,
+   "reason": "Multiple individuals can meet this condition."
+  },
+  {
+   "id": "8133401184061931985",
+   "flagged": true,
+   "reason": "Film version unspecified."
+  },
+  {
+   "id": "8173147612903404372",
+   "flagged": false
+  },
+  {
+   "id": "8187028156168278320",
+   "flagged": false
+  },
+  {
+   "id": "8511591955753771180",
+   "flagged": false
+  },
+  {
+   "id": "8565359204251319445",
+   "flagged": true,
+   "reason": "Both keys name Rome, varying only in additional population text."
+  },
+  {
+   "id": "8573211696790281913",
+   "flagged": true,
+   "reason": "Winning percentage versus wins unspecified."
+  },
+  {
+   "id": "8648501318765126657",
+   "flagged": true,
+   "reason": "Scope unclear, small counts could be for a single campaign."
+  },
+  {
+   "id": "870041728719498471",
+   "flagged": true,
+   "reason": "Criterion for highest payment unspecified."
+  },
+  {
+   "id": "8702113196720831343",
+   "flagged": false
+  },
+  {
+   "id": "9101135230293506355",
+   "flagged": false
+  },
+  {
+   "id": "9119205050899969650",
+   "flagged": true,
+   "reason": "Final match versus tournament top scorer ambiguous."
+  },
+  {
+   "id": "9196995984325453989",
+   "flagged": true,
+   "reason": "Series versus individual episode unclear."
+  },
+  {
+   "id": "9208361749717055197",
+   "flagged": false
+  }
+ ]
+}

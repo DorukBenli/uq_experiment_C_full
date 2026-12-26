@@ -1,0 +1,73 @@
+{
+  "snapshot_sha256": "b830e8942f2d58c7e68782dcf4dff2ffe8c4104a35ee881ed1ad4023cefcdba4",
+  "table_sha256": {
+    "cities500": "1523be8c6f083eeee946e1c27a0916474d0f0de4361a15104fcc70218bc4d55e",
+    "us_states": "737076b06267905c9ed1fd55dad8b942d5f4820a13e14dcdee470cf5bfa20bf4"
+  },
+  "complete_inventory": true,
+  "external_rows_checked": 0,
+  "families": 970,
+  "square_families": 370,
+  "triad_families": 600,
+  "pairs": 2680,
+  "unique_geoname_ids": 3280,
+  "same": 1340,
+  "different": 1340,
+  "opaque_rows": 1480,
+  "opaque_distinct_prompts": {
+    "first": 740,
+    "second": 740,
+    "neither": 370,
+    "both": 1480
+  },
+  "opaque_missing_value_accuracy_upper_bound": 0.5,
+  "spelling_equivalent_names": [
+    [
+      "La Grange",
+      "Lagrange"
+    ],
+    [
+      "Lake View",
+      "Lakeview"
+    ],
+    [
+      "New Castle",
+      "Newcastle"
+    ],
+    [
+      "White Hall",
+      "Whitehall"
+    ]
+  ],
+  "venues_with_other_same_state_alias_matches": 162,
+  "alias_ambiguity_with_distinct_zone": 9,
+  "primary_ids_with_other_in_state_alias_zone": [
+    4145837,
+    4258553,
+    4261628,
+    4296173,
+    4614136,
+    4617536,
+    4665608,
+    4692193,
+    4926353
+  ],
+  "state_string_embedded_in_at_least_one_zone_by_design": {
+    "triad": 181,
+    "square": 168
+  },
+  "state_modal_baseline": {
+    "correct_zones": 5207,
+    "total_zones": 5360,
+    "correct_labels": 2561,
+    "total_labels": 2680
+  },
+  "bare_america_bidirectional_substring_matches": 5358,
+  "scope": [
+    "Ground truth is the pinned primary name and state, not any alternate alias or UTC offset.",
+    "The raw spelling collisions do not share selected IDs. Keep one family per normalized name.",
+    "The 50% upper bound assumes equal sampling of complete opaque squares and only the displayed fields.",
+    "Use exact IANA IDs. Loose substring matches can accept the bare continent.",
+    "Other-corpus checks cover exact IDs, groups, text and GeoNames keys when supplied, not semantic disjointness."
+  ]
+}

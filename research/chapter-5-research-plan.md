@@ -1,6 +1,6 @@
 # Chapter 5 research plan | When does asking the user actually help?
 
-**E3 follow-up** · 26 December 2026 · Base revision `96b4eea` · Planning only
+**E3 follow-up** · 26 December 2026 · Base revision `96b4eea` · [Execution record](chapter-5/status.md) · [Paused checkpoint and restart instructions](../chapter-5-results/README.md)
 
 [Dec 21 report, Section 5, pp. 9–10](../when-should-a-language-model-ask-again-followup-Dec21%20%281%29.pdf#page=9) · [Pilot design, pp. 5–8](../when-should-a-language-model-ask-again-followup-Dec21%20%281%29.pdf#page=5) · [Original ClariQ study, Sections 7–8](../technical-report/when-should-a-language-model-ask-again.pdf#page=9)
 
@@ -8,16 +8,16 @@
 
 **Training decision.** Implement [SEA](https://arxiv.org/abs/2611.02956) with frozen Llama and Qwen. SEA decomposes uncertainty from model predictions across possible interpretations. It needs no learned SEA weights or labeled training corpus. Use the 40 GB A100 for hidden-state extraction, generation and scoring responses under both models. Train the E3 logistic probe, semantic entropy probe and supervised comparison models separately for each reader. These fits can run on CPU. Sparse autoencoder training is outside Section 5.
 
-## Checklist for the next session
+## Chapter 5 progress
 
-| PDF item | Starting point | Completion evidence |
+| PDF item | Status | Evidence and remaining work |
 |---|---|---|
-| Priority · Improve the dataset | Partial. Open-book records and a hybrid catalogue exist. | Source and split manifests, verified labels, evidence conditions and independent counts for every slice |
-| 1 · Inspect the Section 4.5 anomaly | Blocked on the original generations | Per-case audit with the original matcher, or explicit unresolved status |
-| 2 · Complete baselines | Partial. Two-choice SEA and several controls exist. | Matched predictions, cost and uncertainty intervals for every included method |
-| 3 · Scale to Qwen and several seeds | Both readers have prior runs. Sampling repetitions remain. | Same evaluation on both readers with per-seed results |
-| 4 · Replay ClariQ | Historical outcomes verified. E3 allocation remains. | Frozen E3 ranking on 450 conversations, including the initial-error analysis |
-| 5 · Check the three readings | Findings recorded below | Confirm implementation decisions against the papers before freezing the protocol |
+| Priority · Improve the dataset | [x] Built and frozen | [1,621 held-out requests](chapter-5/data-audit.md). Some slices are too small to reach the target. |
+| 1 · Inspect the Section 4.5 anomaly | [ ] Blocked | [Missing original generations](chapter-5/historical-audit.md). The new experiment cannot explain those 116 cases. |
+| 2 · Complete baselines | [ ] Paused | [E3 and five output features](chapter-5/tables/primary.csv) complete for both readers on development. Matched sampling comparisons remain. |
+| 3 · Scale to Qwen and several seeds | [ ] Paused | [Both readers completed development](chapter-5/tables/greedy-costs.csv). Both readers sampled seed 20261221. Qwen cross-scoring stopped at 195/391 batches. No held-out run. |
+| 4 · Replay ClariQ | [ ] Paused | [450 histories and archived outcomes verified](chapter-5/replay-source.md). Frozen E3 allocation remains. |
+| 5 · Check the three readings | [x] Complete | [Paper versions, sections and implementation decisions](chapter-5/decisions.md) |
 
 **Scope.** Omit the lexical / TF-IDF baseline as requested. Keep the same-answer anomaly as a validity check within E3. The settings below are proposed defaults where the PDF leaves a choice. Before the first model run, complete the source inventory and the reading checks in item 5. The historical audit can proceed independently.
 
@@ -39,12 +39,17 @@ The closed-book pilot had 800 ambiguous states. Only 22 different-answer states 
 
 **Feasibility check.** The [earlier data audit](clarification-evidence.md) found 420 candidate AmbigQA training questions with distinct rewrites and equal normalized answer sets, and 4,559 with disjoint sets after removing 45 known overlaps. Categories can overlap. AmbigDocs had 25,268 training rows and zero qualifying equal-string pairs. Its card lists Apache-2.0, AmbigQA's lists CC BY-SA 3.0 and the SituatedQA manifest records CC BY-SA 4.0. Record source revisions, attribution and usage terms before packaging. Each candidate still needs label verification.
 
-- [ ] **Inventory first.** For each source, count distinct requests, entities, interpretations, answer sets, evidence availability and human replies. Check whether the Dec 21 pilot overlaps any planned test IDs. Where IDs are missing, flag possible exposure. Exclude ambiguous provenance from claims of fresh testing.
-- [ ] **Split by family.** Link source IDs, normalized requests, paraphrases, related entities or timelines and duplicated transcripts across sources. Put all rewrites, single-intent prompts, evidence masks and swaps of a family together. Fit preprocessing and tune regularization inside training folds. Freeze the manifest and check zero train/test family overlap. If connected groups exhaust the pool, report the shortfall and collect new families.
-- [ ] **Build both main sets.** Pair same-answer and different-answer requests while holding wording and evidence layout as constant as possible. In the catalogue, require a private intended hotel or restaurant and a requested property. Exclude requests that delegate a choice. Require two independently checked gold answers. Have two reviewers verify distinct readings, answer equivalence and evidence without model outputs. Log disagreements and exclusions.
-- [ ] **Control evidence.** Cross both records visible, only the first visible, only the second visible and neither visible. Prevent deduction from remaining rows or a fixed answer balance. Randomize ordering. Check the known date shortcut using the archived [binding swaps](ask-again-uncertainty/holdout/data/README.md). Mark artificial records separately. Measure zero, one or two correct single-intent responses for each model. Evidence availability is controlled. Actual model knowledge is observed indirectly.
-- [ ] **Check scale before expanding.** Use development families to estimate prevalence. Target several hundred independent positives per feasible slice. For planning, 300 at a 20% positive rate requires about 1,500 independent cases. Report group counts, positives, negatives and harms by source, evidence, answer agreement and reader. A slice with zero correct clarified answers cannot contain positive gains. Label such structural zeros and sparse cells explicitly. Never select test items by their observed gains.
-- [ ] **Review transfer viability.** Inspect a random 100 of the 420 candidate shared-answer questions, reserving those families for audit only. Distinguish two real intentions from paraphrases. If the pool falls short, use the catalogue for the shared-answer test and report AmbigQA coverage as observed. Collect human replies to privately assigned referents where feasible. Do not infer natural user intent from a scripted response.
+- [x] **Inventory first.** For each source, count distinct requests, entities, interpretations, answer sets, evidence availability and human replies. Check whether the Dec 21 pilot overlaps any planned test IDs. Where IDs are missing, flag possible exposure. Exclude ambiguous provenance from claims of fresh testing.
+- [x] **Split by family.** Link source IDs, normalized requests, paraphrases, related entities or timelines and duplicated transcripts across sources. Put all rewrites, single-intent prompts, evidence masks and swaps of a family together. Fit preprocessing and tune regularization inside training folds. Freeze the manifest and check zero train/test family overlap. If connected groups exhaust the pool, report the shortfall and collect new families.
+- [x] **Build both main sets.** Pair same-answer and different-answer requests while holding wording and evidence layout as constant as possible. In the catalogue, require a private intended hotel or restaurant and a requested property. Flag delegation and keep an exclusion comparison. Require two independently checked gold answers. Log disagreements and exclusions. See the [review and independent record checks](chapter-5/data-audit.md).
+- [x] Use two AI screens for temporal and AmbigQA questions before looking at model outputs. Independently verify catalogue values from source records.
+- [x] Review the 375 venue triples before predicting held-out outcomes. [Content review](chapter-5/data/catalogue_content.json) and [independent answer checks](chapter-5/data/catalogue_verified.json) cover matching, differences and ambiguous histories. These are AI and programmatic checks.
+- [ ] Exclude choices delegated to the assistant in the venue analysis. Compare the 339 original groups, 338 without an explicit contradiction, and 330 without all nine flagged histories.
+- [x] **Control evidence.** Cross both records visible, only the first visible, only the second visible and neither visible. Prevent deduction from remaining rows or a fixed answer balance. Randomize ordering. Check the known date shortcut using the archived [binding swaps](ask-again-uncertainty/holdout/data/README.md). Mark artificial records separately. Measure zero, one or two correct single-intent responses for each model. Evidence availability is controlled. Actual model knowledge is observed indirectly.
+- [x] **Check scale before expanding.** Use development families to estimate prevalence. Target several hundred independent positives per feasible slice. For planning, 300 at a 20% positive rate requires about 1,500 independent cases. See the [development counts](chapter-5/tables/base-rates.csv).
+- [ ] Report held-out group counts, positives, negatives and harms by source, evidence, answer agreement and reader. A slice with zero correct clarified answers cannot contain positive gains. Label such structural zeros and sparse cells explicitly. Never select test items by their observed gains.
+- [x] **Review transfer viability.** Inspect a random 100 of the 420 candidate shared-answer questions, reserving those families for audit only. Distinguish two real intentions from paraphrases. If the pool falls short, use the catalogue for the shared-answer test and report AmbigQA coverage as observed. The 100 audited questions and related families are excluded.
+- [ ] Collect human replies to privately assigned referents where feasible. Do not infer natural user intent from a scripted response.
 
 **Release criterion.** Freeze the answer key, alias rules, prompts, reader revisions, seeds, partitions and exclusions before generating locked outcomes. Use only the development data until then. If no fresh cohort is large enough, complete the retrospective comparisons and label the remaining confirmation gap. If fresh temporal families are available, reserve them for an additional within-source test.
 
@@ -53,7 +58,7 @@ The closed-book pilot had 800 ambiguous states. Only 22 different-answer states 
 - [ ] Recover `MyDrive/uq_E3_pilot/gen-llama.json`, `states.json`, `e3_pilot.py` and `results-llama/rows.json` if available. The original generations were absent from the workspace, 12 repository ZIPs and connected Drive searches on 26 December. See the [previous search record](ask-again-uncertainty/decisions.md).
 - [ ] On CPU, join the ambiguous and single-year outputs by question and year. Recreate the original 800 ambiguous and 1,207 single-year counts. Reproduce the 116-case denominator and rounded 51% result before attributing a cause.
 - [ ] Review all 116 cases. Tabulate requests for clarification, year copying, current-year defaults, multiple answers, paraphrase or matcher failures, other factual errors and unresolved cases. Preserve raw strings, original labels and adjudicated labels. Report how many apparent gains survive review.
-- [ ] If the archive remains unavailable, leave this historical explanation unresolved. A fresh run using the described configuration is a replication with a new run ID. Continue the independent Section 5 tasks.
+- [x] If the archive remains unavailable, leave this historical explanation unresolved. A fresh run using the described configuration is a replication with a new run ID. Continue the independent Section 5 tasks.
 
 ## 2 · Complete the E3 comparison
 
@@ -72,6 +77,10 @@ Use the recorded normalized equality, containment or token F1 ≥ 0.6 rule for p
 
 For same-answer cases, compare the truthful reply with a reply naming both alternatives and a reminder that repeats the original question without adding facts. Apply the same final instruction across arms. Report each arm's accuracy. A direct-answer failure can create a positive label even when the reply adds no answer-relevant information.
 
+- [x] Generate the direct answer, two substitutions and four dialogue controls for all 10,528 development rows per reader. [Outcomes](chapter-5/tables/knowledge.csv)
+- [x] Compare exact aliases and loose scoring. Review all disagreements on shared-answer development rows with both records visible, with reader and treatment labels hidden. [Adjudication results](chapter-5/tables/dispute-sensitivity.csv)
+- [ ] Complete the same outcome comparisons and review of disputed responses on held-out data.
+
 ### What gets trained
 
 | Model or method | Fitting target and inputs | Test-time access |
@@ -82,8 +91,9 @@ For same-answer cases, compare the truthful reply with a reply naming both alter
 | Supervised baselines | Fit Tier 1, 2 and 4 individually and jointly on the same E3 labels. Include the PDF's SE + MI + P(ask) combination. Compare all outputs alone, hidden states alone, and both together. | Count all calls needed to obtain input features |
 | SEA and raw sampling baselines | No E3 labels for estimation. Generate and score possible answers from frozen readers. | Pre-reply prompt and explicitly documented assumptions about possible intents |
 
-- [ ] Use five outer folds grouped by family, with grouped inner folds for choice of regularization and any layer selection. Use layer 16 as the fixed pilot comparison. Also retain layers 8, 24 and 32 where available, using the final available block for a shallower model. Record exact indices. Fit scaling inside folds and use out-of-fold predictions for stacked models. Refit on development only after choices are fixed.
-- [ ] Keep labeled outcomes in a separate table. No actual future reply, reference mapping, correct-answer flag, post-reply activation or test-derived threshold may enter a decision. Separate methods given candidate intents from methods generating them. Compare combinations with matching access.
+- [x] Use five outer folds grouped by family, with grouped inner folds for choice of regularization and any layer selection. Use layer 16 as the fixed pilot comparison. Also retain layers 8, 24 and 32 where available, using the final available block for a shallower model. Record exact indices. Fit scaling inside folds and use out-of-fold predictions for stacked models. Refit on development only after choices are fixed.
+- [x] Keep labeled outcomes in a separate table. No actual future reply, reference mapping, correct-answer flag, post-reply activation or test-derived threshold may enter a decision. Separate methods given candidate intents from methods generating them.
+- [ ] Compare combinations with matching access on the [frozen panels](chapter-5/transfer-protocol.md).
 
 ### Baseline checklist
 
@@ -95,11 +105,16 @@ For same-answer cases, compare the truthful reply with a reply naming both alter
 | 3 | Linear ambiguity probe and CO-SemEnt | For CO-SemEnt, generate clarifications, group by interpretation using deterministic semantic clustering and take entropy of cluster frequencies. The objects being grouped are interpretations. |
 | 4 | Letter-averaged P(ask), unconstrained asking rate, original [Doruk probe](../pipeline/pretoken-steering/reclarification/followup/evaluate.py) | Reverse A/B assignments and realign. Measure spontaneous questions without an answer-only instruction. Keep the old probe's training target distinct from E3. |
 
-- [ ] Verify INTENT-SIM and CO-SemEnt separately on fixed examples. Save the simulated responses, interpretations, memberships and cluster counts so their entropies can be checked independently.
+- [x] Verify INTENT-SIM and CO-SemEnt separately on fixed examples.
+- [ ] Save the simulated responses, interpretations, memberships and cluster counts so their entropies can be checked independently.
 - [ ] Validate SEP against held-out semantic entropy labels before evaluating it on the E3 target. Reuse direct samples for the raw entropy comparison.
+- [x] Save full development predictions for E3, supervised outputs, their combination, other layers, ambiguity and answer-difference probes. [Paired results](chapter-5/tables/primary.csv) · [Generation costs](chapter-5/tables/greedy-costs.csv)
 - [ ] Save row-level predictions and costs for each baseline. Test the incremental value of the E3 representation against equally supervised combinations. A win over an unsupervised method alone is insufficient.
 
 ### Full SEA on the A100
+
+- [x] Save both readers’ answer samples for development seed `20261221` and finish Llama cross-scoring (344/344 batches).
+- [ ] Finish Qwen cross-scoring for that seed (195/391 complete), then group answers by meaning and estimate the SEA components.
 
 The repository already calculates [the exact two-choice decomposition](ask-again-uncertainty/analysis/probes.py). Use that as a numerical check. Section 5 still needs sampled, free-text SEA with a model ensemble and an explicit epistemic term.
 
@@ -116,17 +131,21 @@ Epistemic          = H(q) − mean over m of H(q[m])
 Total              = H(q)
 ```
 
-- [ ] Verify additivity, zero epistemic uncertainty with one member, zero specification for identical conditional distributions, and agreement with the two-choice implementation on a fixed fixture. Inspect sampling instability and unexplained negative estimates before publication. Preserve raw estimates.
+- [x] Verify additivity, zero epistemic uncertainty with one member, zero specification for identical conditional distributions, and agreement with the two-choice implementation on a fixed fixture. [Numerical checks](chapter-5/sea-methods.md)
+- [ ] Inspect sampling instability and unexplained negative estimates before publication. Preserve raw estimates.
 - [ ] Compare specification with observed clarification benefit, report the other terms separately and include them in the supervised baseline. Two fixed models approximate between-model disagreement. Additional sampling seeds do not create new ensemble members. A fine-tuned checkpoint ensemble is unnecessary for this first Section 5 implementation.
 
 ## 3 · Run both readers and multiple seeds
 
 Use the [existing checkpoint revisions](ask-again-uncertainty/plan.md) for Llama 3.1 8B Instruct and Qwen2.5 7B Instruct. Freeze weights. Proposed sampling seeds are 20261221, 20261222 and 20261223. Keep evaluation cases, labels and outer folds fixed across sampling seeds. Record separate seeds for model fitting. Reuse deterministic greedy outputs after checking reproducibility.
 
-- [ ] **First GPU batch.** Verify the actual device and free memory. Run 16 development families across answer types and visibility conditions. Load one reader at a time in BF16. Store hidden vectors only at selected positions. Check padding, template, masks, truncation, option reversal, checkpoint identity, memory and restart behavior.
-- [ ] **Estimate cost before scaling.** At 1,000 states and three seeds, generated-intent SEA alone requires 300,000 answer draws and up to 3 million candidate/context scores before deduplication. Benchmark throughput and storage. Cache by input, model, prompt, decoding settings and seed. Run sampling for both readers before the cross-scoring pass. Save resumable shards outside ephemeral Colab storage.
-- [ ] **Report Section 4 metrics.** Compute AUROC on ambiguous states, AUROC among initially wrong answers, flags above the ambiguous-state median by slice, and realized accuracy when asking on half the states. Keep no-ask, random-half, hindsight-best-half and always-ask controls. Split cutoff ties fractionally. Report costs per decision, sampled tokens, wall time and peak memory.
-- [ ] **Quantify uncertainty.** For fixability, compare corrected versus still-wrong intent branches among initially wrong branches, reusing the single pre-reply prediction. If the recovered pilot uses a different filter, reproduce it separately. Report each reader and seed, paired differences and 95% intervals resampling whole source families. Never multiply sample size by the number of seeds, prompts or swaps.
+- [x] **First GPU batch.** Verify the actual device and free memory. Run 16 development families across answer types and visibility conditions. Load one reader at a time in BF16. Store hidden vectors only at selected positions. Check padding, template, masks, truncation, option reversal, checkpoint identity, memory and restart behavior.
+- [x] **Estimate cost before scaling.** At 1,000 states and three seeds, generated-intent SEA alone requires 300,000 answer draws and up to 3 million candidate/context scores before deduplication. Benchmark throughput and storage. Cache by input, model, prompt, decoding settings and seed. [Panel sizes and cost assumptions](chapter-5/transfer-protocol.md)
+- [ ] Run sampling for both readers before the cross-scoring pass. Save resumable shards outside ephemeral Colab storage.
+- [x] **Report Section 4 metrics on development for both readers.** Compute AUROC on ambiguous states, AUROC among initially wrong answers, flags above the ambiguous-state median by slice, and realized accuracy when asking on half the states. Keep no-ask, random-half, hindsight-best-half and always-ask controls. Split cutoff ties fractionally. [Results](chapter-5/tables/primary.csv) · [Flags](chapter-5/tables/primary-flags.csv)
+- [ ] Complete held-out and per-seed comparisons. Report costs per decision, sampled tokens, wall time and peak memory.
+- [x] **Quantify uncertainty on the development comparison.** For fixability, compare corrected versus still-wrong intent branches among initially wrong branches, reusing the single pre-reply prediction. If the recovered pilot uses a different filter, reproduce it separately.
+- [ ] Report each reader and sampling seed, paired differences and 95% intervals resampling whole source families. Never multiply sample size by the number of seeds, prompts or swaps.
 
 ## 4 · Replay the second ClariQ exchange
 
@@ -137,13 +156,14 @@ Use the [existing checkpoint revisions](ask-again-uncertainty/plan.md) for Llama
 | Llama | 50 | 31 | 13 | 0.537 |
 | Qwen | 51 | 30 | 12 | 0.562 |
 
-- [ ] Recreate the original option list, ordering and first exchange. Re-extract the same pre-reply hidden layer for each reader. Verify pre/post choices against the saved rows. Use each reader's **frozen E3 probe** across both option orders and average its predictions. Keep the assigned goal and second reply hidden. No ClariQ label fitting.
+- [x] Recreate the original option list, ordering and first exchange. [Reconstructed prompts](chapter-5/replay-source.md)
+- [ ] Re-extract the same pre-reply hidden layer for each reader. Verify pre/post choices against the saved rows. Use each reader's **frozen E3 probe** across both option orders and average its predictions. Keep the assigned goal and second reply hidden. No ClariQ label fitting.
 - [ ] Rank all conversations within each topic before observing correctness. Give half a second exchange per conversation on average, sharing cutoff ties. Use the initial goal prediction if stopped and the prediction after the recorded second exchange if selected. Compare prior goal entropy, P(ask), random and the original probe.
 - [ ] Report equal-topic accuracy, fixes, harms and corrected-versus-still-wrong AUROC among the 81 initial errors per reader. Bootstrap topics. Repeat the original diagnostic that randomizes allocation within initially correct and wrong groups while preserving the number of turns each group received. Use that diagnostic only after scoring. A model can find likely errors yet fail to rank the repairable ones.
 
 ## 5 · Reading decisions to verify before locking the study
 
-- [ ] Record paper versions, relevant sections and implementation deviations in the run manifest. Check the full SEA paper, Kamiński's known-unknowns section and Dey's full workshop paper against the planned methods below. Resolve discrepancies before starting the locked run.
+- [x] Record paper versions, relevant sections and implementation deviations in the [run manifest](chapter-5/transfer-lock.json) and [study decisions](chapter-5/decisions.md). Check the full SEA paper, Kamiński's known-unknowns section and Dey's full workshop paper against the planned methods below. Resolve discrepancies before starting the locked run.
 
 ### Required readings
 
@@ -169,7 +189,9 @@ Use the [existing checkpoint revisions](ask-again-uncertainty/plan.md) for Llama
 
 **Search record.** The review covered arXiv, ACL Anthology, Semantic Scholar and general web results from 26 December 2021 to 26 December 2026. Searches covered SEA estimation and amortization, INTENT-SIM and CO-SemEnt sampling, and semantic entropy probe targets. Eight of 14 shortlisted papers across this and the [development review](clarification-evidence.md) were retained by relevance. Comparable citation counts were unavailable. Three sparse-autoencoder papers, two dataset papers and one candidate-recovery paper were left out of the methods review.
 
-## Handoff for persistent execution
+## Handoff for a future session
+
+**Paused on 26 December by request.** Use the [saved checkpoint](../chapter-5-results/README.md) if work resumes. The steps below describe the original plan. No jobs are scheduled.
 
 1. **Start on CPU.** Build the source inventory, duplicate groups and split manifest. Recheck the missing pilot file and finish the reading decisions. Save a table of feasible slice sizes and unfillable gaps.
 2. **Use the A100 on development cases.** Verify the greedy labels and pre-reply vectors first, then test the SEA identity and cross-scoring pipeline. Estimate cost from the measured batch. Finish all baselines and fit probes using development folds only.

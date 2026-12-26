@@ -1,0 +1,50 @@
+[
+  {
+    "name": "chapter5-pilot-v1.zip",
+    "sha256": "2cc67be2e3d434dca0b9b3a1c835e9dd48c6146e0c54d8453498e6a380f7a487",
+    "files": 71,
+    "base": "research/chapter-5/runs"
+  },
+  {
+    "name": "chapter5-dev-llama-v1.zip",
+    "sha256": "cba5bd34afb4224c3b3ab959733182fc4f9dc7effb6f23435e0a3b9d8c03bac1",
+    "files": 577,
+    "base": "research/chapter-5/runs"
+  },
+  {
+    "name": "chapter5-dev-qwen-v1.zip",
+    "sha256": "93be54e928815374bdd9cad25c2177302dc06e426669315bdf74f9c0c3acbf92",
+    "files": 578,
+    "base": "research/chapter-5/runs"
+  },
+  {
+    "name": "chapter5-fits-llama-v1.zip",
+    "sha256": "a573675f2f3d4514b094b956d29db2a527ea457c38aadb49fd96bf3fcb125d39",
+    "files": 27,
+    "base": "research/chapter-5/runs"
+  },
+  {
+    "name": "chapter5-fits-qwen-v1.zip",
+    "sha256": "98ad9cb4a83c7753508d8e2eb7e3f423e95a40914da5e883efe2ef1928eccb7a",
+    "files": 27,
+    "base": "research/chapter-5/runs"
+  },
+  {
+    "name": "chapter5-samples-main-20261221.zip",
+    "sha256": "37343fcfa1c5b7182f1c1115719416bc3421da45016af1eb05445e2e92630249",
+    "files": 1538,
+    "base": "research/chapter-5/runs"
+  },
+  {
+    "name": "chapter5-paused-20261226.zip",
+    "sha256": "baa5124f5451d0b563efcfe8670cdb6bd7af15328f437b52c3c6a349bf603c8f",
+    "files": 2087,
+    "base": "research/chapter-5/runs"
+  },
+  {
+    "name": "chapter5-input-lock-b8c07f66.zip",
+    "sha256": "8fffb54d3983db389bb7c900e3d8cef9f2c14ae29376ce93468fa62700ae00f6",
+    "files": 4,
+    "base": "research/chapter-5/build"
+  }
+]

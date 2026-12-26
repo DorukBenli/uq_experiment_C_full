@@ -1,0 +1,8675 @@
+{
+ "scope": "AI coordinator, pre-outcome screening for distinguishable rewrites with plausible recorded gold. G plausible, U uncertain, I mismatch, P synonymous. No fact checking. Original finite blinded pool order.",
+ "shared": [
+  {
+   "id": "-2144372317054531519",
+   "code": "U",
+   "reason": "Film versus game actor needs verification.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8258621108537485905",
+   "code": "U",
+   "reason": "Acting term and confirmed term ambiguous.",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "-4001267792440794084",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "id": "1238504646107246242",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4999508381247873242",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-1963709915438037640",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6140938122671246509",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2486256954907333677",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "2604048321076410233",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "id": "-681131668300188502",
+   "code": "P",
+   "reason": "Size and personnel plus aircraft overlap.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "149690305019483912",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5586737224663887799",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-5550628366155000278",
+   "code": "U",
+   "reason": "Same first name may denote different surnames.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-9130863217444540918",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5891789864589397900",
+   "code": "I",
+   "reason": "Several unparsed rewrites and multiple body locations.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-7864156007933963224",
+   "code": "U",
+   "reason": "Ordinal office versus acting office uncertain.",
+   "pair": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "id": "4302775411383930550",
+   "code": "U",
+   "reason": "Earnings scope undefined.",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "1208784703146236818",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-3984944630289160951",
+   "code": "I",
+   "reason": "AP and panel not interchangeable and answer already given.",
+   "pair": [
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "id": "3402342479976380168",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5922507477400231116",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-7997561833363286852",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7065468119610642639",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "-2032163577413472624",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "4228922453149969389",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7889856027078703557",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-3966512856246462772",
+   "code": "U",
+   "reason": "Premier territory or showing uncertain.",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "-7367295456381053406",
+   "code": "I",
+   "reason": "Changes both work and event.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "9009160894096908051",
+   "code": "P",
+   "reason": "Musical and 1982 performance may coincide.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7368502948550093171",
+   "code": "U",
+   "reason": "Piped variants, credits uncertain.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1537996802837104777",
+   "code": "I",
+   "reason": "Piped question formatting.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3532138327913913061",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "8165783347919842631",
+   "code": "U",
+   "reason": "Competition rules and cutoff uncertain.",
+   "pair": [
+    0,
+    3,
+    7
+   ]
+  },
+  {
+   "id": "1327225199176722517",
+   "code": "I",
+   "reason": "Stage work versus movie mismatch.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3044532153122974495",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "5424720810620334346",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7050776872515855067",
+   "code": "U",
+   "reason": "Characterization as partly deciphered unclear.",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "-554960551236863452",
+   "code": "I",
+   "reason": "Region versus preview are overlapping conditions.",
+   "pair": [
+    0,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "2617288598166520625",
+   "code": "I",
+   "reason": "Second intent includes a resolving condition unavailable in the first.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "7049986611922892520",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5977557104954330791",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-8610857197835462616",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-3492262109875250492",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "id": "-3399196681612375586",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6737188759386858521",
+   "code": "U",
+   "reason": "Boundary varies by year.",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "-1344352181151357342",
+   "code": "I",
+   "reason": "Varying geographic granularity in aliases.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3703265415676796270",
+   "code": "G",
+   "pair": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "2074116551547919110",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4633536501376752484",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2319296994210297156",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "3530673572028065618",
+   "code": "I",
+   "reason": "Different relationship questions.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6956041147344590351",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-693785275542981263",
+   "code": "I",
+   "reason": "Changes composition of the group and place requested.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-871144285163591514",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3064564948578552591",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "9151560623663666404",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-5842328631461453225",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "4813232996877019557",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6498599530069237686",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-952153851564315942",
+   "code": "U",
+   "reason": "Shared vocal performance insufficiently specified.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-5243256183843802669",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5562749858832838419",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "2260747624150401117",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1282485785501394545",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "486381116569685108",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "id": "-1262183951566653064",
+   "code": "U",
+   "reason": "Volume versus television release unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6751507633059738963",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-6228868976593966787",
+   "code": "U",
+   "reason": "Size measure absent.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "8954608607400550507",
+   "code": "I",
+   "reason": "Term length and maximum number of terms differ.",
+   "pair": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "6373189865465953269",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "7728312546062633433",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2054536745116975268",
+   "code": "I",
+   "reason": "Inconsistent alias sets include partial authors.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4587395275839860320",
+   "code": "U",
+   "reason": "Tournament sport missing.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-4895283309082201871",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3393143616794722345",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2421616108468028515",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3895533338240032178",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "3341682738047765749",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "-5560135748914851951",
+   "code": "I",
+   "reason": "Confounds site, state and physical conditions.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6206949471155505309",
+   "code": "I",
+   "reason": "British denomination inconsistent.",
+   "pair": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "-784016355923707911",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-3360386181676384710",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4863819055370896563",
+   "code": "U",
+   "reason": "Per-game rates depend on cutoff.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3670630515927162191",
+   "code": "U",
+   "reason": "League unspecified.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "6488257315421776490",
+   "code": "U",
+   "reason": "Missing survey definition and date.",
+   "pair": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "1877203067724960372",
+   "code": "U",
+   "reason": "Number of openers unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3388713917940780506",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "4155947363378300476",
+   "code": "I",
+   "reason": "Adds an arbitrary qualification unlike total.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "7350787202675599337",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4017549471362073279",
+   "code": "I",
+   "reason": "MLB and minor league framing.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6908114247483675649",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-5961938308008610407",
+   "code": "U",
+   "reason": "No season specified.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "9026235282750874915",
+   "code": "I",
+   "reason": "Changes scope to Pauline letters.",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "5995263309509719627",
+   "code": "U",
+   "reason": "Cameo character unclear.",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "8916586607977434929",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5626962121106474846",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "904748327672745284",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1916589207381859814",
+   "code": "G",
+   "pair": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "6198630121112059054",
+   "code": "U",
+   "reason": "Exact line attribution to the book unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5150093223057810909",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-762102583960152526",
+   "code": "I",
+   "reason": "Male winner used as female winner.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6451194468465202465",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-910448024442068927",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5805290977774653612",
+   "code": "I",
+   "reason": "Broken compound date and person answer.",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "-8324176559789817983",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "3664042723688763263",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "8559430395682833487",
+   "code": "U",
+   "reason": "Reference time and measure missing.",
+   "pair": [
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "id": "-2906544481519644931",
+   "code": "U",
+   "reason": "Release year uncertain.",
+   "pair": [
+    0,
+    1,
+    6
+   ]
+  },
+  {
+   "id": "1637466654052277256",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3673743970141907080",
+   "code": "U",
+   "reason": "Missing indoor versus outdoor distinction.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "5788148909338012506",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4887988479525619894",
+   "code": "U",
+   "reason": "Undated last event.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1620255561707873896",
+   "code": "U",
+   "reason": "Budget year and aid accounting missing.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-4208163351706404025",
+   "code": "I",
+   "reason": "Original song and artist key inconsistent.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3379515158732888606",
+   "code": "I",
+   "reason": "Unclear how one desert stands for three.",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "6074154459961332652",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "-6740292952182226606",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-5977650768271823530",
+   "code": "U",
+   "reason": "Streak definition unspecified.",
+   "pair": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "511018684120604067",
+   "code": "I",
+   "reason": "Multiple piped versions.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-8852704399744445062",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "8998592255416737674",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4340403798319108950",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1143071871860887894",
+   "code": "U",
+   "reason": "Two counting scopes unclear for video type.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3657794881426051628",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-9181630027674451815",
+   "code": "U",
+   "reason": "Original lead and replacement roles ambiguous.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "8248431200493435135",
+   "code": "U",
+   "reason": "Changes both type and attrition assumption.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-2211270112897054069",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3401988161416483294",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "6940012775146301301",
+   "code": "P",
+   "reason": "Describes the same union date through corresponding laws.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "9146479592359725190",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3615115037406916095",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6660773783523571339",
+   "code": "U",
+   "reason": "Treasury note terminology ambiguous.",
+   "pair": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "1786657947117675880",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "6811938153834854976",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3337906566482902344",
+   "code": "U",
+   "reason": "Writing and performing conflated.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-7557360761999870489",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-2674430041118411854",
+   "code": "U",
+   "reason": "Landfall and impact definitions unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8787172418860604319",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-5340390820201114146",
+   "code": "U",
+   "reason": "Year and wealth measure missing.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3456515811667569969",
+   "code": "U",
+   "reason": "Calendar year and NFL season differ.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-9015118951371392220",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3036700087778896814",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-3681457357452826929",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-473298815511751233",
+   "code": "U",
+   "reason": "Venue and team scopes overlap.",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "-4445309380336250096",
+   "code": "I",
+   "reason": "Singer key questionable for feature film.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "6920312499280332266",
+   "code": "P",
+   "reason": "Same question, no distinct referent.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "235283426819514313",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "697242153219925083",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2607664419443134525",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "id": "-2060808543212792230",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-7704334616429478492",
+   "code": "U",
+   "reason": "Date and year mixed in the same alias set.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-3793147274343404690",
+   "code": "U",
+   "reason": "Capacity and core edition confused.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1581744565612394421",
+   "code": "U",
+   "reason": "Variable practice and different roles.",
+   "pair": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "3513199617607326350",
+   "code": "U",
+   "reason": "Several possible firsts.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-7287666268987876677",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "id": "13284020083406348",
+   "code": "U",
+   "reason": "Country definition and cutoff ambiguous.",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "880912729690786626",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "id": "2027548876756782696",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6693893977926520813",
+   "code": "U",
+   "reason": "Multiple comic continuities.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8451928604492906682",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-5471096204349170309",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "1285927484899081721",
+   "code": "U",
+   "reason": "Song versus album role conflated.",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "4620215818105761706",
+   "code": "U",
+   "reason": "Missing reference date.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4179542839763804852",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1037833383386197110",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8418018314071439928",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "30060302133795711",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2413363664355682662",
+   "code": "I",
+   "reason": "Individual senators counted as complete aliases for two.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-5258550736569772610",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3026202332659182869",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "5917538688218505304",
+   "code": "P",
+   "reason": "Same place initial in overlapping names.",
+   "pair": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "-7369330480671465386",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2410486337128209791",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3363860247728509718",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-3182200894775355325",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3659019544606711530",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-4338927384762344241",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "7313088452108061108",
+   "code": "I",
+   "reason": "Different years in the shared key set.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4998204550403341548",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-7077726055134514365",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-8364934191856372867",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "id": "2768329996961363403",
+   "code": "I",
+   "reason": "Explicit alternatives include the answer.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7386059312149145810",
+   "code": "G",
+   "pair": [
+    0,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "-4722118372842957531",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-9026025399127295269",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-5117526355389369643",
+   "code": "U",
+   "reason": "Aliases contain alternatives not clean values.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2576360884323654666",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6023324052929614087",
+   "code": "U",
+   "reason": "Reference date missing.",
+   "pair": [
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "id": "3197910429434597276",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8501176465699853090",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-7471340700866826003",
+   "code": "I",
+   "reason": "Medal count for bronze questionable.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-7869146853815250428",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1970050246851200187",
+   "code": "I",
+   "reason": "Men's team record suspect.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5987368326243971750",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "4995915742862453716",
+   "code": "U",
+   "reason": "Immigration category unspecified.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1661377416561641",
+   "code": "G",
+   "pair": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "-1849339712877308544",
+   "code": "U",
+   "reason": "More than one residence.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2433903014343400592",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-2650901602755295162",
+   "code": "U",
+   "reason": "Sport and team scope unspecified.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-4367968457121283924",
+   "code": "I",
+   "reason": "Oversimplifies multiple jurisdictions.",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "8631846294127398098",
+   "code": "U",
+   "reason": "Different entities unclear as substitute intents.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1584795536509457191",
+   "code": "I",
+   "reason": "Head of state versus government.",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "2710810910439429951",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "id": "-9189482665289381562",
+   "code": "I",
+   "reason": "Role not in first film.",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "4499439581461449496",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "2121259092705466941",
+   "code": "U",
+   "reason": "Units missing.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "5492453899314699641",
+   "code": "U",
+   "reason": "Career record uncertain.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6121717581130525390",
+   "code": "I",
+   "reason": "Changed question type.",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "-6117876687987404207",
+   "code": "U",
+   "reason": "Broadcast unspecified.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3248419305586561643",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1237920926774398276",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "823538552422314899",
+   "code": "I",
+   "reason": "Predates original show with release platform discrepancy.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5662068895067430075",
+   "code": "U",
+   "reason": "More than one blue character.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "1806803385644105810",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "2801530028822867090",
+   "code": "I",
+   "reason": "Sequel year conflict.",
+   "pair": [
+    0,
+    1,
+    4
+   ]
+  }
+ ],
+ "distinct": [
+  {
+   "id": "-6218303566105360057",
+   "code": "U",
+   "reason": "Unrecorded first performance uncertain.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "6355383105951327521",
+   "code": "U",
+   "reason": "Date and language-count definition unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8704046441982292961",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1788892519856946705",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3319993667507902552",
+   "code": "U",
+   "reason": "Includes US versus individual state totals.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2064348316709539482",
+   "code": "I",
+   "reason": "Release year explicitly in clarification.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6372034292713084966",
+   "code": "I",
+   "reason": "Origin place versus period inconsistent.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "7925778961305870115",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1159444641283958233",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3329586765385970085",
+   "code": "U",
+   "reason": "Multiple covers possible.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "8265871513412303621",
+   "code": "G",
+   "pair": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "1821828903938232082",
+   "code": "I",
+   "reason": "Two people requested, one returned.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4105575702264426730",
+   "code": "I",
+   "reason": "Individual names counted as two.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8006692048920844364",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8608305895903834015",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "8520699794795191",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "5801776011183642395",
+   "code": "I",
+   "reason": "Different answer types, country and musical.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3098213414945179817",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "4467124663752101822",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7130774985408690253",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8747820874274533325",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6646785305069887702",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8926160736150682089",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-6906833376299356140",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8995476919599763591",
+   "code": "I",
+   "reason": "Yes or no phrasing but gives names.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-3380619669893995960",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "8897204552609560516",
+   "code": "U",
+   "reason": "Colors and orientation fit multiple flags.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5537501178739502647",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1160019787812415129",
+   "code": "I",
+   "reason": "Season series and franchise totals mixed.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8831904840976375287",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "7746279457956801420",
+   "code": "G",
+   "pair": [
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3408983728344347602",
+   "code": "P",
+   "reason": "Nearly identical prompts with conflicting actors.",
+   "pair": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "-1678402464171096243",
+   "code": "U",
+   "reason": "Missing date and ownership scope.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "334350341326221509",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8385873481632543498",
+   "code": "U",
+   "reason": "Second character uncertain.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3903467921457519806",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5071935246836044194",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6951793312505737078",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "5634464892410080253",
+   "code": "U",
+   "reason": "Competing origin claims.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4173627345127792034",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2230813397550091681",
+   "code": "I",
+   "reason": "Changes from name to empire.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3646009549730386860",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7027926453147764255",
+   "code": "I",
+   "reason": "Counts versus identities.",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "-7457516970869167646",
+   "code": "U",
+   "reason": "Conflicting social categories as aliases.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-3954669315360415010",
+   "code": "I",
+   "reason": "Category mismatch.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4883994053061744542",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6543691238040335564",
+   "code": "U",
+   "reason": "Attribution disputed.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6507994360476796633",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-2578883946774328526",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4504214239697119124",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6951784192846327845",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3284639783860060066",
+   "code": "I",
+   "reason": "Last night and concert different predicates.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2718050802022725755",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8189416659843633028",
+   "code": "U",
+   "reason": "Calendar versus NFL season unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-644097087872466465",
+   "code": "I",
+   "reason": "WWI dated 2014.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-4189168788202701258",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "8627019408459060912",
+   "code": "I",
+   "reason": "Substantial lexical solution overlap.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-2304206959078395497",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3301025827511027568",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1142461554475441558",
+   "code": "U",
+   "reason": "Changes question to subjective politics.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "8852706688435429917",
+   "code": "U",
+   "reason": "Size and year unspecified.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "9103586375997662281",
+   "code": "I",
+   "reason": "When versus where.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1720862159368729327",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8296655389634789847",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6020972041591792759",
+   "code": "G",
+   "pair": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "-2557146273859880979",
+   "code": "U",
+   "reason": "First description may also fit second.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-5454105752719088195",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6842989813529257155",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2006352548707019363",
+   "code": "U",
+   "reason": "Second unnamed assignment uncertain.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6274132756979226939",
+   "code": "U",
+   "reason": "Which Bush not specified.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5505347800313030146",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6764539536139760230",
+   "code": "P",
+   "reason": "Same location identified at different granularity.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3599293546913412358",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "874229149946763980",
+   "code": "I",
+   "reason": "Duke Stadium is in Durham and both answer the where wording.",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "-6095513987394022288",
+   "code": "U",
+   "reason": "Ban scope qualified by vehicle occupants.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "284685280755182271",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1700733897006170137",
+   "code": "P",
+   "reason": "Same pressure location at two levels.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5187934608004567169",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-589390336446386467",
+   "code": "U",
+   "reason": "Conditions and testing thresholds unspecified.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-1543627704801036903",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5513859560730205252",
+   "code": "I",
+   "reason": "Invalid actor aliases.",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "-5002407018930634101",
+   "code": "U",
+   "reason": "Date ranges conflict.",
+   "pair": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "-2260892622789184906",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "273749561719772949",
+   "code": "U",
+   "reason": "Multiple covers by year.",
+   "pair": [
+    0,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "-4173762245650168251",
+   "code": "U",
+   "reason": "Definition of completion interpretive.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8837331735300640125",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3296503126588999493",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "-7560476519033008354",
+   "code": "U",
+   "reason": "Ambiguous timing of recognition.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7387050782385858201",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8770678861271889883",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6653515518086476280",
+   "code": "I",
+   "reason": "Actress and married character conflated.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1319858126081303345",
+   "code": "I",
+   "reason": "One vocalist alias cannot stand for the pair.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2100606427612483814",
+   "code": "U",
+   "reason": "Circling and steps not equivalent.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8178817358558643290",
+   "code": "U",
+   "reason": "Scope of islands unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-733900253854689258",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "-3668826723083488071",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5433998283119941152",
+   "code": "I",
+   "reason": "Changes requested answer type.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5589759569929682437",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "3353719125120887317",
+   "code": "U",
+   "reason": "Song identity in second recording unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8817572651487912305",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3375470478225199655",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4754351624247347699",
+   "code": "U",
+   "reason": "Definition of open-heart first varies.",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "7769061837730635466",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-7749124785328257366",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "5024603315124463026",
+   "code": "P",
+   "reason": "Same game to different granularity.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6812944997095026577",
+   "code": "I",
+   "reason": "Competing companies presented as aliases.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "698663644961638519",
+   "code": "U",
+   "reason": "Heirloom species ill-defined.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-5870241426784732090",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8280983804777859578",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3855307908076704970",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "-8814627233351851135",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3762492049149131690",
+   "code": "U",
+   "reason": "Backing vocal credits uncertain.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-5685332946354583217",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "5771008770822557250",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8299256126645328547",
+   "code": "P",
+   "reason": "Same dimensions in different units.",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "785231965701906376",
+   "code": "I",
+   "reason": "Made versus filmed overlap.",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "6297529708719535645",
+   "code": "U",
+   "reason": "Living tree status unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4849734768602711698",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "4439090166036254891",
+   "code": "U",
+   "reason": "Remix and singer/band ambiguities.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5995366384308385761",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-6593534685836250520",
+   "code": "U",
+   "reason": "Chemical distinction and chronology unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4901042057530970181",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7582181285080123030",
+   "code": "U",
+   "reason": "Several covers possible.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1321155863844427047",
+   "code": "U",
+   "reason": "Honorific subjective.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "7987706366759998884",
+   "code": "U",
+   "reason": "Gallery and city aliases mixed.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6418191971951171202",
+   "code": "I",
+   "reason": "Broken phrasing.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-4714915752786333164",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-282218444576762954",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4000921425299433891",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3077382423137707901",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3621356026681528104",
+   "code": "U",
+   "reason": "Suspect release date.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4490620988150231901",
+   "code": "I",
+   "reason": "Host versus geographical origin.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1335082616075855685",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4755841662000021889",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-361262897886587935",
+   "code": "U",
+   "reason": "MLB game unspecified.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4268291779673036451",
+   "code": "I",
+   "reason": "Key for beginning as end.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "2616414938385024442",
+   "code": "I",
+   "reason": "Conflicting scientists as aliases.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "568960062944380214",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2253285446697740901",
+   "code": "U",
+   "reason": "Multiple participating structures.",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "8423232783444896189",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1405706666195794114",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4709563691809333429",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7514695670017544276",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "2436457447087029022",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4267239631423117187",
+   "code": "U",
+   "reason": "Speaker versus a publication.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-4286155117006218583",
+   "code": "U",
+   "reason": "Cast and version unspecified.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-255527787920537221",
+   "code": "I",
+   "reason": "Conflicting years.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3609553841261159056",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5355383108409690511",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "-1765381134332051250",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8387660898113729642",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5317794544664152038",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7289532534071734191",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5708528262744826713",
+   "code": "I",
+   "reason": "First absence depends on earlier hiatus.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-429084175072262504",
+   "code": "I",
+   "reason": "Multiple filming sites as aliases.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1241986980009592187",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "4600339055888310885",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4280347715401333602",
+   "code": "I",
+   "reason": "Changes the property.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4886593405090424218",
+   "code": "U",
+   "reason": "Diffuse and blocked not synonymous.",
+   "pair": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "-8875298975150450475",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2538238001006160441",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2635150504105439209",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-9092240960759111408",
+   "code": "I",
+   "reason": "Piped variants.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-5572430132708246683",
+   "code": "U",
+   "reason": "Underspecified education reformer.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "8431467613707268992",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "id": "-1755407498186172301",
+   "code": "U",
+   "reason": "League unspecified.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3810524430141178378",
+   "code": "U",
+   "reason": "Re-recording ambiguous.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "7559558584911442009",
+   "code": "U",
+   "reason": "First definitions on location unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6247276791090366238",
+   "code": "U",
+   "reason": "Global versus US release.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8903330209308602781",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-564301407731112802",
+   "code": "I",
+   "reason": "Album title questionable.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "474752531086283905",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6524376515175091641",
+   "code": "I",
+   "reason": "Changes item and answer type.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-4980848367042297652",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-8407149358383992973",
+   "code": "U",
+   "reason": "Seasonal camp may not count.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4590402614839296863",
+   "code": "P",
+   "reason": "Same coalition described differently.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6497998034447212269",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3409614310728243373",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3267301474875167301",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6217974543811358526",
+   "code": "U",
+   "reason": "Performer names suspect.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "4559498818451811722",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8378652950208501295",
+   "code": "I",
+   "reason": "Commanders encoded individually.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4760714128577020691",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3708307747368066018",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4512228232197696726",
+   "code": "I",
+   "reason": "Country versus broad location may accept both.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3182539626890716082",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8172213600215203638",
+   "code": "I",
+   "reason": "Different properties.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-652117253746563674",
+   "code": "U",
+   "reason": "Both become queen across the franchise.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7797682917941177177",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-299592629213405885",
+   "code": "P",
+   "reason": "Router can be an access point.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "334155288320726781",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3263699745350568551",
+   "code": "I",
+   "reason": "Ambiguous mixed authors.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "5693531505008967478",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6274402305210587997",
+   "code": "I",
+   "reason": "Unclear category.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "8828798649155876489",
+   "code": "I",
+   "reason": "Mixed aliases.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3261964206564347017",
+   "code": "P",
+   "reason": "Both denote the formula.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "6970277768043476919",
+   "code": "U",
+   "reason": "Scientifically underspecified.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8935708519037298174",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4378673878338287418",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-861786485971422218",
+   "code": "P",
+   "reason": "Same speed in different units.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "1829577038869480021",
+   "code": "I",
+   "reason": "Distinct people mixed as aliases.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4706336055008623881",
+   "code": "P",
+   "reason": "Equivalent time in different forms.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7245373412806135743",
+   "code": "I",
+   "reason": "Scratch invalid as acronym.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4943355423291052943",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-9216194512146814931",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "835683722379685069",
+   "code": "I",
+   "reason": "Both park and region valid locations.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8150705677593631298",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2890293044247175459",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1388353278295013943",
+   "code": "I",
+   "reason": "Broken task and mixed answer types.",
+   "pair": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "-8771227823484834182",
+   "code": "I",
+   "reason": "Geographical classification conflict.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3276837314554268589",
+   "code": "P",
+   "reason": "Same visa statement paraphrased.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2414926870809718003",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-8683297919344444734",
+   "code": "I",
+   "reason": "Multiple valid people as aliases.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2499525239333011689",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-5698275898661328562",
+   "code": "P",
+   "reason": "Transliteration.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6435798668951632282",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4197100346635131711",
+   "code": "U",
+   "reason": "No time reference.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-5045876598104505054",
+   "code": "G",
+   "pair": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "-2052611119263412829",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "546211866094608984",
+   "code": "I",
+   "reason": "Multiple military groups as aliases.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8207981024732455945",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "1183158145815339182",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2095174813520080777",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2407452149059862405",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2298304685157739010",
+   "code": "I",
+   "reason": "Both dates differ only in the year given in prompt.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2396453956760763463",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2774148252446485937",
+   "code": "U",
+   "reason": "Last-widow claims depend on cutoff.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3625964350602687728",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "-6421076882425591887",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3219470493874132834",
+   "code": "U",
+   "reason": "No date for NFL record.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5087085863882706682",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-8764921849844532153",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-485530090448727889",
+   "code": "U",
+   "reason": "Extent of ministerial term questionable.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3984873889786766143",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3308502966192156971",
+   "code": "P",
+   "reason": "Essentially same question with different key type.",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "-3444849811240143787",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7384080954244831380",
+   "code": "I",
+   "reason": "Both allow king.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1165548486378713324",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2300646341933893484",
+   "code": "U",
+   "reason": "Territory and citizenship distinction unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1843098861750945163",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4263792488281887333",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5433447827204360721",
+   "code": "I",
+   "reason": "Real person versus character conflated.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3353695272638881438",
+   "code": "P",
+   "reason": "Same character with different names.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4832956001585501361",
+   "code": "P",
+   "reason": "Same place in different formats.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-5034867241648723857",
+   "code": "P",
+   "reason": "Same person under two forms of name.",
+   "pair": [
+    0,
+    1,
+    7
+   ]
+  },
+  {
+   "id": "9085629115304934487",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7817255488872929015",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5947629040239951518",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3305347726820861984",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3061053729926942460",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "5447835281184808502",
+   "code": "P",
+   "reason": "No explicit differentiation between variants.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-3371237739446534800",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7121491687208308570",
+   "code": "I",
+   "reason": "Label is cell type, question asks hormones.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8942108193077001272",
+   "code": "U",
+   "reason": "Role name and performer uncertain.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7847710371817250873",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3243493129088573405",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-3687227317070543856",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2510016184739842730",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4184850907222089308",
+   "code": "I",
+   "reason": "Role and actor inverted.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8872376546958184911",
+   "code": "U",
+   "reason": "Open-ended since.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8499513408007198541",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5849682761052784161",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-665242051512404399",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2835910794695162114",
+   "code": "U",
+   "reason": "Execution type appears inconsistent.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3778504433118961620",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7649235002594425144",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6933855891752284994",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1113603463099876089",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6528496556029111582",
+   "code": "I",
+   "reason": "Multiple conflicting city aliases.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "611182795427710738",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2814913776041430222",
+   "code": "I",
+   "reason": "Many non-equivalent verse ranges.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-118339987108071827",
+   "code": "I",
+   "reason": "Multiple distinct options per key.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-257548144941246472",
+   "code": "I",
+   "reason": "Location alternatives incompatible.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7409847008164639375",
+   "code": "U",
+   "reason": "Measurement interval missing.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-6623796592636314375",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "9122843542459324665",
+   "code": "U",
+   "reason": "Current capacity ambiguous.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1284215415415808366",
+   "code": "I",
+   "reason": "Multiple roles not an actual person.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7579459855811915025",
+   "code": "P",
+   "reason": "Same process at two levels.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8647886070553453797",
+   "code": "U",
+   "reason": "National age scope not clear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3697807666594774654",
+   "code": "I",
+   "reason": "School and different team not aliases.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "6386856330895805199",
+   "code": "G",
+   "pair": [
+    0,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "8381714909235731189",
+   "code": "I",
+   "reason": "Different individuals as aliases.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4036714889133635950",
+   "code": "U",
+   "reason": "Levels versus exits.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4460458426541934495",
+   "code": "U",
+   "reason": "Song identity ambiguous.",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "2462933733852613450",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "6751572429026732591",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "4330923083289385708",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6042173917885874456",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6545653285391920340",
+   "code": "U",
+   "reason": "Heart quest unclear in first film.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-2585460002498883654",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "739474566037411469",
+   "code": "I",
+   "reason": "Nonanswer for current practice.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1886919489341423192",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7418599407462571913",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6765760182525295474",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-4408792231413778149",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2958257411514442573",
+   "code": "U",
+   "reason": "Popular version ambiguous.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2991594206698703500",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6673754894152524524",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5571107152069612154",
+   "code": "P",
+   "reason": "Same event expressed twice.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5663643397329515522",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "8298254781890177555",
+   "code": "U",
+   "reason": "First definition unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3034279688153852934",
+   "code": "U",
+   "reason": "Staged legal commencement.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "438477340432825259",
+   "code": "U",
+   "reason": "Release territory unspecified.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3437373190177800504",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5930663427773699914",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-2279466021312477251",
+   "code": "U",
+   "reason": "Provincial versus national scope.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "8176771632485400726",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7585500088068488237",
+   "code": "U",
+   "reason": "Both acts have the same year.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-4770735948676860412",
+   "code": "P",
+   "reason": "Equivalent numerical record.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3661630911722301505",
+   "code": "G",
+   "pair": [
+    0,
+    3,
+    7
+   ]
+  },
+  {
+   "id": "-2593047317812020187",
+   "code": "G",
+   "pair": [
+    0,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "4142930805980844277",
+   "code": "U",
+   "reason": "Lists may not be exhaustive.",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "1977733068139177948",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6799457964994954673",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "4082525283250127454",
+   "code": "I",
+   "reason": "Mismatched concepts.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1884042533663375336",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1684042744036981127",
+   "code": "U",
+   "reason": "Likely dates within a longer eruption.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5608985156721883037",
+   "code": "U",
+   "reason": "Device category questionable.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4146084555274610118",
+   "code": "U",
+   "reason": "Corporate date versus operations date.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1079566302740046945",
+   "code": "U",
+   "reason": "Unclear cumulative actor list.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "706472480901161359",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "9027949031903925020",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-6823282172653559546",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8174005580696755005",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7405350620037253862",
+   "code": "I",
+   "reason": "Single person given as alias for pair.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4671409566720056180",
+   "code": "U",
+   "reason": "Transport capacity depends on configuration.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-3400326785918488850",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6345274230328783167",
+   "code": "U",
+   "reason": "Many breeds can share these traits.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "9100418644679163287",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8257391116902526400",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5505526601814001510",
+   "code": "U",
+   "reason": "Game winner definition uncertain.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4007628111532937669",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2326399182617564061",
+   "code": "I",
+   "reason": "Target appears in clarification.",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-4282574261500815253",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8309691067708780478",
+   "code": "U",
+   "reason": "Disputed generalization.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3260969151303083787",
+   "code": "U",
+   "reason": "Real villain subjective.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1875071578402929091",
+   "code": "I",
+   "reason": "Total electron numbers conflict.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6168326897380958912",
+   "code": "I",
+   "reason": "Chronology contradicts actor identities.",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "3620817922629422775",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8553637205985228894",
+   "code": "U",
+   "reason": "Distinction insufficient to support unique investigators.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2603087752764288233",
+   "code": "U",
+   "reason": "City founding versus empire.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5426752793034837431",
+   "code": "P",
+   "reason": "Same dated event.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "699932178068229951",
+   "code": "P",
+   "reason": "Same announcement in different time zones.",
+   "pair": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "94056898116713667",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-5241260077753889012",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4569578336348392009",
+   "code": "U",
+   "reason": "Country unspecified.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "8817671608181919833",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3141166373730898683",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6575157509027268078",
+   "code": "U",
+   "reason": "Count and date assumptions unclear.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1660239532499962258",
+   "code": "I",
+   "reason": "When answered as where.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5303797083874796107",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7979894458528973979",
+   "code": "I",
+   "reason": "One person and groups used as aliases.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1143179819710405000",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-8431636780146209484",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-7688684232647280023",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8335007769519260055",
+   "code": "U",
+   "reason": "Missing broadcast country.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8275435726908831557",
+   "code": "U",
+   "reason": "Different forms of same event.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3908827865268118900",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "6962393286850529889",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "id": "725142630186889333",
+   "code": "I",
+   "reason": "Actor versus role conflated.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1253698769052356654",
+   "code": "I",
+   "reason": "Inconsistent game year.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3617975074518727427",
+   "code": "P",
+   "reason": "Same period.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2827559621701104707",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8311052109282466718",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1160220136301061687",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4215851775478903224",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "2198497079547906531",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "5620156374147995235",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5330048033924107448",
+   "code": "U",
+   "reason": "Date missing.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "5554363385560853391",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-617146272078029398",
+   "code": "G",
+   "pair": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "1931686266862487413",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "4045165536748713167",
+   "code": "I",
+   "reason": "One answer gives method.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-6876886349643258228",
+   "code": "I",
+   "reason": "Changes from source to taste.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3475414091580580387",
+   "code": "U",
+   "reason": "Prototype and development costs need evidence.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3265576826448545969",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3552521595358645834",
+   "code": "I",
+   "reason": "Changes from episode date to title.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-9058643840258984696",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-181266866927058685",
+   "code": "I",
+   "reason": "Individual performers in duets counted alone.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6875166619428307308",
+   "code": "U",
+   "reason": "Open-ended justification.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1361884332151865866",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4286308669240489522",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8225437341705058448",
+   "code": "P",
+   "reason": "Same event.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2236611299165810077",
+   "code": "I",
+   "reason": "Incorrect group name.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "445629182620226320",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6718355048893603593",
+   "code": "U",
+   "reason": "Artist spelling and covers uncertain.",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-4697976630940350206",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "6920948055273145126",
+   "code": "I",
+   "reason": "Question type changes.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2540822501399275666",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1603366021753641418",
+   "code": "U",
+   "reason": "No census year.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-9034002109517873338",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5199777322387956321",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6568482674046567216",
+   "code": "U",
+   "reason": "Character set unspecified.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2935319781967341870",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1729930622641960912",
+   "code": "I",
+   "reason": "Changes from title to date.",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5119208294188191712",
+   "code": "U",
+   "reason": "Non-protestant too broad and overlapping lists",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3363659863510282769",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7466042734965383699",
+   "code": "U",
+   "reason": "No specific second date",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7658018667914411678",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2870625947225166587",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5922597477168945278",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-6780085364562521217",
+   "code": "G",
+   "pair": [
+    0,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "8309957381355393787",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "6682115107862199555",
+   "code": "I",
+   "reason": "Quantity symbol and unit conflated",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-297186101250045033",
+   "code": "U",
+   "reason": "Endpoint ambiguous",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4096998143061999225",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3799380225354332800",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5787836778883649013",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "724770597511919157",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-6337977111085925155",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "7513211077789090022",
+   "code": "I",
+   "reason": "Calendars change year within interval",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-9021226579228778231",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3813385908531273720",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7952919147522421450",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "1765947720460278855",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7156073675364108482",
+   "code": "G",
+   "pair": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "2167485178605514328",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5956093600274356762",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3560340862235833061",
+   "code": "U",
+   "reason": "Multiple screenwriters partly aliased",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5022812316527059913",
+   "code": "I",
+   "reason": "Individual answer for two kings",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1674913842473024073",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3078122651047606120",
+   "code": "I",
+   "reason": "Composer and lyricist reversed",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1575869024858268490",
+   "code": "U",
+   "reason": "Address aliases overlap",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "1560870673941393058",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-6393538851999255439",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "773544712724626881",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4810685459504801454",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-722416866852220718",
+   "code": "I",
+   "reason": "List of members instead of singer",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3082356891071327220",
+   "code": "U",
+   "reason": "Broadcast medium unspecified in first",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "4708993485640470955",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3858850481050703198",
+   "code": "U",
+   "reason": "Changing total without date",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7683405250830008914",
+   "code": "U",
+   "reason": "Vague classification",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1644180208080172338",
+   "code": "U",
+   "reason": "Ambiguous role versus source of money",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "-2708719772308157769",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-533810130914993519",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2217019760945074465",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2812739618266133094",
+   "code": "U",
+   "reason": "Routes change and partial lists",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1469002612195289011",
+   "code": "P",
+   "reason": "Same number alternate representation",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1469190792130161395",
+   "code": "U",
+   "reason": "Negative evidence unclear",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6290318353369318083",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-898537223772875288",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "463088151775471035",
+   "code": "U",
+   "reason": "Frequency qualifiers vague",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6346851997934695839",
+   "code": "U",
+   "reason": "Multi-part names and typo",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5454620306191920561",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-915174657703741274",
+   "code": "U",
+   "reason": "Imprecise period",
+   "pair": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "408119455301454791",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2694436758084997638",
+   "code": "U",
+   "reason": "Multiple plausible flags",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3048213669048930733",
+   "code": "I",
+   "reason": "Pixies conflated with main characters",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7600225355087799334",
+   "code": "U",
+   "reason": "Meaning of colonies after revolution",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "495212879734966266",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  }
+ ],
+ "distinct-extra": [
+  {
+   "id": "5284810938900092246",
+   "code": "U",
+   "reason": "Corrupted age category",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5034120986821741302",
+   "code": "P",
+   "reason": "Equivalent names",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "5368843415075268478",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8956584047754807260",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4728745745779987213",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7777113122145346577",
+   "code": "I",
+   "reason": "Tree count date mismatch",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-2585586644740675063",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3295899819533455014",
+   "code": "I",
+   "reason": "Replication phase likely incorrect",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "8747081093721167363",
+   "code": "U",
+   "reason": "First modified car unclear",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-4580406292364641039",
+   "code": "I",
+   "reason": "Anachronistic polity",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "7550329590348463483",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "1706631951265586542",
+   "code": "U",
+   "reason": "Missing ranking criteria or year",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2101356419137114768",
+   "code": "U",
+   "reason": "Disputed credit",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "332005805230842702",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3374637756933261350",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "3657913243109150306",
+   "code": "G",
+   "pair": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "5685992792664168863",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "9003279309824926808",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1126781963055247575",
+   "code": "U",
+   "reason": "Dubbed role versus singer",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4525459824400507090",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3479787390093716259",
+   "code": "U",
+   "reason": "Both include Russian territory",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3504095568378559953",
+   "code": "I",
+   "reason": "Synod conflation",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2848657554878783805",
+   "code": "U",
+   "reason": "Unanchored few years",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3566841459086577803",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2455074122172864033",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8177487470348417331",
+   "code": "I",
+   "reason": "Head of state versus government",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "4163277601737103041",
+   "code": "U",
+   "reason": "Time varying branches",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4266111427583667918",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "8374523129726648400",
+   "code": "U",
+   "reason": "Undated disease rankings",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6314372608066758394",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2470155903384911075",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    6
+   ]
+  },
+  {
+   "id": "-2954250786041664991",
+   "code": "U",
+   "reason": "Two distinct Pacific answers",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4417437050743584944",
+   "code": "U",
+   "reason": "Earlier elements undefined",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-5347462577828124233",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6811924826520944477",
+   "code": "U",
+   "reason": "Which countries ambiguous",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "5981562297511679237",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7420164429567262320",
+   "code": "U",
+   "reason": "Dietary framing imprecise",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-5252604904272542411",
+   "code": "U",
+   "reason": "Includes Caribbean and Mexico",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "9213260782353026100",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-8125260230924816700",
+   "code": "U",
+   "reason": "Present undated",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6497990441806661535",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-3203907149815809385",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5688621625853850954",
+   "code": "U",
+   "reason": "Ordinal not specified",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8504183877526910857",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8821773735532765764",
+   "code": "U",
+   "reason": "Cumulative count versus active",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2612802367065212769",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5999099158076629154",
+   "code": "I",
+   "reason": "Where missing",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "8656201649638620056",
+   "code": "U",
+   "reason": "Variable and conflated purposes",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1110132238118918750",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3584340777342290443",
+   "code": "U",
+   "reason": "Multiple regimes and no year",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "210352855274558940",
+   "code": "U",
+   "reason": "Mass market and first limited disputed",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4818665256877847792",
+   "code": "U",
+   "reason": "Nested geographies",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7076565202867370417",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6882796321146783221",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1806852723717576767",
+   "code": "U",
+   "reason": "Which TV show ambiguous",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1688084189046412514",
+   "code": "U",
+   "reason": "City also valid location",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3447229739119953037",
+   "code": "U",
+   "reason": "Scope of first unclear",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "5758711110555281844",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4943148846276714353",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3961418564369917393",
+   "code": "P",
+   "reason": "Relative equivalent without origin",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1109975763181860838",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8578798595623546881",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-441539764023360045",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1301527357775881222",
+   "code": "U",
+   "reason": "Ambiguous nicknames",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6967337893340565499",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-8073974649572645097",
+   "code": "U",
+   "reason": "Time varying record",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4538565787482403359",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5007227883505318926",
+   "code": "U",
+   "reason": "Marital premise and character conflation",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5133189621681393562",
+   "code": "U",
+   "reason": "Multiple kissing scenes",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5569779348654685882",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-4206466522516452259",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8680416676653258277",
+   "code": "U",
+   "reason": "Variant dates unclear",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "-1961100700748187013",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6604032244446778670",
+   "code": "U",
+   "reason": "Emperor identity unclear",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "254708509269681632",
+   "code": "I",
+   "reason": "No unique first satellite",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "6893902382786010486",
+   "code": "U",
+   "reason": "Cancelled fair possible",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7423204695517647089",
+   "code": "P",
+   "reason": "Equivalent terms",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5330431023027447887",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3155920995455341424",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1506532557008636162",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1420529749851954146",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-9026371666460092747",
+   "code": "U",
+   "reason": "Ranking ongoing",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "46213799003012768",
+   "code": "I",
+   "reason": "Year versus full date and announcement timing unclear",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1452879536450036456",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2258468163630697890",
+   "code": "G",
+   "pair": [
+    0,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "-2972382384119300835",
+   "code": "I",
+   "reason": "Final maturation premise",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "515804472855478698",
+   "code": "U",
+   "reason": "Broad and imprecise",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3475080409674051393",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8882063483072170008",
+   "code": "U",
+   "reason": "Living versus historical",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2089283196769847164",
+   "code": "U",
+   "reason": "Legislature unspecified",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "7707203931196394072",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4780821300461125494",
+   "code": "U",
+   "reason": "Cast changes",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "-2629296538300995652",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "-2436759127488351815",
+   "code": "U",
+   "reason": "Ill-formed bases",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2869479358364642431",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "379876221070745913",
+   "code": "I",
+   "reason": "Unanchored current tour",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5527347701597533393",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2027364872727037389",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4358225890026249637",
+   "code": "I",
+   "reason": "First answer leaked in second question",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3656588928554690768",
+   "code": "U",
+   "reason": "Toward British unclear",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4335875204582139169",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "262152729087389306",
+   "code": "U",
+   "reason": "Partial examples and shifting rules",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-9040713890745201020",
+   "code": "U",
+   "reason": "Unclear second wording",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-597023903069087846",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-209840839050634882",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "4376902178587305421",
+   "code": "U",
+   "reason": "Voluntary versus mandatory gloves",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5746040628732928353",
+   "code": "I",
+   "reason": "Wrong spelling",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "-3289675749776681594",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4813380737845046147",
+   "code": "U",
+   "reason": "Teaching job phrasing not unique",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-4346356527042289819",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8140195094045846254",
+   "code": "G",
+   "pair": [
+    0,
+    3,
+    7
+   ]
+  },
+  {
+   "id": "2523869490115302337",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2346400550038259025",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "9024634732820885553",
+   "code": "U",
+   "reason": "Story versus birth passage",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1765864304047946757",
+   "code": "U",
+   "reason": "Financial body not specified",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "2712800221328639089",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-282133277527244056",
+   "code": "G",
+   "pair": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "-536561900476217586",
+   "code": "U",
+   "reason": "Second film ambiguous",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-164179465569130523",
+   "code": "U",
+   "reason": "History of scientific method oversimplified",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1379980274360163008",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3021670305169097977",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2725835573786460953",
+   "code": "U",
+   "reason": "No cutoff or precise event class",
+   "pair": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "2556631031161412096",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "495178552666872440",
+   "code": "U",
+   "reason": "Full date gold for year",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4152870181684109972",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8408040575802921236",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-7352587221298990053",
+   "code": "U",
+   "reason": "Country versus sovereign role anachronistic",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3707332708108104676",
+   "code": "U",
+   "reason": "Origin of same expression twice",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "7523090551124871362",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-443487675951245162",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-3567115157858987177",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-808223996634276109",
+   "code": "U",
+   "reason": "Multiple unequal aliases for locations",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5961953397065957869",
+   "code": "I",
+   "reason": "Incomplete date range",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "-2251444100448858273",
+   "code": "U",
+   "reason": "Head of houses versus president",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8694136849536269108",
+   "code": "U",
+   "reason": "Multiple adult actors",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-2210262026392333923",
+   "code": "U",
+   "reason": "Current and multiple occasional",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7196799949516180031",
+   "code": "U",
+   "reason": "One versus pair",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4344289449772796415",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-8027179493469952343",
+   "code": "I",
+   "reason": "Disjunction in rewrite",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8096312441847908820",
+   "code": "U",
+   "reason": "Multiple non-equivalent options",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4244890197561763044",
+   "code": "U",
+   "reason": "Intent and typo",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7428871263688785106",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8852587084603499712",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3315539576033894546",
+   "code": "U",
+   "reason": "Both may be actors",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2747706619548410665",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "9078121639993690584",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-883132327242171352",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7937734805385070299",
+   "code": "U",
+   "reason": "Missing date and partial sources",
+   "pair": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "-1120609973967665210",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8480092557592561766",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "-4470381785901370047",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2207434584077793445",
+   "code": "U",
+   "reason": "Roles subjective",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5837978089871232329",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3409637253716200339",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8613969035310364657",
+   "code": "U",
+   "reason": "Periodization varies",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "2053987756619676896",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1631176097866976637",
+   "code": "G",
+   "pair": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "3106474806705237745",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8819484426945956134",
+   "code": "I",
+   "reason": "Parent changed",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4813617141892564736",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2427033971503973493",
+   "code": "I",
+   "reason": "First season year implausible",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2661228540574999099",
+   "code": "U",
+   "reason": "Several locations possible",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1843659719946720628",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "98262964342640738",
+   "code": "U",
+   "reason": "Date of public release uncertain",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5946226246535363009",
+   "code": "U",
+   "reason": "Current undated",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4816602156725743367",
+   "code": "U",
+   "reason": "Loose historical thresholds",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7768707715798932743",
+   "code": "I",
+   "reason": "Wrong continent",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "4784641874222624232",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "6537143104580856755",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "3503291891800085522",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4315064264855891568",
+   "code": "U",
+   "reason": "Partial writer credits",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8866718526237430044",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-3470416258826993558",
+   "code": "U",
+   "reason": "Character and actor mixed",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5497810673274775598",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7778344647152444091",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "9197612494751665156",
+   "code": "I",
+   "reason": "UN language unspecified and answer in query",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2718977858882418406",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-6881957695033563410",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2538063488032863434",
+   "code": "I",
+   "reason": "Spelling of name",
+   "pair": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "-2951239564048090927",
+   "code": "U",
+   "reason": "Nested locations",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3605119549089919853",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "-4676989355049863903",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "9021491074587974199",
+   "code": "U",
+   "reason": "Actor across films uncertain",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8097984556676042823",
+   "code": "I",
+   "reason": "Not unique to those regions",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "5541003150492151688",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-5922157747344512016",
+   "code": "U",
+   "reason": "CEO dates unclear",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7548282264100580048",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7430688674816652098",
+   "code": "U",
+   "reason": "Release versus recording chronology ambiguous",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "2265345188633680215",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5649940557798020127",
+   "code": "I",
+   "reason": "Conflicting years",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8406879802926686547",
+   "code": "U",
+   "reason": "Non-unique contribution",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8096645672143382964",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5993996603915448146",
+   "code": "U",
+   "reason": "Two Swedish writers",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2248153635772453175",
+   "code": "U",
+   "reason": "Legal versus military declaration",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1610806156452413983",
+   "code": "U",
+   "reason": "Different coauthors treated as aliases",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4253944111403544222",
+   "code": "U",
+   "reason": "Sentence scope unclear",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8792256420543495575",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6400310711969623152",
+   "code": "U",
+   "reason": "First revelation premise unclear",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3461637012438966015",
+   "code": "I",
+   "reason": "Bulgaria not North Africa",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-2742187368614425184",
+   "code": "U",
+   "reason": "Story versus screenplay conflated",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "1770991828175209436",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-3198259769112369537",
+   "code": "U",
+   "reason": "Multiple incompatible names",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4342416546476682169",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1667988530382048598",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "9190907501129039633",
+   "code": "I",
+   "reason": "Missionary not a place",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-705354135525803998",
+   "code": "U",
+   "reason": "Overlapping subjects",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3207148745645754275",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2863858613623431865",
+   "code": "U",
+   "reason": "Arrival versus formation",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5544494437202994937",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8069164868906082613",
+   "code": "U",
+   "reason": "Definitions questionable",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4042447193785395120",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7181515004922374639",
+   "code": "U",
+   "reason": "Car form unclear",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7189427191376660295",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "8957504309118107240",
+   "code": "U",
+   "reason": "Ambiguous writing versus release",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "284312899512296273",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4162727096067720431",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "5350481914189388989",
+   "code": "U",
+   "reason": "Multiple locations and overly broad alias",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "2510365221141512198",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2543832639490898155",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-1754805187203381147",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-6623711919389049364",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3695029494455379112",
+   "code": "I",
+   "reason": "Career record changed",
+   "pair": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "-31336670671098038",
+   "code": "U",
+   "reason": "No province or date",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4072810181527037452",
+   "code": "U",
+   "reason": "Rule changes undated",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-4555140994124022586",
+   "code": "I",
+   "reason": "Old Testament not a book",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3838716186616624523",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6270737684360381406",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4342737678901283870",
+   "code": "G",
+   "pair": [
+    0,
+    5,
+    8
+   ]
+  },
+  {
+   "id": "-4887014745220882688",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3540619301278318928",
+   "code": "G",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3029542773846488235",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1974130747841481808",
+   "code": "I",
+   "reason": "Wrong cell compartment",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-4037718094928835681",
+   "code": "U",
+   "reason": "Vague ranking",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-8725151705925517885",
+   "code": "U",
+   "reason": "Figurative state versus location",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-1910486925542464238",
+   "code": "U",
+   "reason": "Missing most likely stage name",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "4662022027186574975",
+   "code": "U",
+   "reason": "Seats vary during assembly",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "642611711832357113",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7840336994753261548",
+   "code": "I",
+   "reason": "Election versus inauguration",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "-1521271288817701127",
+   "code": "U",
+   "reason": "Mostly and sometimes not distinct",
+   "pair": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "3579305903070298684",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-8572418612439458772",
+   "code": "U",
+   "reason": "End credits versus character",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1988040346390784364",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-6038783773377001158",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7888244330453297256",
+   "code": "I",
+   "reason": "Many releases same year",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "3284068050017342590",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-2408644446510663697",
+   "code": "U",
+   "reason": "Likelihood underspecified",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "-7653503407029464480",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1131926871232804447",
+   "code": "G",
+   "pair": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7346662528905900711",
+   "code": "U",
+   "reason": "Multiple joint record holders",
+   "pair": [
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "id": "-7971904342391954622",
+   "code": "G",
+   "pair": [
+    0,
+    2,
+    3
+   ]
+  }
+ ]
+}

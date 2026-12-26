@@ -1,0 +1,16 @@
+{
+  "balanced_boolean_property_side_checks": 14,
+  "families": 375,
+  "multiwoz": {
+    "parameter_checks": 272,
+    "raw_answer_checks": 144,
+    "states": 72
+  },
+  "sgd": {
+    "parameter_checks": 2824,
+    "raw_answer_checks": 1356,
+    "states": 678
+  },
+  "source_sha256": "16b4b7c55e5b0b3164d0e7bd8db5f1c40ce3da06fae27f33d7a3ba99d6a46d9c",
+  "transcript_pairs_at_90pct_or_above": 0
+}
