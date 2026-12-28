@@ -1,6 +1,6 @@
 # Chapter 5 implementation at the pause
 
-On December 26, 2026 the user stopped the study during Qwen scoring. All experiment workers exited. The [checkpoint](../../chapter-5-results/README.md) contains the exact restart point, a single offline archive and instructions. This is an interim report.
+On December 26, 2026 the user stopped the study during Qwen scoring. All experiment workers exited. The [checkpoint guide](../../chapter-5-results/README.md) gives the exact restart point, offline archive location and recovery instructions. This is an interim report.
 
 | Work | Status and evidence |
 |---|---|

@@ -1,9 +1,0 @@
-panel,reader,stage,seed,distinct_inputs,prompt_tokens,completion_tokens,capped,empty,elapsed_seconds,peak_allocated_gib,seconds_per_input,calls
-development,llama,direct,deterministic,5922,882230,33088,156,0,130.55087,18.663915,0.022045064,
-development,llama,policy,deterministic,5922,2611158,176472,,,273.18238,18.663915,0.046130087,17766
-development,llama,single,deterministic,9541,1373547,45777,54,0,180.41895,19.423975,0.018909858,
-development,llama,greedy,deterministic,23688,4178216,121158,362,0,541.58927,19.423975,0.022863444,
-development,qwen,direct,deterministic,5922,835216,29523,2,0,78.970975,17.133811,0.013335187,
-development,qwen,policy,deterministic,5922,2470116,182469,,,238.72217,17.133811,0.040311072,17766
-development,qwen,single,deterministic,9541,1277982,49800,17,0,138.66764,17.776844,0.014533869,
-development,qwen,greedy,deterministic,23688,4037662,126557,117,0,432.11505,17.776844,0.018241939,

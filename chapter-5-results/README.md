@@ -2,7 +2,7 @@
 
 **Paused at the user's request on 26 December 2026 at 18:41 Istanbul time (15:41 UTC).** All study workers stopped. The last [Colab status](stop.log.txt) showed 0% GPU use. No restart is scheduled.
 
-[Single ZIP](chapter-5-2026-12-26.zip) · [Development findings](development.md) · [Tables](tables/README.md) · [Study checklist](../research/chapter-5-research-plan.md) · [Evidence ledger](../research/chapter-5/evidence-ledger.md) · [Notebook snapshot](../research/chapter-5/chapter-5-colab.ipynb)
+[Recovery](#contents-and-recovery) · [Development findings](../research/chapter-5/evaluation.md) · [Tables](../research/chapter-5/tables/README.md) · [Study checklist](../research/chapter-5-research-plan.md) · [Evidence ledger](../research/chapter-5/evidence-ledger.md) · [Notebook snapshot](../research/chapter-5/chapter-5-colab.ipynb)
 
 ## What finished
 
@@ -17,7 +17,7 @@
 | Layer 16, both records visible | .686 | .526 |
 | Five supervised output features, both visible | .561 | .607 |
 
-The layer 16 advantage over the output features reverses for Qwen when both records are visible. Its exploratory layer 24 result in that condition is .804. These comparisons use development questions only. See the [estimates and intervals](tables/primary.csv) and [layer analysis](tables/layer-slices.csv).
+The layer 16 advantage over the output features reverses for Qwen when both records are visible. Its exploratory layer 24 result in that condition is .804. These comparisons use development questions only. See the [estimates and intervals](../research/chapter-5/tables/primary.csv) and [layer analysis](../research/chapter-5/tables/layer-slices.csv).
 
 ## Exact stopping point
 
@@ -32,14 +32,32 @@ The first SEA run used the `main` development panel and seed `20261221`. Each re
 
 ## Contents and recovery
 
-The ZIP combines the [eight Colab downloads](source-exports.json) and local results into ordinary folders. There are no nested ZIPs. Unpack into a fresh directory. The archive preserves repository-relative paths.
+The 615 MB checkpoint lives outside the checkout. On the study machine its path is
+
+```text
+%USERPROFILE%\uq-experiment-archives\uq_experiment_C_full\2026-12-26\chapter-5-2026-12-26.zip
+```
+
+The [restore script](restore.py) uses Python 3.9+ and the standard library. Run only the command you need from the repository root. Each command verifies the [archive checksum](SHA256SUMS.txt) and preserves existing files. No experiment starts.
+
+| Command | Local output |
+|---|---|
+| `python chapter-5-results/restore.py test` | `chapter-5-results/test.jsonl` (6.8 MB). All 7,016 test variants, grouped by `family` into 1,621 requests. |
+| `python chapter-5-results/restore.py build` | `research/chapter-5/build/` (449 MB). Full frozen data and evaluation queues. |
+| `python chapter-5-results/restore.py runs` | `research/chapter-5/runs/` (744 MB). All saved model outputs and partial scoring batches. |
+
+`test.jsonl` contains the unmodified rows with `split == "test"` from `build/provenance.jsonl`. It includes reference answers for inspection. Use the separate input queues for inference. See the [split manifest](../research/chapter-5/data/manifest.json) and [dataset audit](../research/chapter-5/data-audit.md).
+
+On another machine, append `--archive "path/to/chapter-5-2026-12-26.zip"` to the command. The ZIP and restored data are excluded from new checkouts. The previous LFS pointer is in commit `c9bfade` at `chapter-5-results/chapter-5-2026-12-26.zip`. Recovery through that commit requires the original LFS object.
+
+The ZIP combines the [eight Colab downloads](source-exports.json) and local results. It preserves repository-relative paths. To inspect the complete historical snapshot, including old code, unpack into a separate directory.
 
 - `research/chapter-5/runs/` holds 3,388 files including logs, generations, hidden vectors, fits, predictions, sensitivity checks, sample draws and cross-scoring batches. Look under `methods/main/20261221/` for the partial run.
 - `research/chapter-5/build/` holds 40 frozen input, provenance, answer-key and queue files. Keep the answer keys separate from pre-reply inputs. The archive includes individual outputs and source-derived data. Review source terms before sharing it.
 - `research/chapter-5/` includes the notebook section, implementation, tests, protocol, reports and audits. Model weights and third-party download caches are excluded.
-- `chapter-5-results/original-versions/` preserves the eight earlier pilot files that differed from the local versions. The original inventories and a merged SHA-256 inventory are included. The ZIP checksum is stored beside the ZIP in Git.
+- `chapter-5-results/original-versions/` preserves the eight earlier pilot files that differed from the local versions. The original inventories and a merged SHA-256 inventory are included.
 
-Git LFS stores the ZIP. A checkout that only has the small LFS pointer needs the matching object. The working copy on the machine used for this study contains the full archive. Verify its SHA-256 against `SHA256SUMS.txt` before restoring it.
+On the study machine, `local-only/` beside the ZIP preserves download caches and temporary PDF tools in their original relative paths. They are optional for reading the saved results.
 
 ## Only if work resumes
 

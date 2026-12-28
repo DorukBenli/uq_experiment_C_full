@@ -5,7 +5,8 @@
 !*.png
 !*.json
 !*.txt
-!.gitattributes
-!chapter-5-2026-12-26.zip
+# Keep local data exports and checkpoints out of Git, including LFS.
+*.zip
+*.jsonl
 *.partial
 **/__pycache__/
